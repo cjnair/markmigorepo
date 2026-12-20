@@ -27,6 +27,13 @@ function modal(html){
 }
 function auth(mode){
  const reg=mode==='register',ad=mode==='adminlogin',verify=mode==='verify'
+ if(!S.demoLogin&&!ad&&!verify){
+  modal(`<div class="auth-brand">${logo}</div><h2>${reg?'Create your student account':'Sign in to MarkMigo'}</h2>
+  <p>Continue with Google to create or access your student account. Your account will start with the free registered-user access.</p>
+  <button type="button" class="primary wide" data-go="google">Continue with Google</button>
+  <p id="info">Your Google email will be used to create or link your student account.</p>`)
+  return
+ }
  modal(`<div class="auth-brand">${logo}</div><h2>${reg?'Create your account':ad?'Admin sign in':verify?'Enter your code':'Welcome back'}</h2>
  ${!ad&&!verify?'<button type="button" class="primary wide" data-go="google">Continue with Google</button><p class="auth-divider">or</p>':''}<form id="auth" data-mode="${mode}">
  ${ad||verify?`<label>${ad?'Admin code from your server terminal':'Six-digit code'}<input name="pin" required autocomplete="one-time-code"></label>`:`${reg?'<label>First name<input name="name" required maxlength="60"></label><label>Phone (optional)<input name="phone" type="tel"></label>':''}<label>Email<input type="email" name="email" required></label>`}
@@ -39,8 +46,8 @@ function paperCard(p){
  const info=`<span><strong>${esc(p.title)}</strong><small>${paperSize(p)} · ${p.total} marks · ${p.duration} min</small></span>`
  if(!p.requires)return btn(info+icon('arrow'),'instructions/'+p.id,'card')
  if(S.user.role==='guest'){
-  const action=S.demoLogin?'register':'unavailable'
-  const label=S.demoLogin?'Register for more practice':'Registration unavailable'
+  const action='register'
+  const label='Register with Google to unlock'
   return `<button type="button" class="card locked guest-preview" data-go="${action}" aria-label="${esc(p.title)} · Locked · ${label}" title="${label}">${info}<span class="guest-lock">${icon('lock')}</span></button>`
  }
  return btn(info+`<span class="tier">${icon('lock')}${p.requires==='pro'?'Pro':'Free account'}</span>`,'upgrade','card locked')
