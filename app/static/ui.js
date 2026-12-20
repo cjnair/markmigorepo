@@ -28,7 +28,7 @@ function modal(html){
 function auth(mode){
  const reg=mode==='register',ad=mode==='adminlogin',verify=mode==='verify'
  modal(`<div class="auth-brand">${logo}</div><h2>${reg?'Create your account':ad?'Admin sign in':verify?'Enter your code':'Welcome back'}</h2>
- <form id="auth" data-mode="${mode}">
+ ${!ad&&!verify?'<button type="button" class="primary wide" data-go="google">Continue with Google</button><p class="auth-divider">or</p>':''}<form id="auth" data-mode="${mode}">
  ${ad||verify?`<label>${ad?'Admin code from your server terminal':'Six-digit code'}<input name="pin" required autocomplete="one-time-code"></label>`:`${reg?'<label>First name<input name="name" required maxlength="60"></label><label>Phone (optional)<input name="phone" type="tel"></label>':''}<label>Email<input type="email" name="email" required></label>`}
  <p id="info">${ad?'Local administrator access':verify?'':reg?'Enter the verification code to start practising immediately. Use test details only.':'Local demo · Sign in as student@example.test to try the student dashboard.'}</p>
  <button class="primary wide">${ad||verify?'Sign in':reg?'Get verification code':'Get sign-in code'}</button></form>
@@ -594,6 +594,7 @@ document.onclick=async e=>{
  b.disabled=true
  try{
  if(action==='menu'){toggleSidebar(true);return}
+ if(action==='google'){const r=await fetch('/auth/google',{cache:'no-store'});const data=await r.json();if(!r.ok)throw Error(data.error||'Google sign-in is unavailable.');location.assign(data.url);return}
  if(document.body.classList.contains('menu-open'))toggleSidebar(false)
  if(action==='hide-menu'){$('#menu-toggle').focus();return}
  if(action==='unavailable'){modal(accessPrompt());return}
