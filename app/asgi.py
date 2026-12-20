@@ -22,6 +22,8 @@ def dispatch(config,key,token,action,data):
     with transaction(config.database) as db:
         expire(db)
         token,user=session(db,token)
+        if not config.demo and user['role']=='guest' and action not in ('state','logout'):
+            raise ValueError('Please sign in with Google to continue.')
         if not config.demo and not config.google_client_id and user['role']!='guest':
             raise ValueError('Account access is disabled until Google sign-in is configured.')
         result=handle(db,token,user,action,data,key)
