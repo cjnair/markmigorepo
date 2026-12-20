@@ -82,6 +82,7 @@ def create_app(config=None):
             except (TypeError,ValueError): challenge={}
             if not row or challenge.get('until',0)<=now() or not secrets.compare_digest(str(challenge.get('google_state','')),state): return RedirectResponse('/?signin=expired',status_code=303)
             verifier=challenge.get('google_verifier','')
+            db.execute('UPDATE sessions SET challenge=NULL WHERE token=?',(token,))
         try: profile=exchange_code(code,verifier,config.google_client_id,config.google_client_secret,config.origin+'/auth/google/callback')
         except ValueError: return failed
         with transaction(config.database) as db:
