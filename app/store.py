@@ -29,7 +29,7 @@ def setup(path,demo=True):
         if isinstance(db,Postgres):
             db.execute("SELECT setval(pg_get_serial_sequence('papers','id'), (SELECT MAX(id) FROM papers))")
         if demo:
-            db.execute("INSERT INTO users VALUES('demo','student@example.test','Isha Nair','', 'student') ON CONFLICT DO NOTHING")
+            db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES('demo','student@example.test','Isha Nair','','student',NULL) ON CONFLICT DO NOTHING")
             db.execute("UPDATE users SET name='Isha Nair' WHERE id='demo' AND email='student@example.test' AND name IN ('Ananya','Ananya Rao')")
 
 
@@ -48,7 +48,7 @@ def session(db,token):
     if not r:
         token=secrets.token_urlsafe(32)
         uid=secrets.token_hex(16)
-        db.execute("INSERT INTO users VALUES(?,NULL,'Guest','','guest')",(uid,))
+        db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES(?,NULL,'Guest','','guest',NULL)",(uid,))
         db.execute("INSERT INTO sessions VALUES(?,?,?,NULL)",(token,uid,now()+86400))
     else:
         uid=r['uid']
@@ -269,12 +269,12 @@ def handle(db,token,user,path,data,admin_key):
         require(admin_key is not None)
         if path=='admin':
             require(secrets.compare_digest(data['pin'],admin_key),'Check the admin code in the server terminal.')
-            db.execute("INSERT INTO users VALUES('admin','admin@local','Admin','','admin') ON CONFLICT DO NOTHING")
+            db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES('admin','admin@local','Admin','','admin',NULL) ON CONFLICT DO NOTHING")
             new='admin'
         else:
             ch=json.loads(db.execute('SELECT challenge FROM sessions WHERE token=?',(token,)).fetchone()['challenge'] or '{}')
             require(ch.get('until',0)>now() and ch['otp']==data['pin'],'Invalid or expired code.')
-            db.execute("INSERT INTO users VALUES(?,?,?,?,'student') ON CONFLICT DO NOTHING",
+            db.execute("INSERT INTO users(id,email,name,phone,role) VALUES(?,?,?,?,'student') ON CONFLICT DO NOTHING",
                        (secrets.token_hex(16),ch['email'],ch['name'],ch['phone']))
             new=db.execute('SELECT id FROM users WHERE email=?',(ch['email'],)).fetchone()['id']
             if role=='guest':
