@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-402-QUICK-005",
+  "registryId": 66,
+  "version": 1,
+  "title": "Quick test 05",
+  "subject": "402",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q002-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q003-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q004-v",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q002-iii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q003-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q001-iii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q004-vi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q004-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q001-v",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2023-main-89-information-technology-q003-vi",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "ed6b099e7dc47e93f26cddee9a4a5f7bb35dd592b02929b64b1fd0de25e720f9"
+}

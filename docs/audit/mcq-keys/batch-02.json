@@ -1,0 +1,12 @@
+{
+  "sha256": "2433ab8d4e1ba23ec0893d7642f54cc017bdf087e2894b7f96a5b3efd5b166f4",
+  "note": "Verified partial sums, tangent lengths and marked angles. Row 96 has 8r² = 324 and r = 9/√2.",
+  "issues": {},
+  "previousSha256": "2c77ac7250ccfe63d6b7c7210535c79a88f62002a327124ef162bfb7cd1bf1bf",
+  "resolved": {
+    "78": [
+      "Explanation",
+      "10 cm is correct. Specify that the segment joining the two points of tangency passes through the centre. Other perpendicular connectors need not pass through it."
+    ]
+  }
+}

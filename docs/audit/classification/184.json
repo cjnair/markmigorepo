@@ -1,0 +1,253 @@
+{
+  "session": "2026-27",
+  "source": "https://edustud.nic.in/edu/Syllabus_2026_27/10/10_ENGLISH_SYLLABUS_2026_27_EM.pdf",
+  "chapters": {
+    "flight/a-letter-to-god": {
+      "group": "first-flight-prose",
+      "topics": [
+        "Lencho and faith",
+        "irony"
+      ]
+    },
+    "flight/nelson-mandela-long-walk-to-freedom": {
+      "group": "first-flight-prose",
+      "topics": [
+        "apartheid",
+        "freedom and obligations",
+        "vocabulary in context",
+        "tone and characterisation"
+      ]
+    },
+    "flight/two-stories-about-flying": {
+      "group": "first-flight-prose",
+      "topics": [
+        "His First Flight",
+        "The Black Aeroplane"
+      ]
+    },
+    "flight/from-the-diary-of-anne-frank": {
+      "group": "first-flight-prose",
+      "topics": [
+        "diary as confidante",
+        "classroom humour",
+        "vocabulary in context"
+      ]
+    },
+    "flight/glimpses-of-india": {
+      "group": "first-flight-prose",
+      "topics": [
+        "A Baker from Goa",
+        "Coorg",
+        "Tea from Assam"
+      ]
+    },
+    "flight/mijbil-the-otter": {
+      "group": "first-flight-prose",
+      "topics": [
+        "animal behaviour",
+        "companionship"
+      ]
+    },
+    "flight/madam-rides-the-bus": {
+      "group": "first-flight-prose",
+      "topics": [
+        "independence",
+        "journey and loss"
+      ]
+    },
+    "flight/the-sermon-at-benares": {
+      "group": "first-flight-prose",
+      "topics": [
+        "grief",
+        "impermanence"
+      ]
+    },
+    "flight/the-proposal": {
+      "group": "first-flight-prose",
+      "topics": [
+        "satire",
+        "conflict and dialogue",
+        "vocabulary in context"
+      ]
+    },
+    "poems/dust-of-snow": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "mood shift",
+        "nature imagery",
+        "rhyme scheme"
+      ]
+    },
+    "poems/fire-and-ice": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "desire and hatred",
+        "symbolism",
+        "rhyme scheme"
+      ]
+    },
+    "poems/a-tiger-in-the-zoo": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "captivity",
+        "contrast",
+        "vocabulary in context",
+        "rhyme scheme"
+      ]
+    },
+    "poems/how-to-tell-wild-animals": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "humour",
+        "irony",
+        "vocabulary in context",
+        "rhyme and rhythm"
+      ]
+    },
+    "poems/the-ball-poem": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "loss",
+        "responsibility"
+      ]
+    },
+    "poems/amanda": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "parental instructions",
+        "imagination",
+        "vocabulary in context",
+        "rhyme scheme"
+      ]
+    },
+    "poems/the-trees": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "freedom",
+        "personification"
+      ]
+    },
+    "poems/fog": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "cat metaphor",
+        "movement"
+      ]
+    },
+    "poems/the-tale-of-custard-the-dragon": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "courage",
+        "ballad and humour"
+      ]
+    },
+    "poems/for-anne-gregory": {
+      "group": "first-flight-poetry",
+      "topics": [
+        "appearance",
+        "inner worth"
+      ]
+    },
+    "footprints/a-triumph-of-surgery": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "overindulgence",
+        "recovery"
+      ]
+    },
+    "footprints/the-thief-s-story": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "trust",
+        "education"
+      ]
+    },
+    "footprints/the-midnight-visitor": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "presence of mind",
+        "suspense"
+      ]
+    },
+    "footprints/a-question-of-trust": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "deception",
+        "irony"
+      ]
+    },
+    "footprints/footprints-without-feet": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "invisibility",
+        "ethics",
+        "vocabulary in context"
+      ]
+    },
+    "footprints/the-making-of-a-scientist": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "curiosity",
+        "experimentation"
+      ]
+    },
+    "footprints/the-necklace": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "appearance",
+        "irony"
+      ]
+    },
+    "footprints/bholi": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "education",
+        "self-respect"
+      ]
+    },
+    "footprints/the-book-that-saved-the-earth": {
+      "group": "footprints-without-feet",
+      "topics": [
+        "misinterpretation",
+        "satire"
+      ]
+    },
+    "english-skills/reading": {
+      "group": "reading",
+      "topics": [
+        "discursive passages",
+        "case-based factual passages",
+        "inference",
+        "vocabulary",
+        "data interpretation"
+      ]
+    },
+    "english-skills/grammar": {
+      "group": "grammar",
+      "topics": [
+        "determiners",
+        "tenses",
+        "modals",
+        "subject verb concord",
+        "reported speech",
+        "adverbs",
+        "phrasal verbs and idioms",
+        "prepositions",
+        "conjunctions",
+        "non-finite verbs and parallel structures",
+        "negation",
+        "word forms and editing",
+        "word choice",
+        "question tags"
+      ]
+    },
+    "english-skills/writing": {
+      "group": "writing",
+      "topics": [
+        "formal letter",
+        "analytical paragraph"
+      ]
+    }
+  },
+  "curriculum": "https://cbseacademic.nic.in/curriculum_2027.html"
+}

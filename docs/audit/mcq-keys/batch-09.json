@@ -1,0 +1,12 @@
+{
+  "sha256": "9a34f9806ab2e8c226e57e63d71261983d2f2240531f7648829d82256a64ca0b",
+  "note": "Checked corresponding vertices, scale factors and intercept ratios. The 2AB = DE item correctly doubles BC from 8 to 16 cm.",
+  "issues": {},
+  "previousSha256": "35a888d0a2c1064166850156d91c75733dab5a5e5a6c17396094a685278bfee7",
+  "resolved": {
+    "11": [
+      "Inconsistent data",
+      "40° is the intended angle, but the stated side lengths give cos Q = (144 + 57.76 − 108)/182.4 ≠ 1/2. Replace absolute lengths by proportionality statements or mark them approximate."
+    ]
+  }
+}

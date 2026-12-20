@@ -1,0 +1,108 @@
+{
+  "paperId": "CBSE-10-241-PRACTICE-016",
+  "registryId": 116,
+  "version": 1,
+  "title": "Practice set 16",
+  "subject": "241",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 14,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Objective questions",
+      "required": 6,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2023-compartment-430-c-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-5-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-4-1-0df57a9550-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-5-1-q010",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-1-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-main-430-4-1-q019",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Very short answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-4-3-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-4-2-q022",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-6-2-q025",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Short answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-6-2-q031",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-4-1-q029",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-5-2-q029",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "label": "Long answers",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-6-1-q033",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "label": "Case studies",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-s-1-q038",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "5d1e7471c47d3ce460d9153c767d7d6558045224ebf8a6e85b0edf6d46e765b7"
+}

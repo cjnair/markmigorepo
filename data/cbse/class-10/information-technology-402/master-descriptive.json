@@ -1,0 +1,3535 @@
+[
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q006",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/communication-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "writing",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 6,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89, Q6",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Write the 7 C’s of Communication.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q006-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q6, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q007",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/self-management-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "self-awareness",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 7,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q7",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "(a) What is emotional intelligence? (b) Name any two skills included in emotional intelligence.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q007-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q7, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q008",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/ict-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "web applications and browser data",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 8,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q8",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "How do ICT skills help us in our day-to-day activities?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q008-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q8, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q009",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/entrepreneurial-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "entrepreneurship",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 9,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q9",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "State the qualities to become a successful entrepreneur.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q009-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q9, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q010",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/green-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "sustainable development",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 10,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q10",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Define the term ‘Sustainable Development’.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q010-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q10, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q011",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/advanced-features-of-writer",
+    "curriculumGroup": "digital-documentation",
+    "topic": "table of contents",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 11,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q11",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What is the significance of the Table of Contents feature in LibreOffice Writer? Discuss briefly.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q011-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q11, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q012",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/analyse-data-using-scenarios-and-goal-seek",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "subtotals",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 12,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q12",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Briefly explain the purpose of the Subtotal tool in the LibreOffice Calc software.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q012-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q12, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q013",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/analyse-data-using-scenarios-and-goal-seek",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "consolidation",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 13,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q13",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Give any two prerequisites before consolidating data in Cale.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q013-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q13, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q014",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/introduction-to-database-management-system",
+    "curriculumGroup": "database-management",
+    "topic": "records",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 14,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q14",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "How are data and information different from each other? Explain with an appropriate example.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q014-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q14, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q015",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/prevent-accidents-and-emergencies",
+    "curriculumGroup": "workplace-safety",
+    "topic": "accidents and emergencies",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 15,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q15",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "List two common causes of electrical accidents at the workplace. State any one measure to prevent them.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q015-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q15, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q016",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/prevent-accidents-and-emergencies",
+    "curriculumGroup": "workplace-safety",
+    "topic": "accidents and emergencies",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 16,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q16",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "J Briefly explain any two general emergency handling procedures at the workplace.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q016-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q16, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q017",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/working-with-images",
+    "curriculumGroup": "digital-documentation",
+    "topic": "wrapping",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 17,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q17",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "You are designing a digital brochure for a school event in LibreOffice Writer. (a) Mention any four ways by which an image file stored on the computer can be inserted into a document. (b) How do the “Wrap Off” and “Wrap Through” text wrapping options differ when placing images alongside text in Writer?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q017-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q17, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q018",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/share-and-review-a-spreadsheet",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "merging",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 18,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 89, Q18",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Mr. Prasanna, a General Manager in a multinational company, has been given two spreadsheets: an original billing file Bill.ods and a reviewed version of the same spreadsheet Rev_Bill.ods. Both contain customer billing details prepared by different teams. Write the steps he should follow to compare these worksheets and identify the differences between them.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q018-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q18, page 21",
+        "page": 21,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q019",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/forms-and-reports",
+    "curriculumGroup": "database-management",
+    "topic": "report wizard",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 19,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 89, Q19",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "With reference to DBMS, answer the following questions: (a) What is the purpose of using reports in DBMS? (b) Can we generate a report from multiple tables in a database? (c) What is a dynamic report? (d) In LibreOffice Base, to insert the current date and time in a report, the steps to be followed are: Step 1: Click inside the Page Header area to activate it. Step 2: Click ____________ > ____________ However, the correct menu item and option names are missing. Identify the correct menu item and option name needed to complete this task.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q019-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q19, page 21",
+        "page": 21,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "symbols"
+    ],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q020",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/workplace-quality-measures",
+    "curriculumGroup": "workplace-safety",
+    "topic": "computer health",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 20,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 89, Q20",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Answer the following questions in the context of Workplace Safety: (a) Mention any two health hazards caused by a high contrast between the computer screen and its surroundings. (b) Suggest one way to avoid contrast problems caused by bright light sources behind the display screen. (c) How can poor sitting posture while using a computer, affect a person’s health? (d) Mention any one way to reduce stress at the workplace.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q020-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q20, page 21",
+        "page": 21,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-main-information-technology-q021",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/working-with-multiple-tables",
+    "curriculumGroup": "database-management",
+    "topic": "referential integrity",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+      "questionNumber": 21,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 89, Q21",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "An electronic gadget shop keeps records of its electronic products, such as mobile phones, laptops, etc., in a table named Gadgets, which has columns for ItemID (Primary key), ItemType (mobile, iPad, Laptop), Size, Quantity, Price and Supplier. It also stores the billing data in another table named Bill, which has columns as BillNo (Primary key), ItemID, Price, CustName and CustPhoneNo. Based on the above, answer the following questions: (a) Name any two columns of the Gadgets table where duplicate values are allowed. (b) Assume that the table Gadgets already contains a product having value of ItemID as I001. Can we enter a new record with value of ItemID as I001? Justify. (c) Is it possible to store photos of the products in a new column of the table, Gadgets? If yes, then suggest a suitable data type to store images. (d) Briefly explain the principle of referential integrity with respect to the tables, Gadgets and Bill.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-main-information-technology-q021-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q21, page 23",
+        "page": 23,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q006",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/communication-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "barriers",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 6,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q6",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Write any one communication barrier and suggest one way to overcome it.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q006-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q6, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q007",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/ict-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "maintenance",
+    "difficulty": "medium",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 7,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q7",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Rajan has the habit of keeping his device plugged in even if it is fully charged. Is this habit advisable for good maintenance of the device? Yes or No. Justify your answer with explanation.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q007-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q7, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q008",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/entrepreneurial-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "myths",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 8,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q8",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Write any two misconceptions about entrepreneurship.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q008-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q8, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q009",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/self-management-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "independent work",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 9,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q9",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "List four steps for effective time management.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q009-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q9, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q010",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/green-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "individual action",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 10,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q10",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "For sustainable development, we have to become responsible consumers and producers. List any four ways that will help us become responsible.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q010-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q10, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q011",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/working-with-images",
+    "curriculumGroup": "digital-documentation",
+    "topic": "cropping",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 11,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q11",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Riya inserted a photograph in her LibreOffice Writer document. The image looks too large and also has unwanted background on the sides. Which two features of LibreOffice Writer should she use to adjust the image size and remove the unwanted parts?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q011-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q11, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual"
+    ],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q012",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/prevent-accidents-and-emergencies",
+    "curriculumGroup": "workplace-safety",
+    "topic": "fire safety",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 12,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q12",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Suppose you are watching a movie in a cinema hall and suddenly thick smoke starts coming out due to a short circuit. The management announces an evacuation. Mention any two general evacuation steps you would follow in this situation.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q012-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q12, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q013",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/linking-spreadsheet-data",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "external data",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 13,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q13",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What is the role of the External Data Dialog box in LibreOffice Calc? Briefly discuss.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q013-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q13, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q014",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/introduction-to-database-management-system",
+    "curriculumGroup": "database-management",
+    "topic": "relational model",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 14,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q14",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "List two important features of the Network Data Model in a Database.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q014-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q14, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q015",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/using-macros-in-spreadsheet",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "macro functions",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 15,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q15",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Briefly discuss the significance of using a Macro as a function in LibreOffice Calc.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q015-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q15, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q016",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/health-safety-and-security-at-workplace",
+    "curriculumGroup": "workplace-safety",
+    "topic": "safety policies",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 16,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q16",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "List any two reasons for having Health, Safety, and Security Programmes or Policies in the workplace.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q016-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q16, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q017",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/advanced-features-of-writer",
+    "curriculumGroup": "digital-documentation",
+    "topic": "templates",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 17,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 89, Q17",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "(a) What is meant by exporting a template in LibreOffice Writer? How is this process different from moving a template from one category folder to another? (b) Describe the step-by-step procedure to export a template using the Templates dialog box in LibreOffice Writer.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q017-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q17, page 21",
+        "page": 21,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q018",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/analyse-data-using-scenarios-and-goal-seek",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "scenarios",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 18,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 89, Q18",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Mr. Rakesh owns a small grocery shop. One of his friends suggested using LibreOffice Calc, which includes What-if Analysis tools such as Multiple Operations. This will help him manage the details of his shop’s stock and analyze the stock data effectively. Help him understand by answering the following questions: (a) What is the use of What-if Analysis tools? (b) What is the use of the Multiple Operations tool in LibreOffice Calc? (c) Select the menu → Multiple Operations to use the Multiple Operations tool. (d) Multiple Operations tool uses (one/two/three) arrays of cells.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q018-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q18, page 21",
+        "page": 21,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q019",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/forms-and-reports",
+    "curriculumGroup": "database-management",
+    "topic": "form wizard",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 19,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 89, Q19",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Sheena wants to maintain the details of her boutique’s customers in a DBMS named LibreOffice Base. She is totally new to the software. Help her understand it by answering the following questions: (a) What is the full form of DBMS? (b) Why should she choose a database to maintain the details? Mention any two points to support your answer. (c) What is the difference between Char and Varchar datatypes in LibreOffice Base? (d) She wants to enter data into a table in an easy and user-friendly manner using a Form object. Mention any two control names that can be used with it.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q019-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q19, page 21",
+        "page": 21,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q020",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/workplace-quality-measures",
+    "curriculumGroup": "workplace-safety",
+    "topic": "air and water",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 20,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 89, Q20",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Proper guidelines must be followed by an organisation to keep the surrounding air and water clean. Mention any four such guidelines.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q020-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q20, page 23",
+        "page": 23,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2026-second-board-exam-information-technology-q021",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/introduction-to-database-management-system",
+    "curriculumGroup": "database-management",
+    "topic": "keys",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+      "paperCode": "89",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+      "questionNumber": 21,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 89, Q21",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Consider the table CUSTOMERS given below and answer the questions that follow: CUSTOMERS CustomerID CustomerName City ContactNumber 111 Amita Delhi 1122334455 222 Rehana Chennai 5432112345 333 Shailja Delhi 1212334344 (a) What is an entity? Name the entity shown above. (b) How many data values are present in the above shown table, CUSTOMER? (c) List two different ways of creating the CUSTOMER table in LibreOffice Base. (d) A new column, bill_datetime, needs to be added to the table shown above to store the billing date and time in a single field. Suggest a suitable datatype and provide justification for your choice.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2026-second-board-exam-information-technology-q021-01.webp",
+        "alt": "Information Technology 2026, Paper 89, Q21, page 23",
+        "page": 23,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "symbols"
+    ],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q006",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/communication-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "communication methods",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 6,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q6",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What is non-verbal communication? Give examples.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q006-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q6, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q007",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/entrepreneurial-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "entrepreneurship",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 7,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q7",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Give any four qualities of a successful entrepreneur.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q007-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q7, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q008",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/ict-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "security",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 8,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q8",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "How can a computer be protected against viruses? Discuss in brief.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q008-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q8, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q009",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/self-management-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "stress",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 9,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q9",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Mention any four simple stress management techniques.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q009-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q9, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q010",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/green-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "sustainable development",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 10,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q10",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Briefly discuss the importance of Sustainable Development.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q010-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q10, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q011",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/advanced-features-of-writer",
+    "curriculumGroup": "digital-documentation",
+    "topic": "templates",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 11,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q11",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What are templates in LibreOffice Writer? What all can be created and saved in a template?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q011-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q11, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q012",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/prevent-accidents-and-emergencies",
+    "curriculumGroup": "workplace-safety",
+    "topic": "accidents and emergencies",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 12,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q12",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Differentiate between Accidents and Emergencies.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q012-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q12, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q013",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/share-and-review-a-spreadsheet",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "sharing",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 13,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q13",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What is the meaning of \"Shared Spreadsheet\" in LibreOffice Calc? Give any two advantages of sharing a spreadsheet.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q013-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q13, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "visually-checked",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q014",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/linking-spreadsheet-data",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "hyperlinks",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 14,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q14",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What is Relative and Absolute Hyperlink in a spreadsheet?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q014-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q14, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q015",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/starting-with-libreoffice-base",
+    "curriculumGroup": "database-management",
+    "topic": "sorting",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 15,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q15",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "With reference to LibreOffice Base, define \"Sorting\" in a table. Also mention its two types.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q015-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q15, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "visually-checked",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q016",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/health-safety-and-security-at-workplace",
+    "curriculumGroup": "workplace-safety",
+    "topic": "hazards",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 16,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89/S, Q16",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Give any two ways to avoid slips and falls at the workplace.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q016-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q16, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q017",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/working-with-images",
+    "curriculumGroup": "digital-documentation",
+    "topic": "editing and positioning images",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 17,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89/S, Q17",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Ankita is designing a birthday card for her friend, in LibreOffice Writer. She inserted a few pictures which she wants to adjust and arrange in different ways. Help her do the same by explaining the following to her: 2+1+1=4 (a) With reference to positioning image in the text, differentiate between Anchoring and Arrangement. (b) What is the effect of Invert Image Filter on the image? (c) What do you mean by Grouping drawing objects?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q017-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q17, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual"
+    ],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q018",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/using-macros-in-spreadsheet",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "recording",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 18,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89/S, Q18",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "In context of LibreOffice Calc, answer the following: (a) (b) (c) Define the term Macros. State any two rules for naming a Macro. Give the steps to record a Macro.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q018-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q18, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q019",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/working-with-multiple-tables",
+    "curriculumGroup": "database-management",
+    "topic": "relationships",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 19,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89/S, Q19",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "While working with multiple tables, you need to set up relationships between the tables of a database. 1+2+1=4 Answer the following questions based on the above information: (a) What is the most important prerequisite for setting a relationship between the two tables? (b) How many types of relationships can be created between two tables? Name any two. (c) While setting up relationship between two tables in LibreOffice Base, what will happen if the data type of common field in both tables is not same?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q019-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q19, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q020",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/workplace-quality-measures",
+    "curriculumGroup": "workplace-safety",
+    "topic": "ergonomics",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 20,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89/S, Q20",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Amit, an office employee, has been experiencing the problem of dry eyes due to long hours spent working on his computer in the office. Guide him by answering the following questions: 1+2+1=4 (a) Define the term ergonomics. (b) Suggest two ergonomically correct measures to avoid the above health issue. (c) What is Occupational Overuse Syndrome?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q020-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q20, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-compartment-information-technology-q021",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/introduction-to-database-management-system",
+    "curriculumGroup": "database-management",
+    "topic": "keys",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-compartment-information-technology",
+      "paperCode": "89/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+      "questionNumber": 21,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89/S, Q21",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Consider the table BOOKS given below and answer the questions that follow: BID 2001 4003 3024 2082 1502 1300 Name God's Gift Millionaire The Chair Morning Tea Nightingale The Truth DOP 2019-05-19 2017-12-21 2020-02-25 2017-11-20 2021-06-15 2020-08-18 Type Inspire Inspire Horror Mystery Biography Mystery Price · 450.00 · 340.00 · 320.00 · 310.00 $ 270.00 $ 510.00 BID - Book Identification, DOP - Date of Purchase: (a) Identify and name the candidate keys from the above table. (b) Identify and write the attribute which is best suitable to be declared as a primary key. (c) Suggest an appropriate data type of the field \"Price\". Justify your answer. (d) Explain in short - BOOLEAN Datatype.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-compartment-information-technology-q021-01.webp",
+        "alt": "Information Technology 2025, Paper 89/S, Q21, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "symbols"
+    ],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q006",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/communication-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "writing",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 6,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q6",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Briefly explain the meaning of any 2 C’s out of the 7 C’s of effective communication.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q006-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q6, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q007",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/self-management-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "stress",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 7,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q7",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What is Stress management?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q007-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q7, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q008",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/ict-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "maintenance",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 8,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q8",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Give any four tips to keep the computer in perfect working condition.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q008-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q8, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q009",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/entrepreneurial-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "entrepreneurship",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 9,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q9",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Mention any four main functions of an entrepreneur.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q009-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q9, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q010",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "employability/green-skills",
+    "curriculumGroup": "employability-skills",
+    "topic": "sustainable development",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 10,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q10",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Explain any two problems related to sustainable development.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q010-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q10, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "6-10",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q011",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/introduction-to-styles",
+    "curriculumGroup": "digital-documentation",
+    "topic": "style categories",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 11,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q11",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Out of various style categories provided by Writer, briefly explain Frame style category in brief.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q011-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q11, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q012",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/using-macros-in-spreadsheet",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "recording",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 12,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q12",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What is a Macro? Give any two rules that should be followed while naming a Macro or module in Calc.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q012-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q12, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q013",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/analyse-data-using-scenarios-and-goal-seek",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "goal seek",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 13,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q13",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What is the main purpose of Goal Seek in Calc? Give an example to support your answer.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q013-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q13, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q014",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/working-with-multiple-tables",
+    "curriculumGroup": "database-management",
+    "topic": "relationships",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 14,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q14",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "What are the important prerequisites for setting a relationship between two tables in LibreOffice Base? Mention any two.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q014-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q14, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q015",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/health-safety-and-security-at-workplace",
+    "curriculumGroup": "workplace-safety",
+    "topic": "hazards",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 15,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q15",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "For a computer workplace, give any two health and safety requirements while using a keyboard.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q015-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q15, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q016",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/workplace-quality-measures",
+    "curriculumGroup": "workplace-safety",
+    "topic": "computer health",
+    "difficulty": "easy",
+    "marks": 2,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 16,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 89, Q16",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "SA",
+    "question": "Excessive use of computers might have a bad impact on your vision. Give any two eye-related problems that might arise due to long hours spent on a computer.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q016-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q16, page 15",
+        "page": 15,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "11-16",
+      "required": 4,
+      "available": 6
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "short recall or direct application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q017",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/working-with-images",
+    "curriculumGroup": "digital-documentation",
+    "topic": "editing and positioning images",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 17,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89, Q17",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "(a) What is the benefit of grouping drawing objects in Writer? (b) Differentiate between text wrapping and image alignment feature in Writer.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q017-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q17, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q018",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/analyse-data-using-scenarios-and-goal-seek",
+    "curriculumGroup": "electronic-spreadsheets",
+    "topic": "consolidation",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 18,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89, Q18",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Mr. Amit, Sales Manager of ABC Sales Corporation has created a spreadsheet in LibreOffice Calc that lists Sales for different years in different regions in different worksheets. He wants to summarize and make certain decisions based on it. Help him by answering the following questions: (a) Which tool in Calc can be used to combine the sales data from multiple sheets into a single summary sheet? (b) Name the Menu Option and Sub-Menu Option that can be used to generate combined summary of all the worksheets. (c) Name the function that can be used to display total of all sales. (d) He wants to open a summary document stored at a different location from within the sheet by clicking on a text stored in a cell. How can it be done?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q018-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q18, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q019",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/prevent-accidents-and-emergencies",
+    "curriculumGroup": "workplace-safety",
+    "topic": "fire safety",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 19,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89, Q19",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Imagine that you have been signed a contract of handling fire safety and emergency in a company. You need to spread awareness on fire safety and emergency handling to the employees. Answer the following questions: (a) Give any two fire prevention measures at the workplace. (b) Give any two basic emergency handling procedures at the workplace.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q019-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q19, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q020",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/working-with-multiple-tables",
+    "curriculumGroup": "database-management",
+    "topic": "relationships",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 20,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 89, Q20",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "(a) Give any two advantages of relating two tables in a database. (b) Explain many-to-many relationship between the tables in a database.",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q020-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q20, page 17",
+        "page": 17,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [],
+    "difficultyBasis": "standard application"
+  },
+  {
+    "id": "cbse-10-402-2025-main-information-technology-q021",
+    "board": "CBSE",
+    "subject": "402",
+    "language": "en",
+    "chapter": "it/introduction-to-database-management-system",
+    "curriculumGroup": "database-management",
+    "topic": "keys",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-402-2025-main-information-technology",
+      "paperCode": "89",
+      "session": "main",
+      "sourcePdf": "2025/Main/Information Technology.pdf",
+      "questionNumber": 21,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 89, Q21",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "type": "LA",
+    "question": "Consider the following table: Table: Student Student_ID Name Age Phone Number S001 Amit 15 9876543210 S002 Priya 16 8765432109 S003 Priya 15 7654321098 Answer the following questions: (a) You are given the task to design the student database for your school in LibreOffice Base. Based on the given table structure, suggest the datatype of student_id and age field that would be suitable to store student’s-id and age respectively. (b) As a database administrator, you need to ensure each student has a unique identifier. Which field in the table would you choose as the primary key and why? (c) Identify the field that can serve as an alternate key. Justify your answer. (d) How many attributes and records are present in the above shown table?",
+    "images": [
+      {
+        "path": "images/written/cbse-10-402-2025-main-information-technology-q021-01.webp",
+        "alt": "Information Technology 2025, Paper 89, Q21, page 19",
+        "page": 19,
+        "role": "prompt"
+      }
+    ],
+    "tables": [],
+    "selection": {
+      "group": "17-21",
+      "required": 3,
+      "available": 5
+    },
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "symbols"
+    ],
+    "difficultyBasis": "standard application"
+  }
+]

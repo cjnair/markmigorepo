@@ -1,0 +1,20 @@
+{
+  "sha256": "2a6470bfc01b30bf247bc162a80e32bfec6f80090b044b9386a53dec55de3f19",
+  "note": "Reviewed reported speech, subject–verb agreement, tense cues and vocabulary. Row 69 has a correct verb but its explanation cites a different sentence.",
+  "issues": {},
+  "previousSha256": "08095d8c1749b33f785fdd45967c13b64a4a0ffe3257366717a1b5585b300e7d",
+  "resolved": {
+    "52": [
+      "Condition",
+      "‘Shine’ agrees with ‘stars’, but ‘shine your dreams’ is awkward without poetic context. Use ‘shine in your dreams’."
+    ],
+    "69": [
+      "Explanation",
+      "Replace ‘started’ with ‘felt’. The supplied sentence reads ‘I felt excited’, establishing the past time."
+    ],
+    "100": [
+      "Explanation",
+      "Glaciers fits the ice clue. The final claim about artificial glaciers is not in the supplied text. Include the excerpt or omit that detail."
+    ]
+  }
+}

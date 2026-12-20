@@ -1,0 +1,28 @@
+{
+  "sha256": "c8db77e20805d10ba6e3f31cab67d6d45748a3e31e2491955ad0dec357cc9d6c",
+  "note": "Checked determiners, modal intent, verb forms, idioms, prepositions, tags and reported speech. Row 88 lacks a natural neutral conditional.",
+  "issues": {},
+  "previousSha256": "ea18dfc6fbefb4df7fd711170041dec7d5c03d87ef945829f3e5c0417f0e9b08",
+  "resolved": {
+    "17": [
+      "Explanation",
+      "Use /j/ as in ‘yes’ if using IPA, or write ‘the y sound in yes’. IPA /y/ denotes a vowel."
+    ],
+    "32": [
+      "Explanation",
+      "‘Only if’ sets a necessary condition. It does not promise the address is recorded every time a message is sent. Explain the commitment as a restriction."
+    ],
+    "88": [
+      "Ambiguity",
+      "‘Would submit’ requires a willingness reading that the prompt does not signal. Use ‘if they submitted’ for an ordinary reported condition. Replace ‘conditional recovery’ with a direct explanation."
+    ],
+    "92": [
+      "Explanation",
+      "The imperative has an implied subject, not an explicit ‘you’. Clarify that the passerby is the intended driver."
+    ],
+    "96": [
+      "Explanation",
+      "Remove the reference to an absence. The prompt mentions only the assignments."
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "sha256": "d9ec57b34273d4b9bf50631f39adfe8b8165feff7d1f222661c8baeb61f0160f",
+  "note": "Reviewed narrative events, tone, vocabulary, imagery and rhyme. Row 66 is the only seven-ending option, but the rhyme analysis needs a stated convention.",
+  "issues": {},
+  "previousSha256": "0db3c07fd9de48175c4c326648701ca6cbcf76e0881e8539f7e2e34a01135d12",
+  "resolved": {
+    "29": [
+      "Condition",
+      "Ask why Mrs Hall nearly falls down the stairs. ‘Trip’ implies an actual misstep rather than a near fall in panic."
+    ],
+    "32": [
+      "Ambiguity",
+      "Cold explains why bare feet were unusual. The boys’ astonishment also concerns footprints appearing without a visible walker. Ask specifically about the weather."
+    ],
+    "45": [
+      "Option",
+      "Keep the meaning and align tenses. Use ‘he could achieve a great deal if he received an education’."
+    ],
+    "59": [
+      "Option",
+      "‘Delight in quiet freedom’ fits the peaceful daydream more closely than ‘excitement’. The explanation supports freedom but not intensity."
+    ],
+    "66": [
+      "Ambiguity",
+      "A treats ‘blissfully’ as separate from ‘sea’ and ‘me’. Explain stressed versus unstressed endings or replace the example. Supply seven endings for every option."
+    ]
+  }
+}

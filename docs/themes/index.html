@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarkMigo · Theme gallery</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#20223e;background:#f7f8fd;margin:0}main{width:min(94%,1540px);margin:32px auto}header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1,h2{letter-spacing:-.04em;margin:0}p{margin:5px 0 20px;color:#5d667f}button,a{font:inherit;cursor:pointer}button,header a{background:white;border:1px solid #d7dae9;color:#4832ae;font-weight:600;padding:10px 16px;border-radius:12px;text-decoration:none}button[aria-pressed=true]{background:#6146df;color:white}section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}article{background:white;border-radius:18px;border:1px solid #e1e5f2;overflow:hidden}article div{padding:18px 20px}article p{margin:4px 0;font-size:15px}img{display:block;width:100%;border-top:1px solid #ddd}body.phone img{width:min(100%,330px);margin:auto}summary{cursor:pointer;font-weight:bold;margin:28px 0 14px}details img{max-width:800px}footer{font-size:14px;color:#54647c}@media(max-width:1000px){section{grid-template-columns:1fr}h1{font-size:27px}}
+</style></head><body><main>
+<header><h1>MarkMigo / Student themes</h1><a href="http://127.0.0.1:8090/">Open local portal ↗</a></header>
+<p>Open <b>Themes</b> in the side menu to choose your look. The screenshots below use a sample account. Select any image to enlarge it.</p>
+<nav><div><button aria-pressed="true">Desktop</button> <button aria-pressed="false">Phone</button></div></nav>
+<section><article><div><h2>Apex</h2><p>A racing coupe, charcoal and orange.</p></div><a href="apex.png"><img src="apex.png" alt="Apex dashboard"></a></article><article><div><h2>Bloom</h2><p>Headphones, flowers and rose pink.</p></div><a href="bloom.png"><img src="bloom.png" alt="Bloom dashboard"></a></article><article><div><h2>Orbit</h2><p>A rocket, ringed planet and deep teal.</p></div><a href="orbit.png"><img src="orbit.png" alt="Orbit dashboard"></a></article></section>
+<details><summary>Compare with the original Daylight theme</summary><a href="daylight.png"><img src="daylight.png" alt="Daylight dashboard"></a></details>
+<footer>Preferences stay in the current browser. Choose Daylight at any time to restore the original design.</footer></main>
+<script>
+const toggle=document.querySelectorAll('button')
+toggle.forEach((b,i)=>b.onclick=()=>{
+ document.body.classList.toggle('phone',i===1)
+ toggle.forEach(t=>t.setAttribute('aria-pressed',t===b))
+ document.querySelectorAll('img').forEach(img=>{const path=img.getAttribute('src').split('.')[0].split('-')[0]+(i?'-phone':'')+'.png';img.src=path;img.parentElement.href=path})
+})
+</script></body></html>

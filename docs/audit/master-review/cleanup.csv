@@ -1,0 +1,80 @@
+id,subject,paperId,reference,status,action,reason,group,retainedId
+cbse-10-184-2023-main-2-6-1-q007-b-iii,184,cbse-10-184-2023-main-2-6-1,"Paper 2/6/1, Q7-b-iii",eligible,remove,repeated task,R01,cbse-10-184-2024-main-2-3-1-q007-a-ii
+cbse-10-184-2024-main-2-5-2-q007-ii,184,cbse-10-184-2024-main-2-5-2,"Paper 2/5/2, Q7-ii",eligible,remove,repeated task,R02,cbse-10-184-2024-main-2-5-1-q007-b-ii
+cbse-10-402-2025-compartment-information-technology-q003-i,402,cbse-10-402-2025-compartment-information-technology,"Paper 89/S, Q3-i",eligible,remove,repeated task,R03,cbse-10-402-2025-main-information-technology-q003-vi
+cbse-10-241-2023-compartment-430-c-q018,241,cbse-10-241-2023-compartment-430-c,"Paper 430/c, Q18",eligible,remove,repeated task,R04,cbse-10-241-2024-main-430-b-maths-basic-for-vi-q017
+cbse-10-241-2023-main-430-2-3-q002,241,cbse-10-241-2023-main-430-2-3,"Paper 430/2/3, Q2",eligible,remove,repeated task,R05,cbse-10-241-2025-main-430-4-1-q015
+cbse-10-241-2023-main-430-6-2-q008,241,cbse-10-241-2023-main-430-6-2,"Paper 430/6/2, Q8",eligible,remove,repeated task,R06,cbse-10-241-2024-main-430-5-1-q005
+cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates-q002,241,cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates,"Paper 430/b, Q2",eligible,remove,repeated task,R07,cbse-10-241-2026-main-1167-430-b-mathematics-basic-q001
+cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates-q007,241,cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates,"Paper 430/b, Q7",eligible,remove,repeated task,R08,cbse-10-241-2024-main-430-b-maths-basic-for-vi-q010
+cbse-10-241-2024-compartment-430-b-s-mathematics-basic-q018,241,cbse-10-241-2024-compartment-430-b-s-mathematics-basic,"Paper 430(B)/S, Q18",eligible,remove,repeated task,R09,cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q015
+cbse-10-241-2024-main-430-1-1-q018,241,cbse-10-241-2024-main-430-1-1,"Paper 430/1/1, Q18",eligible,remove,repeated task,R10,cbse-10-241-2026-second-board-exam-430-7-2-q013
+cbse-10-241-2024-main-430-1-2-q008,241,cbse-10-241-2024-main-430-1-2,"Paper 430/1/2, Q8",eligible,remove,repeated task,R11,cbse-10-241-2025-main-430-4-1-q005
+cbse-10-241-2024-main-430-2-1-q013,241,cbse-10-241-2024-main-430-2-1,"Paper 430/2/1, Q13",eligible,remove,repeated task,R12,cbse-10-241-2026-second-board-exam-430-8-1-q006
+cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q017,241,cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates,"Paper 430(B), Q17",eligible,remove,repeated task,R12,cbse-10-241-2026-second-board-exam-430-8-1-q006
+cbse-10-241-2025-main-430-6-3-q014,241,cbse-10-241-2025-main-430-6-3,"Paper 430/6/3, Q14",eligible,remove,repeated task,R13,cbse-10-241-2025-main-430-6-1-q006
+cbse-10-241-2025-main-430-6-1-q014,241,cbse-10-241-2025-main-430-6-1,"Paper 430/6/1, Q14",eligible,remove,repeated task,R14,cbse-10-241-2026-main-430-1-1-q014
+cbse-10-241-2026-second-board-exam-430-8-1-q007,241,cbse-10-241-2026-second-board-exam-430-8-1,"Paper 430/8/1, Q7",eligible,remove,repeated task,R15,cbse-10-241-2026-main-430-4-2-q009
+cbse-10-041-2023-compartment-30-c-2-q012,041,cbse-10-041-2023-compartment-30-c-2,"Paper 30/c/2, Q12",eligible,remove,repeated task,R16,cbse-10-041-2026-main-30-2-2-q005
+cbse-10-041-2023-compartment-30-c-q016,041,cbse-10-041-2023-compartment-30-c,"Paper 30/c, Q16",eligible,remove,repeated task,R17,cbse-10-041-2026-main-30-2-1-q017
+cbse-10-041-2023-compartment-30-c-q020,041,cbse-10-041-2023-compartment-30-c,"Paper 30/c, Q20",eligible,remove,repeated task,R18,cbse-10-041-2026-main-30-2-1-q019
+cbse-10-041-2023-main-30-b-5-maths-std-for-vi-candidates-q002,041,cbse-10-041-2023-main-30-b-5-maths-std-for-vi-candidates,"Paper 30/b, Q2",eligible,remove,repeated task,R19,cbse-10-041-2023-main-30-4-1-q001
+cbse-10-041-2023-main-30-4-1-q005,041,cbse-10-041-2023-main-30-4-1,"Paper 30/4/1, Q5",eligible,remove,repeated task,R20,cbse-10-041-2026-main-30-2-3-q015
+cbse-10-041-2026-second-board-exam-30-8-2-q006,041,cbse-10-041-2026-second-board-exam-30-8-2,"Paper 30/8/2, Q6",eligible,remove,repeated task,R20,cbse-10-041-2026-main-30-2-3-q015
+cbse-10-041-2024-main-30-5-1-q015,041,cbse-10-041-2024-main-30-5-1,"Paper 30/5/1, Q15",eligible,remove,repeated task,R21,cbse-10-041-2025-main-30-3-3-q004
+cbse-10-041-2024-main-30-b-mathematics-q006,041,cbse-10-041-2024-main-30-b-mathematics,"Paper 30(B), Q6",eligible,remove,repeated task,R22,cbse-10-041-2025-compartment-30-b-s-maths-standard-blind-q018
+cbse-10-041-2025-main-30-3-1-q004,041,cbse-10-041-2025-main-30-3-1,"Paper 30/3/1, Q4",eligible,remove,repeated task,R23,cbse-10-041-2025-main-30-3-2-q012
+cbse-10-041-2025-main-30-3-1-q007,041,cbse-10-041-2025-main-30-3-1,"Paper 30/3/1, Q7",eligible,remove,repeated task,R24,cbse-10-041-2025-main-30-3-2-q004
+cbse-10-041-2025-main-30-3-1-q010,041,cbse-10-041-2025-main-30-3-1,"Paper 30/3/1, Q10",eligible,remove,repeated task,R25,cbse-10-041-2026-second-board-exam-30-7-1-q008
+cbse-10-041-2025-main-30-3-2-q018,041,cbse-10-041-2025-main-30-3-2,"Paper 30/3/2, Q18",eligible,remove,repeated task,R25,cbse-10-041-2026-second-board-exam-30-7-1-q008
+cbse-10-041-2025-main-30-3-1-q014,041,cbse-10-041-2025-main-30-3-1,"Paper 30/3/1, Q14",eligible,remove,repeated task,R26,cbse-10-041-2025-main-30-3-2-q010
+cbse-10-041-2025-main-30-3-2-q008,041,cbse-10-041-2025-main-30-3-2,"Paper 30/3/2, Q8",eligible,remove,repeated task,R27,cbse-10-041-2025-main-30-3-1-q016
+cbse-10-086-2023-main-31-1-1-q006,086,cbse-10-086-2023-main-31-1-1,"Paper 31/1/1, Q6",eligible,remove,repeated task,R28,cbse-10-086-2025-main-31-6-2-q002
+cbse-10-086-2023-main-31-2-1-q004,086,cbse-10-086-2023-main-31-2-1,"Paper 31/2/1, Q4",eligible,remove,repeated task,R29,cbse-10-086-2026-main-31-3-1-q023
+cbse-10-086-2023-main-31-b-5-science-for-vi-q013,086,cbse-10-086-2023-main-31-b-5-science-for-vi,"Paper 31/b/5/science/for/vi, Q13",eligible,remove,repeated task,R30,cbse-10-086-2024-main-31-2-2-q014
+cbse-10-086-2024-main-31-1-1-q006,086,cbse-10-086-2024-main-31-1-1,"Paper 31/1/1, Q6",eligible,remove,repeated task,R31,cbse-10-086-2025-compartment-31-s-3-q005
+cbse-10-086-2024-main-31-3-1-q006,086,cbse-10-086-2024-main-31-3-1,"Paper 31/3/1, Q6",eligible,remove,repeated task,R32,cbse-10-086-2025-main-31-6-1-q004
+cbse-10-086-2024-main-31-4-1-q007,086,cbse-10-086-2024-main-31-4-1,"Paper 31/4/1, Q7",eligible,remove,repeated task,R33,cbse-10-086-2026-second-board-exam-31-b-science-for-v-i-e22026-q002
+cbse-10-086-2024-main-31-5-1-q020,086,cbse-10-086-2024-main-31-5-1,"Paper 31/5/1, Q20",eligible,remove,repeated task,R34,cbse-10-086-2025-compartment-31-b-s-science-blind-q018
+cbse-10-087-2023-main-32-4-1-q019,087,cbse-10-087-2023-main-32-4-1,"Paper 32/4/1, Q19",eligible,remove,repeated task,R35,cbse-10-087-2024-main-32-4-1-q012
+cbse-10-087-2024-main-32-3-1-q005,087,cbse-10-087-2024-main-32-3-1,"Paper 32/3/1, Q5",eligible,remove,repeated task,R36,cbse-10-087-2025-main-32-2-1-q016
+cbse-10-241-2023-compartment-430-c-q012,241,cbse-10-241-2023-compartment-430-c,"Paper 430/c, Q12",eligible,remove,repeated task,R37,cbse-10-041-2025-compartment-30-b-s-maths-standard-blind-q015
+cbse-10-041-2023-main-30-2-1-q019,041,cbse-10-041-2023-main-30-2-1,"Paper 30/2/1, Q19",eligible,remove,repeated task,R38,cbse-10-241-2023-main-430-1-1-q019
+cbse-10-241-2023-main-430-6-1-q010,241,cbse-10-241-2023-main-430-6-1,"Paper 430/6/1, Q10",eligible,remove,repeated task,R39,cbse-10-041-2025-main-30-6-1-q002
+cbse-10-241-2023-main-430-6-1-q018,241,cbse-10-241-2023-main-430-6-1,"Paper 430/6/1, Q18",practice-only,remove,repeated task,R40,cbse-10-041-2024-main-30-4-2-q005
+cbse-10-241-2023-main-430-6-3-q002,241,cbse-10-241-2023-main-430-6-3,"Paper 430/6/3, Q2",eligible,remove,reordered options,R41,cbse-10-041-2023-main-30-4-1-q006
+cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates-q018,241,cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates,"Paper 430/b, Q18",eligible,remove,repeated task,R42,cbse-10-041-2024-compartment-30-b-mathematics-standard-q007
+cbse-10-241-2024-main-430-2-1-q007,241,cbse-10-241-2024-main-430-2-1,"Paper 430/2/1, Q7",eligible,remove,repeated task,R43,cbse-10-041-2026-main-30-4-1-q012
+cbse-10-241-2024-main-430-2-1-q018,241,cbse-10-241-2024-main-430-2-1,"Paper 430/2/1, Q18",eligible,remove,repeated task,R44,cbse-10-041-2026-second-board-exam-30-7-3-q006
+cbse-10-041-2023-main-30-4-1-q009,041,cbse-10-041-2023-main-30-4-1,"Paper 30/4/1, Q9",eligible,remove,repeated task,R44,cbse-10-041-2026-second-board-exam-30-7-3-q006
+cbse-10-241-2024-main-430-3-3-q012,241,cbse-10-241-2024-main-430-3-3,"Paper 430/3/3, Q12",eligible,remove,repeated task,R45,cbse-10-041-2025-main-30-4-1-q013
+cbse-10-041-2024-main-30-3-3-q014,041,cbse-10-041-2024-main-30-3-3,"Paper 30/3/3, Q14",eligible,remove,repeated task,R46,cbse-10-241-2024-main-430-4-3-q007
+cbse-10-041-2023-compartment-30-c-q014,041,cbse-10-041-2023-compartment-30-c,"Paper 30/c, Q14",eligible,remove,repeated task,R47,cbse-10-241-2024-main-430-5-3-q002
+cbse-10-041-2023-main-30-5-1-q013,041,cbse-10-041-2023-main-30-5-1,"Paper 30/5/1, Q13",eligible,remove,repeated task,R48,cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q008
+cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q014,241,cbse-10-241-2025-compartment-430-b-s-maths-basic-blind,"Paper 430(B)/S, Q14",eligible,remove,repeated task,R49,cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q015
+cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q016,241,cbse-10-241-2025-compartment-430-b-s-maths-basic-blind,"Paper 430(B)/S, Q16",eligible,remove,reordered options,R50,cbse-10-041-2026-second-board-exam-30-8-2-q003
+cbse-10-041-2023-main-30-1-1-q016,041,cbse-10-041-2023-main-30-1-1,"Paper 30/1/1, Q16",eligible,remove,repeated task,R51,cbse-10-241-2025-compartment-430-s-1-q010
+cbse-10-241-2025-compartment-430-s-2-q013,241,cbse-10-241-2025-compartment-430-s-2,"Paper 430/S/2, Q13",eligible,remove,repeated task,R52,cbse-10-041-2025-main-30-6-1-q008
+cbse-10-041-2024-main-30-5-2-q003,041,cbse-10-041-2024-main-30-5-2,"Paper 30/5/2, Q3",eligible,remove,repeated task,R53,cbse-10-241-2025-compartment-430-s-3-q001
+cbse-10-041-2024-main-30-3-1-q003,041,cbse-10-041-2024-main-30-3-1,"Paper 30/3/1, Q3",eligible,remove,repeated task,R54,cbse-10-241-2025-main-430-1-3-q005
+cbse-10-041-2024-main-30-3-3-q012,041,cbse-10-041-2024-main-30-3-3,"Paper 30/3/3, Q12",eligible,remove,repeated task,R54,cbse-10-241-2025-main-430-1-3-q005
+cbse-10-041-2023-compartment-30-c-1-q013,041,cbse-10-041-2023-compartment-30-c-1,"Paper 30/c/1, Q13",eligible,remove,repeated task,R55,cbse-10-241-2025-main-430-4-3-q016
+cbse-10-241-2025-main-430-6-1-q012,241,cbse-10-241-2025-main-430-6-1,"Paper 430/6/1, Q12",eligible,remove,repeated task,R56,cbse-10-041-2026-main-30-3-2-q009
+cbse-10-241-2025-main-430-6-3-q004,241,cbse-10-241-2025-main-430-6-3,"Paper 430/6/3, Q4",eligible,remove,repeated task,R57,cbse-10-041-2026-main-30-3-1-q009
+cbse-10-041-2023-compartment-30-c-1-q014,041,cbse-10-041-2023-compartment-30-c-1,"Paper 30/c/1, Q14",eligible,remove,repeated task,R58,cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q016
+cbse-10-041-2026-main-1164-30-b-mathematics-standard-q016,041,cbse-10-041-2026-main-1164-30-b-mathematics-standard,"Paper 30(B), Q16",eligible,remove,repeated task,R59,cbse-10-241-2026-main-1167-430-b-mathematics-basic-q018
+cbse-10-041-2024-main-30-2-1-q008,041,cbse-10-041-2024-main-30-2-1,"Paper 30/2/1, Q8",eligible,remove,repeated task,R60,cbse-10-241-2026-main-430-5-1-q008
+cbse-10-041-2024-main-30-b-mathematics-q014,041,cbse-10-041-2024-main-30-b-mathematics,"Paper 30(B), Q14",eligible,remove,repeated task,R61,cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q013
+cbse-10-184-2023-main-2-4-1-q001-vi,184,cbse-10-184-2023-main-2-4-1,"Paper 2/4/1, Q1-vi",eligible,remove,Mountain hiking detail,,
+cbse-10-184-2023-main-2-4-1-q002-ii,184,cbse-10-184-2023-main-2-4-1,"Paper 2/4/1, Q2-ii",eligible,remove,Ladakh irrigation source,,
+cbse-10-184-2023-main-2-4-1-q002-iv,184,cbse-10-184-2023-main-2-4-1,"Paper 2/4/1, Q2-iv",eligible,remove,Artificial glacier channels,,
+cbse-10-184-2023-main-2-5-1-q002-vi,184,cbse-10-184-2023-main-2-5-1,"Paper 2/5/1, Q2-vi",eligible,remove,Water pollution advice,,
+cbse-10-184-2023-main-2-6-1-q001-i,184,cbse-10-184-2023-main-2-6-1,"Paper 2/6/1, Q1-i",eligible,remove,Burial date estimate,,
+cbse-10-184-2023-main-2-6-1-q001-viii,184,cbse-10-184-2023-main-2-6-1,"Paper 2/6/1, Q1-viii",eligible,remove,Discovery attributed to a named person,,
+cbse-10-184-2024-main-2-1-1-q003-xii,184,cbse-10-184-2024-main-2-1-1,"Paper 2/1/1, Q3-xii",practice-only,remove,Underlined word marked with double asterisks,,
+cbse-10-184-2026-second-board-exam-2-7-1-q001-vii,184,cbse-10-184-2026-second-board-exam-2-7-1,"Paper 2/7/1, Q1-vii",eligible,remove,Peak-hour advice,,
+cbse-10-241-2025-main-430-3-1-q016,241,cbse-10-241-2025-main-430-3-1,"Paper 430/3/1, Q16",eligible,fix,line breaks,,
+cbse-10-241-2025-main-430-3-1-q019,241,cbse-10-241-2025-main-430-3-1,"Paper 430/3/1, Q19",eligible,fix,line breaks,,
+cbse-10-241-2025-main-430-3-1-q020,241,cbse-10-241-2025-main-430-3-1,"Paper 430/3/1, Q20",eligible,fix,line breaks,,
+cbse-10-041-2025-main-30-2-2-q019,041,cbse-10-041-2025-main-30-2-2,"Paper 30/2/2, Q19",eligible,fix,line breaks,,
+cbse-10-041-2025-main-30-2-2-q020,041,cbse-10-041-2025-main-30-2-2,"Paper 30/2/2, Q20",eligible,fix,line breaks,,

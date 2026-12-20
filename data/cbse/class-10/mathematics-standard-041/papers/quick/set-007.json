@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-041-QUICK-007",
+  "registryId": 7,
+  "version": 1,
+  "title": "Quick test 07",
+  "subject": "041",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2024-main-30-2-3-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-2-2-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-3-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-5-1-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-4-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-1-q010",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-4-1-q012",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "bcdbffd48059e01a6738e5fd5d755c5e0c6a07507f12bd3b0061f8742e7db411"
+}

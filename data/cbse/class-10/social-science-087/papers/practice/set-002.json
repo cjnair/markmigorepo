@@ -1,0 +1,97 @@
+{
+  "paperId": "CBSE-10-087-PRACTICE-002",
+  "registryId": 157,
+  "version": 1,
+  "title": "Practice set 02",
+  "subject": "087",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 13,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "History",
+      "required": 4,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2026-main-32-5-1-q003-alt",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-second-board-exam-32-8-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-4-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-5-1-q008",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Geography",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2024-main-32-3-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-second-board-exam-32-8-1-q010",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-4-1-q017",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Political Science",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2026-second-board-exam-32-7-1-q021",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-3-1-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-1-1-q027",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "label": "Economics",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2023-main-32-1-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-1-1-q035",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-4-1-q036",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "1de5f1cf2c676f7f8c959491e5fa9ae0a42d7f522e86c5cd73b1117d36bca53e"
+}

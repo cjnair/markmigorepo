@@ -1,0 +1,108 @@
+{
+  "paperId": "CBSE-10-241-PRACTICE-013",
+  "registryId": 113,
+  "version": 1,
+  "title": "Practice set 13",
+  "subject": "241",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 14,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Objective questions",
+      "required": 6,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2026-main-430-5-3-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-2-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-8-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-8-3-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-5-1-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-compartment-430-b-s-mathematics-basic-q019",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Very short answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-1-2-q023",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-7-3-q025",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-6-1-q022",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Short answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2026-main-430-5-1-q029",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-6-1-q026",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-5-3-q029",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "label": "Long answers",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-5-1-q033",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "label": "Case studies",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-7-1-q038",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "790bea2ac931b274b840361bd01a29229182c1a55c99d7d7d7bc74e245232679"
+}

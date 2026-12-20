@@ -1,0 +1,204 @@
+{
+  "paperId": "CBSE-10-041-FULL-009",
+  "registryId": 79,
+  "version": 1,
+  "title": "Full mock 09",
+  "subject": "041",
+  "paperType": "full",
+  "durationMinutes": 180,
+  "totalQuestions": 38,
+  "totalMarks": 80,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Objective questions",
+      "required": 20,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-2-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-2-2-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-6-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-4-2-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-4-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-compartment-30-s-2-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-4-1-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-7-1-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-compartment-30-s-2-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-3-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-s-1-q010",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-8-1-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-s-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-6-1-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-6-3-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-1-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-3-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-1-q019",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Very short answers",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-b-s-maths-standard-blind-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q023",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-1-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-5-1-q021",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q025",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Short answers",
+      "required": 6,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q030",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-1-q026",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-3-1-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-b-s-maths-standard-blind-q026",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-1-q031",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "label": "Long answers",
+      "required": 4,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q033",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-1-q032",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-2-q035",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-1-q032",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "label": "Case studies",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q036",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-1-q038",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-1-q038",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "d002d0a15357f153e0d62ce79121c080ca120fd41a5fd709788ae9401d778a70"
+}

@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-241-QUICK-005",
+  "registryId": 26,
+  "version": 1,
+  "title": "Quick test 05",
+  "subject": "241",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2024-main-430-b-maths-basic-for-vi-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-1-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-4-1-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-1-3-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-compartment-430-s-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-compartment-430-c-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-2-1-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-main-430-1-1-q019",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-5-2-q017",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "d5fdb501e5cbedb44e78c82de092196a31d8ff8821e534d4f8c28983fea85c3d"
+}

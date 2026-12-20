@@ -1,0 +1,108 @@
+{
+  "paperId": "CBSE-10-041-PRACTICE-020",
+  "registryId": 90,
+  "version": 1,
+  "title": "Practice set 20",
+  "subject": "041",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 14,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Objective questions",
+      "required": 6,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-s-1-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-2-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-2-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-compartment-30-b-mathematics-standard-q019",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Very short answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-s-1-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-1164-30-b-mathematics-standard-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-3-q025",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Short answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-2-1-q031",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q030",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-1-q030",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "label": "Long answers",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-main-30-5-1-q033",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "label": "Case studies",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-main-1164-30-b-mathematics-standard-q036",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "44a57dbf61c90b948163d1e4bc08efcb353cc44f447de1a69b1a5c4444fcb87a"
+}

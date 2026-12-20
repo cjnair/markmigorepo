@@ -1,0 +1,12 @@
+{
+  "sha256": "2674bf915d7955283520a702dc28911fceda09a7c135f1ea79e9aa280c18d36f",
+  "note": "Recounted dice, card and lottery outcomes, then checked discriminants and rational roots. For row 89 the first equation reduces to x² = 0.",
+  "issues": {},
+  "previousSha256": "f6f56ac8d1da23fdf8803dde1c0b5f70373e4c477e220eb0d15d20c3c32437bc",
+  "resolved": {
+    "46": [
+      "Ambiguous",
+      "B is defensible, but nonnegativity of the complement gives 1 − 0.2p ≥ 0 directly from R. Replace the reason with an unrelated fact to avoid a plausible A."
+    ]
+  }
+}

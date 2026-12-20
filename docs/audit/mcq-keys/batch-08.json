@@ -1,0 +1,20 @@
+{
+  "sha256": "6d99f36dd12fcba8e04735afe4e44b2406c70b9304589ca31ede314084811a18",
+  "note": "Checked median positions against the unsorted frequency table, surface areas, volumes and corresponding sides in similar triangles.",
+  "issues": {},
+  "previousSha256": "a5084393dad267e68f6ba18805b9603c67745038b831a85da98f04adee46b4f1",
+  "resolved": {
+    "13": [
+      "Condition",
+      "15 is an estimate only. Ask students to estimate the median using the empirical relation. Mean and mode alone cannot determine it."
+    ],
+    "86": [
+      "Diagram",
+      "8 cm follows from the intended scale factor. But LM = 45, MN = 63 and LN = 72 imply cos M = 1/7, incompatible with 130°. Redraw with consistent data before grading."
+    ],
+    "89": [
+      "Diagram",
+      "8 cm follows from the intended scale factor. But LM = 45, MN = 63 and LN = 72 imply cos M = 1/7, incompatible with 130°. Redraw with consistent data before grading."
+    ]
+  }
+}

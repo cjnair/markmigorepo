@@ -1,0 +1,5 @@
+{
+  "sha256": "47c2b132c4652883f181df2ee031c934d45ef3670ce8a680a25185b40e29c1e1",
+  "note": "Checked sector areas and arc lengths against the central-angle fraction, including the two figures. Checked AP differences and reverse indexing. Row 95 correctly rejects 168 because the tenth term from the end is 171.",
+  "issues": {}
+}

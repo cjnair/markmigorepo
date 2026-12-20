@@ -1,0 +1,82 @@
+{
+  "paperId": "CBSE-10-184-FULL-001",
+  "registryId": 166,
+  "version": 2,
+  "title": "Full mock 01",
+  "subject": "184",
+  "paperType": "full",
+  "durationMinutes": 180,
+  "totalQuestions": 11,
+  "totalMarks": 80,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Reading skills",
+      "required": 2,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2026-main-2-4-1-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-main-2-1-1-q002",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Grammar and creative writing",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-main-2-2-1-q003-grammar",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-1-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-second-board-exam-2-7-1-q005",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Literature",
+      "required": 6,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-main-2-4-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-2-1-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-main-2-5-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-3-1-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-4-1-q010",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-1-1-q011",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "cc806e17ed655fc07350427f99793c353ecdf85ed624b6bdf144d099366fd8b2"
+}

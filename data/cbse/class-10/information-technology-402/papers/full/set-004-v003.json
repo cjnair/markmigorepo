@@ -1,0 +1,257 @@
+{
+  "paperId": "CBSE-10-402-FULL-004",
+  "registryId": 184,
+  "version": 3,
+  "title": "Full mock 04",
+  "subject": "402",
+  "paperType": "full",
+  "durationMinutes": 120,
+  "totalQuestions": 46,
+  "totalMarks": 50,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "Q1",
+      "label": "Employability",
+      "required": 4,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q001-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q001-iii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2023-main-89-information-technology-q001-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q001-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2023-main-89-information-technology-q001-vi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q001-iii",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "Q2",
+      "label": "Documentation",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q002-i",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q002-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q002-v",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q002-vi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q002-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q002-iv",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "Q3",
+      "label": "Spreadsheets",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2024-main-89-information-technology-q003-vi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q003-vi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2024-main-89-information-technology-q003-iii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q003-i",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2023-main-89-information-technology-q003-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q003-ii",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "Q4",
+      "label": "Databases",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q004-i",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q004-vi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q004-iv",
+          "version": 2
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q004-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q004-iv",
+          "version": 2
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q004-i",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "Q5",
+      "label": "Safety",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q005-i",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q005-vi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q005-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q005-vi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q005-i",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q005-iv",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "Q6–10",
+      "label": "Employability",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q010",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "Q11–16",
+      "label": "Subject skills",
+      "required": 4,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-main-information-technology-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q012",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "Q17–21",
+      "label": "Long answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-main-information-technology-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2026-second-board-exam-information-technology-q021",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-402-2025-compartment-information-technology-q020",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "f6d4c42bb9fef2196ebab61925346bdb4c578a76d309aabebc2f80e39d088423"
+}

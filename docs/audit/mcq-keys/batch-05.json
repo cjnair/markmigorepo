@@ -1,0 +1,32 @@
+{
+  "sha256": "ea456dbb5eed02117a5a33196ac085425f4f942dd82cbcaca25a950e1f071fc4",
+  "note": "Verified line intersections, root relations, graph intercepts and complements. Six polynomial keys rely on nonreal roots. These are domain warnings, not letter changes.",
+  "issues": {},
+  "previousSha256": "d19c8fd178f5ebc6df99ff741eb28705774c4d37400ff92c3351cb6c3d1d9b0b",
+  "resolved": {
+    "29": [
+      "Domain",
+      "Coefficient calculation is correct, but the discriminant is −71. No real zeroes exist. Use a real-root example or explicitly allow complex roots."
+    ],
+    "52": [
+      "Domain",
+      "Coefficient calculation is correct, but the discriminant is −12 at k = 4. No real zeroes exist. Use a real-root example or explicitly allow complex roots."
+    ],
+    "59": [
+      "Domain",
+      "Coefficient calculation is correct, but the discriminant is −4/3 at p = 2/3. No real zeroes exist. Use a real-root example or explicitly allow complex roots."
+    ],
+    "60": [
+      "Domain",
+      "Coefficient calculation is correct, but the discriminant is −20. No real zeroes exist. Use a real-root example or explicitly allow complex roots."
+    ],
+    "61": [
+      "Domain",
+      "Coefficient calculation is correct, but the discriminant is −4/3 at p = 2/3. No real zeroes exist. Use a real-root example or explicitly allow complex roots."
+    ],
+    "64": [
+      "Domain",
+      "Coefficient calculation is correct, but the discriminant is −28 at k = 0. No real zeroes exist. Use a real-root example or explicitly allow complex roots."
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "paperId": "CBSE-10-184-PRACTICE-005",
+  "registryId": 175,
+  "version": 2,
+  "title": "Practice set 05",
+  "subject": "184",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 4,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Reading skills",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-main-2-3-1-q001",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Grammar and creative writing",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-main-2-4-1-q003-grammar",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Literature",
+      "required": 2,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2026-main-2-2-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-4-1-q007",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "295b0c6e0b29ac54d0491ec216513e4a91a6c632b53e6cc97d0aa8fec1d30a1e"
+}

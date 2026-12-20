@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-241-QUICK-002",
+  "registryId": 23,
+  "version": 1,
+  "title": "Quick test 02",
+  "subject": "241",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "guest",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2024-compartment-430-b-s-mathematics-basic-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-compartment-430-b-s-mathematics-basic-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-s-1-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-main-430-3-1-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-4-1-0df57a9550-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-2-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-6-2-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-main-430-5-2-q009",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "10082ff0671cccf109edbeb839be3dca539a788e0024d17ce3a695712957f159"
+}

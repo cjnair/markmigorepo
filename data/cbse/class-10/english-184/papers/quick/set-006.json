@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-184-QUICK-006",
+  "registryId": 57,
+  "version": 1,
+  "title": "Quick test 06",
+  "subject": "184",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2026-main-2-1-1-q003-x",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-3-1-q007-a-iii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-main-2-4-1-q001-viii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2024-main-2-4-3-q007-b-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-2-1-q006-a-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-1-1-q006-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2024-main-2-5-1-q007-b-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-4-1-q007-b-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-main-2-2-1-q006-a-iv",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2023-main-2-1-1-q007-i",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "3b765fc4ed50c3345c1b57b5c9be9513df29d208f1cb845c5d663bb97e17df9b"
+}

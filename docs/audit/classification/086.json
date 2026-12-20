@@ -1,0 +1,148 @@
+{
+  "session": "2026-27",
+  "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+  "chapters": {
+    "science/chemical-reactions-and-equations": {
+      "group": "chemistry",
+      "topics": [
+        "balancing",
+        "reaction types",
+        "redox",
+        "heat exchange",
+        "state symbols in equations"
+      ]
+    },
+    "science/acids-bases-and-salts": {
+      "group": "chemistry",
+      "topics": [
+        "indicators",
+        "neutralisation",
+        "pH",
+        "common salts",
+        "properties of acids and bases"
+      ]
+    },
+    "science/metals-and-non-metals": {
+      "group": "chemistry",
+      "topics": [
+        "properties",
+        "reactivity series",
+        "ionic bonding",
+        "metallurgy",
+        "corrosion",
+        "metal and non-metal oxides",
+        "electron configuration",
+        "alloys"
+      ]
+    },
+    "science/carbon-and-its-compounds": {
+      "group": "chemistry",
+      "topics": [
+        "covalent bonding",
+        "homologous series",
+        "nomenclature",
+        "reactions",
+        "ethanol and ethanoic acid",
+        "soaps and detergents",
+        "saturated and unsaturated hydrocarbons",
+        "structural isomers"
+      ]
+    },
+    "science/life-processes": {
+      "group": "biology",
+      "topics": [
+        "nutrition",
+        "respiration",
+        "transport",
+        "excretion"
+      ]
+    },
+    "science/control-and-coordination": {
+      "group": "biology",
+      "topics": [
+        "nervous system",
+        "reflexes",
+        "hormones",
+        "tropisms"
+      ]
+    },
+    "science/how-do-organisms-reproduce": {
+      "group": "biology",
+      "topics": [
+        "asexual reproduction",
+        "flowering plants",
+        "human reproduction",
+        "reproductive health",
+        "DNA copying and variation"
+      ]
+    },
+    "science/heredity": {
+      "group": "biology",
+      "topics": [
+        "Mendelian inheritance",
+        "traits",
+        "sex determination",
+        "variation and survival"
+      ]
+    },
+    "science/light-reflection-and-refraction": {
+      "group": "physics",
+      "topics": [
+        "mirror diagrams",
+        "mirror formula",
+        "refraction",
+        "refractive index",
+        "lens diagrams",
+        "lens formula",
+        "lens power",
+        "reflection"
+      ]
+    },
+    "science/the-human-eye-and-the-colourful-world": {
+      "group": "physics",
+      "topics": [
+        "vision defects",
+        "corrections",
+        "prisms",
+        "dispersion",
+        "scattering",
+        "eye structure and accommodation"
+      ]
+    },
+    "science/electricity": {
+      "group": "physics",
+      "topics": [
+        "current and voltage",
+        "Ohm law",
+        "resistivity",
+        "series circuits",
+        "parallel circuits",
+        "heating",
+        "power"
+      ]
+    },
+    "science/magnetic-effects-of-electric-current": {
+      "group": "physics",
+      "topics": [
+        "magnetic fields",
+        "solenoids",
+        "force on conductors",
+        "Fleming left hand rule",
+        "AC and DC",
+        "domestic circuits",
+        "magnetic force on a charged particle"
+      ]
+    },
+    "science/our-environment": {
+      "group": "environment",
+      "topics": [
+        "ecosystems",
+        "food chains",
+        "ozone",
+        "waste management"
+      ]
+    }
+  },
+  "markingScheme": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Science-MS.pdf",
+  "scopeNote": "Use the detailed Units II and IV with sample marking scheme Q15, 34 and 36–38 to interpret the conflicting teacher note. Keep formative material separate."
+}

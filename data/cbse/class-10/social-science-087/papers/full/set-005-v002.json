@@ -1,0 +1,197 @@
+{
+  "paperId": "CBSE-10-087-FULL-005",
+  "registryId": 155,
+  "version": 2,
+  "title": "Full mock 05",
+  "subject": "087",
+  "paperType": "full",
+  "durationMinutes": 180,
+  "totalQuestions": 38,
+  "totalMarks": 80,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "History",
+      "required": 9,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2026-main-32-4-1-q003-alt",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2023-main-32-6-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-2-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2023-main-32-1-1-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-second-board-exam-32-7-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-4-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-3-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-1-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-2-1-q010",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Geography",
+      "required": 10,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2025-main-32-6-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2025-main-32-4-2-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2025-main-32-3-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2025-main-32-4-1-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2023-main-32-1-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2025-main-32-2-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-1-1-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-5-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-2-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-2-1-q018",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Political Science",
+      "required": 9,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2023-main-32-1-2-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2025-main-32-3-1-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2024-main-32-4-1-q013",
+          "version": 2
+        },
+        {
+          "questionId": "cbse-10-087-2023-main-32-2-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-second-board-exam-32-7-1-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-3-1-q023",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-5-1-q026",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-5-1-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-1-1-q028",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "label": "Economics",
+      "required": 10,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2024-main-32-1-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-4-1-q033",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2024-main-32-1-1-q019",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2023-main-32-6-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-second-board-exam-32-8-1-q032",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2024-main-32-1-2-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-2-1-q036",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-second-board-exam-32-7-1-q036",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-5-1-q035",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-2-1-q038",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "cc7413efb8322ed6790c398d53fc853cb4ec7694697cd9211cee09d06981b2dd"
+}

@@ -1,0 +1,12 @@
+{
+  "sha256": "e158fd43afba33863473038ec1333a58cc29150ae4257760eab790503bd36da7",
+  "note": "Checked carbon structures, balanced reactions and oxidation states. Water electrolysis gives a 1:8 hydrogen-to-oxygen mass ratio and 2:1 volume ratio.",
+  "issues": {},
+  "previousSha256": "0fb70d7c48d2853247c5a8340d14d5cc56f71cdac4b4eb782796ce13ddb05320",
+  "resolved": {
+    "55": [
+      "Explanation",
+      "Give the missing counterexample. Quicklime reacting with water releases heat without producing visible light."
+    ]
+  }
+}

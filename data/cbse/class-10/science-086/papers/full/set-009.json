@@ -1,0 +1,194 @@
+{
+  "paperId": "CBSE-10-086-FULL-009",
+  "registryId": 129,
+  "version": 1,
+  "title": "Full mock 09",
+  "subject": "086",
+  "paperType": "full",
+  "durationMinutes": 180,
+  "totalQuestions": 39,
+  "totalMarks": 80,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Biology",
+      "required": 16,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2025-main-31-5-1-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2025-main-31-3-1-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-1-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-main-31-b-science-vi-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-b-science-for-v-i-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-3-3-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-1-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-3-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2023-main-31-b-5-science-for-vi-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-1-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-3-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-5-1-q010",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-3-1-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-3-1-q016",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Chemistry",
+      "required": 13,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2025-compartment-31-s-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2023-compartment-31-b-c-science-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-b-science-for-v-i-e22026-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2025-main-31-b-science-for-visually-impaired-candidates-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-2-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-7-3-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2025-main-31-5-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-1-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-4-2-q025",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-4-1-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-1-2-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-1-q028",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-1-q029",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Physics",
+      "required": 10,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2023-main-31-b-5-science-for-vi-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-main-31-2-2-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2023-main-31-4-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-4-3-q034",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-1-q034",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-1-q036",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-1-q037",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-5-3-q036",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-7-1-q038",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-1-3-q039",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "a1deae078e44953ce2a60e768390a8870c84017d600ac55e88b6c8316213f599"
+}

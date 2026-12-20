@@ -1,0 +1,4071 @@
+{
+  "session": "2026-27",
+  "subjects": {
+    "041": {
+      "total": 849,
+      "images": 93,
+      "eligible": 808,
+      "practice-only": 41,
+      "needs-review": 0,
+      "chapter": {
+        "math/areas-related-to-circles": {
+          "total": 51,
+          "images": 2,
+          "eligible": 48,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "math/arithmetic-progressions": {
+          "total": 71,
+          "images": 0,
+          "eligible": 71,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/circles": {
+          "total": 76,
+          "images": 38,
+          "eligible": 73,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "math/coordinate-geometry": {
+          "total": 71,
+          "images": 5,
+          "eligible": 68,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "math/introduction-to-trigonometry": {
+          "total": 91,
+          "images": 2,
+          "eligible": 87,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "math/pair-of-linear-equations-in-two-variables": {
+          "total": 56,
+          "images": 2,
+          "eligible": 50,
+          "practice-only": 6,
+          "needs-review": 0
+        },
+        "math/polynomials": {
+          "total": 76,
+          "images": 8,
+          "eligible": 74,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "math/probability": {
+          "total": 77,
+          "images": 1,
+          "eligible": 76,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "math/quadratic-equations": {
+          "total": 35,
+          "images": 0,
+          "eligible": 35,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/real-numbers": {
+          "total": 63,
+          "images": 1,
+          "eligible": 61,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "math/some-applications-of-trigonometry": {
+          "total": 22,
+          "images": 1,
+          "eligible": 20,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "math/statistics": {
+          "total": 47,
+          "images": 1,
+          "eligible": 32,
+          "practice-only": 15,
+          "needs-review": 0
+        },
+        "math/surface-areas-and-volumes": {
+          "total": 39,
+          "images": 4,
+          "eligible": 39,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/triangles": {
+          "total": 74,
+          "images": 28,
+          "eligible": 74,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "curriculumGroup": {
+        "algebra": {
+          "total": 238,
+          "images": 10,
+          "eligible": 230,
+          "practice-only": 8,
+          "needs-review": 0
+        },
+        "coordinate-geometry": {
+          "total": 71,
+          "images": 5,
+          "eligible": 68,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "geometry": {
+          "total": 150,
+          "images": 66,
+          "eligible": 147,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "mensuration": {
+          "total": 90,
+          "images": 6,
+          "eligible": 87,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "number-systems": {
+          "total": 63,
+          "images": 1,
+          "eligible": 61,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "statistics-and-probability": {
+          "total": 124,
+          "images": 2,
+          "eligible": 108,
+          "practice-only": 16,
+          "needs-review": 0
+        },
+        "trigonometry": {
+          "total": 113,
+          "images": 3,
+          "eligible": 107,
+          "practice-only": 6,
+          "needs-review": 0
+        }
+      },
+      "topic": {
+        "AAA similarity": {
+          "total": 27,
+          "images": 11,
+          "eligible": 27,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "HCF and LCM": {
+          "total": 35,
+          "images": 0,
+          "eligible": 35,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "SAS similarity": {
+          "total": 6,
+          "images": 3,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "SSS similarity": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "arc length": {
+          "total": 13,
+          "images": 0,
+          "eligible": 13,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "basic proportionality theorem": {
+          "total": 20,
+          "images": 11,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "checking roots": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "chords and central angles": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "circle area and circumference": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "combined solids": {
+          "total": 13,
+          "images": 4,
+          "eligible": 13,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "common difference": {
+          "total": 14,
+          "images": 0,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "common tangents": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "complementary events": {
+          "total": 18,
+          "images": 0,
+          "eligible": 18,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "cone dimensions": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "consistency": {
+          "total": 39,
+          "images": 0,
+          "eligible": 39,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "converse of BPT": {
+          "total": 2,
+          "images": 1,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "corresponding sides and angles": {
+          "total": 14,
+          "images": 2,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "cumulative frequency": {
+          "total": 8,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "depression": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "discriminant": {
+          "total": 22,
+          "images": 0,
+          "eligible": 22,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "distance formula": {
+          "total": 43,
+          "images": 2,
+          "eligible": 43,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "elevation": {
+          "total": 11,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "elimination": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "empirical mean-median-mode relation": {
+          "total": 20,
+          "images": 0,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "equal tangents": {
+          "total": 14,
+          "images": 8,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "exposed area": {
+          "total": 18,
+          "images": 0,
+          "eligible": 18,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "factorisation": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "favourable outcomes": {
+          "total": 32,
+          "images": 0,
+          "eligible": 32,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "forming a quadratic polynomial": {
+          "total": 16,
+          "images": 0,
+          "eligible": 16,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "geometric probability": {
+          "total": 1,
+          "images": 1,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "graphical solution": {
+          "total": 2,
+          "images": 1,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "grouped mean": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "heights and distances": {
+          "total": 9,
+          "images": 1,
+          "eligible": 8,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "identifying an AP": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "identities": {
+          "total": 30,
+          "images": 0,
+          "eligible": 30,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "inscribed polygons": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "internal section formula": {
+          "total": 13,
+          "images": 2,
+          "eligible": 10,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "irrationality proofs": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "lines and intercepts": {
+          "total": 7,
+          "images": 1,
+          "eligible": 1,
+          "practice-only": 6,
+          "needs-review": 0
+        },
+        "median": {
+          "total": 4,
+          "images": 1,
+          "eligible": 0,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "midpoint": {
+          "total": 15,
+          "images": 1,
+          "eligible": 15,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "missing terms": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "mode": {
+          "total": 3,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "nth term": {
+          "total": 26,
+          "images": 0,
+          "eligible": 26,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "polynomial evaluation and degree": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "prime factorisation": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "primes and composites": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "probability bounds": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "radius and tangent": {
+          "total": 59,
+          "images": 30,
+          "eligible": 59,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "rational and irrational numbers": {
+          "total": 9,
+          "images": 1,
+          "eligible": 8,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "ratios": {
+          "total": 5,
+          "images": 2,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "relations between ratios": {
+          "total": 19,
+          "images": 0,
+          "eligible": 19,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sample space": {
+          "total": 20,
+          "images": 0,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sectors": {
+          "total": 28,
+          "images": 2,
+          "eligible": 27,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "segments": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "shaded regions": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "similar figures": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "standard angles": {
+          "total": 36,
+          "images": 0,
+          "eligible": 33,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "standard form": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "substitution": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sum of n terms": {
+          "total": 16,
+          "images": 0,
+          "eligible": 16,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ungrouped mean": {
+          "total": 9,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 9,
+          "needs-review": 0
+        },
+        "units digits and powers": {
+          "total": 8,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "variation of ratios": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "volume and capacity": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "word problems": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "zeroes and coefficients": {
+          "total": 30,
+          "images": 0,
+          "eligible": 30,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "zeroes and graphs": {
+          "total": 28,
+          "images": 8,
+          "eligible": 28,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "year": {
+        "2023": {
+          "total": 152,
+          "images": 19,
+          "eligible": 148,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "2024": {
+          "total": 199,
+          "images": 11,
+          "eligible": 186,
+          "practice-only": 13,
+          "needs-review": 0
+        },
+        "2025": {
+          "total": 258,
+          "images": 21,
+          "eligible": 239,
+          "practice-only": 19,
+          "needs-review": 0
+        },
+        "2026": {
+          "total": 240,
+          "images": 42,
+          "eligible": 235,
+          "practice-only": 5,
+          "needs-review": 0
+        }
+      }
+    },
+    "241": {
+      "total": 757,
+      "images": 54,
+      "eligible": 736,
+      "practice-only": 21,
+      "needs-review": 0,
+      "chapter": {
+        "math/areas-related-to-circles": {
+          "total": 45,
+          "images": 5,
+          "eligible": 45,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/arithmetic-progressions": {
+          "total": 46,
+          "images": 0,
+          "eligible": 46,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/circles": {
+          "total": 58,
+          "images": 16,
+          "eligible": 56,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "math/coordinate-geometry": {
+          "total": 73,
+          "images": 0,
+          "eligible": 73,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/introduction-to-trigonometry": {
+          "total": 80,
+          "images": 0,
+          "eligible": 79,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "math/pair-of-linear-equations-in-two-variables": {
+          "total": 48,
+          "images": 0,
+          "eligible": 42,
+          "practice-only": 6,
+          "needs-review": 0
+        },
+        "math/polynomials": {
+          "total": 60,
+          "images": 13,
+          "eligible": 59,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "math/probability": {
+          "total": 70,
+          "images": 0,
+          "eligible": 70,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/quadratic-equations": {
+          "total": 52,
+          "images": 0,
+          "eligible": 52,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/real-numbers": {
+          "total": 68,
+          "images": 0,
+          "eligible": 68,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/some-applications-of-trigonometry": {
+          "total": 17,
+          "images": 2,
+          "eligible": 17,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/statistics": {
+          "total": 46,
+          "images": 1,
+          "eligible": 37,
+          "practice-only": 9,
+          "needs-review": 0
+        },
+        "math/surface-areas-and-volumes": {
+          "total": 42,
+          "images": 5,
+          "eligible": 42,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "math/triangles": {
+          "total": 52,
+          "images": 12,
+          "eligible": 50,
+          "practice-only": 2,
+          "needs-review": 0
+        }
+      },
+      "curriculumGroup": {
+        "algebra": {
+          "total": 206,
+          "images": 13,
+          "eligible": 199,
+          "practice-only": 7,
+          "needs-review": 0
+        },
+        "coordinate-geometry": {
+          "total": 73,
+          "images": 0,
+          "eligible": 73,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "geometry": {
+          "total": 110,
+          "images": 28,
+          "eligible": 106,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "mensuration": {
+          "total": 87,
+          "images": 10,
+          "eligible": 87,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "number-systems": {
+          "total": 68,
+          "images": 0,
+          "eligible": 68,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "statistics-and-probability": {
+          "total": 116,
+          "images": 1,
+          "eligible": 107,
+          "practice-only": 9,
+          "needs-review": 0
+        },
+        "trigonometry": {
+          "total": 97,
+          "images": 2,
+          "eligible": 96,
+          "practice-only": 1,
+          "needs-review": 0
+        }
+      },
+      "topic": {
+        "AAA similarity": {
+          "total": 10,
+          "images": 3,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "HCF and LCM": {
+          "total": 32,
+          "images": 0,
+          "eligible": 32,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "SAS similarity": {
+          "total": 4,
+          "images": 1,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "SSS similarity": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "arc length": {
+          "total": 13,
+          "images": 1,
+          "eligible": 13,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "axes and coordinates": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "basic proportionality theorem": {
+          "total": 17,
+          "images": 7,
+          "eligible": 17,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "checking roots": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "chords and central angles": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "circle area and circumference": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "class intervals and class marks": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "combined solids": {
+          "total": 10,
+          "images": 3,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "common difference": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "complementary events": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "cone dimensions": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "consistency": {
+          "total": 32,
+          "images": 0,
+          "eligible": 32,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "corresponding sides and angles": {
+          "total": 10,
+          "images": 1,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "cumulative frequency": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "depression": {
+          "total": 2,
+          "images": 1,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "discriminant": {
+          "total": 34,
+          "images": 0,
+          "eligible": 34,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "distance formula": {
+          "total": 42,
+          "images": 0,
+          "eligible": 42,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "elevation": {
+          "total": 12,
+          "images": 1,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "elimination": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "empirical mean-median-mode relation": {
+          "total": 14,
+          "images": 0,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "equal tangents": {
+          "total": 8,
+          "images": 3,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "exposed area": {
+          "total": 18,
+          "images": 2,
+          "eligible": 18,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "factorisation": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "favourable outcomes": {
+          "total": 32,
+          "images": 0,
+          "eligible": 32,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "forming a quadratic polynomial": {
+          "total": 14,
+          "images": 0,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "graphical solution": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "grouped mean": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "heights and distances": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "identities": {
+          "total": 24,
+          "images": 0,
+          "eligible": 23,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "internal section formula": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "irrationality proofs": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "lines and intercepts": {
+          "total": 6,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 6,
+          "needs-review": 0
+        },
+        "median": {
+          "total": 11,
+          "images": 1,
+          "eligible": 6,
+          "practice-only": 5,
+          "needs-review": 0
+        },
+        "midpoint": {
+          "total": 19,
+          "images": 0,
+          "eligible": 19,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "midpoint theorem": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "missing terms": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "mode": {
+          "total": 5,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "nth term": {
+          "total": 27,
+          "images": 0,
+          "eligible": 27,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "parallel lines through a point": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "polynomial evaluation and degree": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "prime factorisation": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "primes and composites": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "probability bounds": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "radius and tangent": {
+          "total": 48,
+          "images": 13,
+          "eligible": 48,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "rational and irrational numbers": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ratios": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "relations between ratios": {
+          "total": 20,
+          "images": 0,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "right triangle lengths": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "sample space": {
+          "total": 20,
+          "images": 0,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sectors": {
+          "total": 25,
+          "images": 1,
+          "eligible": 25,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "segments": {
+          "total": 3,
+          "images": 1,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "shaded regions": {
+          "total": 3,
+          "images": 2,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "similar figures": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "standard angles": {
+          "total": 32,
+          "images": 0,
+          "eligible": 32,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "standard form": {
+          "total": 8,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "substitution": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sum of n terms": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ungrouped mean": {
+          "total": 3,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "units digits and powers": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "volume and capacity": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "word problems": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "zeroes and coefficients": {
+          "total": 16,
+          "images": 0,
+          "eligible": 16,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "zeroes and graphs": {
+          "total": 29,
+          "images": 13,
+          "eligible": 29,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "year": {
+        "2023": {
+          "total": 160,
+          "images": 7,
+          "eligible": 151,
+          "practice-only": 9,
+          "needs-review": 0
+        },
+        "2024": {
+          "total": 189,
+          "images": 5,
+          "eligible": 185,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "2025": {
+          "total": 231,
+          "images": 20,
+          "eligible": 226,
+          "practice-only": 5,
+          "needs-review": 0
+        },
+        "2026": {
+          "total": 177,
+          "images": 22,
+          "eligible": 174,
+          "practice-only": 3,
+          "needs-review": 0
+        }
+      }
+    },
+    "086": {
+      "total": 724,
+      "images": 42,
+      "eligible": 715,
+      "practice-only": 9,
+      "needs-review": 0,
+      "chapter": {
+        "science/acids-bases-and-salts": {
+          "total": 75,
+          "images": 4,
+          "eligible": 75,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "science/carbon-and-its-compounds": {
+          "total": 58,
+          "images": 5,
+          "eligible": 58,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "science/chemical-reactions-and-equations": {
+          "total": 70,
+          "images": 2,
+          "eligible": 70,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "science/control-and-coordination": {
+          "total": 53,
+          "images": 2,
+          "eligible": 53,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "science/electricity": {
+          "total": 43,
+          "images": 5,
+          "eligible": 43,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "science/heredity": {
+          "total": 41,
+          "images": 0,
+          "eligible": 37,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "science/how-do-organisms-reproduce": {
+          "total": 55,
+          "images": 6,
+          "eligible": 55,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "science/life-processes": {
+          "total": 93,
+          "images": 5,
+          "eligible": 93,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "science/light-reflection-and-refraction": {
+          "total": 34,
+          "images": 1,
+          "eligible": 33,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "science/magnetic-effects-of-electric-current": {
+          "total": 40,
+          "images": 6,
+          "eligible": 39,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "science/metals-and-non-metals": {
+          "total": 71,
+          "images": 2,
+          "eligible": 68,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "science/our-environment": {
+          "total": 51,
+          "images": 1,
+          "eligible": 51,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "science/the-human-eye-and-the-colourful-world": {
+          "total": 40,
+          "images": 3,
+          "eligible": 40,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "curriculumGroup": {
+        "biology": {
+          "total": 242,
+          "images": 13,
+          "eligible": 238,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "chemistry": {
+          "total": 274,
+          "images": 13,
+          "eligible": 271,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "environment": {
+          "total": 51,
+          "images": 1,
+          "eligible": 51,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "physics": {
+          "total": 157,
+          "images": 15,
+          "eligible": 155,
+          "practice-only": 2,
+          "needs-review": 0
+        }
+      },
+      "topic": {
+        "AC and DC": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "DNA copying and variation": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Fleming left hand rule": {
+          "total": 1,
+          "images": 1,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Mendelian inheritance": {
+          "total": 22,
+          "images": 0,
+          "eligible": 22,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Ohm law": {
+          "total": 3,
+          "images": 1,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "alloys": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "asexual reproduction": {
+          "total": 20,
+          "images": 5,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "balancing": {
+          "total": 15,
+          "images": 0,
+          "eligible": 15,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "common salts": {
+          "total": 22,
+          "images": 0,
+          "eligible": 22,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "corrections": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "corrosion": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "covalent bonding": {
+          "total": 16,
+          "images": 2,
+          "eligible": 16,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "current and voltage": {
+          "total": 6,
+          "images": 1,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "dispersion": {
+          "total": 11,
+          "images": 2,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "domestic circuits": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ecosystems": {
+          "total": 8,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "electron configuration": {
+          "total": 3,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "ethanol and ethanoic acid": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "excretion": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "eye structure and accommodation": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flowering plants": {
+          "total": 14,
+          "images": 1,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "food chains": {
+          "total": 24,
+          "images": 1,
+          "eligible": 24,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "force on conductors": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "heat exchange": {
+          "total": 13,
+          "images": 0,
+          "eligible": 13,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "heating": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "homologous series": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "hormones": {
+          "total": 22,
+          "images": 0,
+          "eligible": 22,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "human reproduction": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "indicators": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ionic bonding": {
+          "total": 3,
+          "images": 1,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "lens diagrams": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "lens formula": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "lens power": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "magnetic fields": {
+          "total": 15,
+          "images": 1,
+          "eligible": 15,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "magnetic force on a charged particle": {
+          "total": 6,
+          "images": 3,
+          "eligible": 5,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "metal and non-metal oxides": {
+          "total": 14,
+          "images": 0,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "metallurgy": {
+          "total": 7,
+          "images": 1,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "mirror diagrams": {
+          "total": 13,
+          "images": 1,
+          "eligible": 13,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "mirror formula": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "nervous system": {
+          "total": 19,
+          "images": 1,
+          "eligible": 19,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "neutralisation": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "nomenclature": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "nutrition": {
+          "total": 41,
+          "images": 3,
+          "eligible": 41,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ozone": {
+          "total": 9,
+          "images": 0,
+          "eligible": 9,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "pH": {
+          "total": 19,
+          "images": 1,
+          "eligible": 19,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "parallel circuits": {
+          "total": 6,
+          "images": 3,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "power": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "prisms": {
+          "total": 2,
+          "images": 1,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "properties": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "properties of acids and bases": {
+          "total": 20,
+          "images": 3,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "reaction types": {
+          "total": 32,
+          "images": 2,
+          "eligible": 32,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "reactions": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "reactivity series": {
+          "total": 21,
+          "images": 0,
+          "eligible": 21,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "redox": {
+          "total": 9,
+          "images": 0,
+          "eligible": 9,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "reflection": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "reflexes": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "refraction": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "refractive index": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "reproductive health": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "resistivity": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "respiration": {
+          "total": 18,
+          "images": 0,
+          "eligible": 18,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "saturated and unsaturated hydrocarbons": {
+          "total": 12,
+          "images": 2,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "scattering": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "series circuits": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sex determination": {
+          "total": 9,
+          "images": 0,
+          "eligible": 9,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "soaps and detergents": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "solenoids": {
+          "total": 8,
+          "images": 1,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "state symbols in equations": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "structural isomers": {
+          "total": 3,
+          "images": 1,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "traits": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "transport": {
+          "total": 29,
+          "images": 2,
+          "eligible": 29,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "tropisms": {
+          "total": 8,
+          "images": 1,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "variation and survival": {
+          "total": 4,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "vision defects": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "waste management": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "year": {
+        "2023": {
+          "total": 161,
+          "images": 18,
+          "eligible": 157,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "2024": {
+          "total": 160,
+          "images": 10,
+          "eligible": 159,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "2025": {
+          "total": 190,
+          "images": 9,
+          "eligible": 189,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "2026": {
+          "total": 213,
+          "images": 5,
+          "eligible": 210,
+          "practice-only": 3,
+          "needs-review": 0
+        }
+      }
+    },
+    "087": {
+      "total": 425,
+      "images": 18,
+      "eligible": 410,
+      "practice-only": 15,
+      "needs-review": 0,
+      "chapter": {
+        "civics/federalism": {
+          "total": 35,
+          "images": 1,
+          "eligible": 33,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "civics/gender-religion-and-caste": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "civics/outcomes-of-democracy": {
+          "total": 11,
+          "images": 2,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "civics/political-parties": {
+          "total": 20,
+          "images": 0,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "civics/power-sharing": {
+          "total": 32,
+          "images": 1,
+          "eligible": 32,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "economics/development": {
+          "total": 44,
+          "images": 2,
+          "eligible": 44,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "economics/globalisation-and-the-indian-economy": {
+          "total": 21,
+          "images": 0,
+          "eligible": 16,
+          "practice-only": 5,
+          "needs-review": 0
+        },
+        "economics/money-and-credit": {
+          "total": 32,
+          "images": 2,
+          "eligible": 32,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "economics/sectors-of-the-indian-economy": {
+          "total": 40,
+          "images": 5,
+          "eligible": 40,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "geography/agriculture": {
+          "total": 20,
+          "images": 0,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "geography/forest-and-wildlife-resources": {
+          "total": 14,
+          "images": 0,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "geography/lifelines-of-national-economy": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "geography/manufacturing-industries": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "geography/minerals-and-energy-resources": {
+          "total": 20,
+          "images": 0,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "geography/resources-and-development": {
+          "total": 15,
+          "images": 0,
+          "eligible": 15,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "geography/water-resources": {
+          "total": 14,
+          "images": 0,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "history/nationalism-in-india": {
+          "total": 16,
+          "images": 1,
+          "eligible": 16,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "history/print-culture-and-the-modern-world": {
+          "total": 25,
+          "images": 3,
+          "eligible": 25,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "history/the-age-of-industrialisation": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "history/the-making-of-a-global-world": {
+          "total": 22,
+          "images": 0,
+          "eligible": 17,
+          "practice-only": 5,
+          "needs-review": 0
+        },
+        "history/the-rise-of-nationalism-in-europe": {
+          "total": 26,
+          "images": 1,
+          "eligible": 26,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "curriculumGroup": {
+        "economics": {
+          "total": 137,
+          "images": 9,
+          "eligible": 132,
+          "practice-only": 5,
+          "needs-review": 0
+        },
+        "geography": {
+          "total": 87,
+          "images": 0,
+          "eligible": 86,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "history": {
+          "total": 91,
+          "images": 5,
+          "eligible": 84,
+          "practice-only": 7,
+          "needs-review": 0
+        },
+        "political-science": {
+          "total": 110,
+          "images": 4,
+          "eligible": 108,
+          "practice-only": 2,
+          "needs-review": 0
+        }
+      },
+      "topic": {
+        "Balkans": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Belgium": {
+          "total": 13,
+          "images": 0,
+          "eligible": 13,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Civil Disobedience": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Europe": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "European nationalism timeline": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "French Revolution": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "India": {
+          "total": 17,
+          "images": 3,
+          "eligible": 17,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Non-Cooperation": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Satyagraha": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Sri Lanka": {
+          "total": 9,
+          "images": 1,
+          "eligible": 9,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "accountability": {
+          "total": 9,
+          "images": 1,
+          "eligible": 9,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "banks": {
+          "total": 3,
+          "images": 1,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "biodiversity": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "censorship": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "collective identity": {
+          "total": 3,
+          "images": 1,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "communities": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "conquest and disease": {
+          "total": 8,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "conservation": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "conservatism and the Congress of Vienna": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "conventional energy": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "cropping seasons": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "crops": {
+          "total": 13,
+          "images": 0,
+          "eligible": 13,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "dams": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "decentralisation": {
+          "total": 8,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "development goals": {
+          "total": 3,
+          "images": 1,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "dignity": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "early printing": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "employment": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "enabling factors": {
+          "total": 14,
+          "images": 0,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "exchange": {
+          "total": 8,
+          "images": 1,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "factories": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "family laws": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "farming systems": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "food travels": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "formal and informal credit": {
+          "total": 13,
+          "images": 0,
+          "eligible": 13,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "forms of power sharing": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "functions": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "gender inequality": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "human development indicators": {
+          "total": 26,
+          "images": 1,
+          "eligible": 26,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "industry types": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "inequality": {
+          "total": 1,
+          "images": 1,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "land use": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "language policy": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "levels of government": {
+          "total": 22,
+          "images": 0,
+          "eligible": 21,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "location factors": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "meaning of globalisation": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "mineral distribution": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "multinational production": {
+          "total": 3,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "national allegories": {
+          "total": 5,
+          "images": 1,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "national institutions": {
+          "total": 1,
+          "images": 1,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "nineteenth and twentieth century world economy": {
+          "total": 5,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 5,
+          "needs-review": 0
+        },
+        "organised and unorganised sectors": {
+          "total": 10,
+          "images": 1,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ownership": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "party systems": {
+          "total": 14,
+          "images": 0,
+          "eligible": 14,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "per capita income": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ports and transport": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "pre-modern trade": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "public facilities": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "rainwater harvesting": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "reforms": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "renewable energy": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "resource planning": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "romantic nationalism": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sector classification": {
+          "total": 19,
+          "images": 4,
+          "eligible": 19,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "secularism": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "self-help groups": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "silk routes": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "soil types": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sustainability": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "terms of credit": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "unequal effects of globalisation": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "unification": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "year": {
+        "2023": {
+          "total": 100,
+          "images": 1,
+          "eligible": 87,
+          "practice-only": 13,
+          "needs-review": 0
+        },
+        "2024": {
+          "total": 92,
+          "images": 5,
+          "eligible": 92,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "2025": {
+          "total": 117,
+          "images": 4,
+          "eligible": 117,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "2026": {
+          "total": 116,
+          "images": 8,
+          "eligible": 114,
+          "practice-only": 2,
+          "needs-review": 0
+        }
+      }
+    },
+    "184": {
+      "total": 398,
+      "images": 2,
+      "eligible": 337,
+      "practice-only": 61,
+      "needs-review": 0,
+      "chapter": {
+        "english-skills/grammar": {
+          "total": 198,
+          "images": 0,
+          "eligible": 137,
+          "practice-only": 61,
+          "needs-review": 0
+        },
+        "english-skills/reading": {
+          "total": 97,
+          "images": 2,
+          "eligible": 97,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flight/a-letter-to-god": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flight/from-the-diary-of-anne-frank": {
+          "total": 8,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flight/glimpses-of-india": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flight/madam-rides-the-bus": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flight/mijbil-the-otter": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flight/nelson-mandela-long-walk-to-freedom": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flight/the-proposal": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "flight/two-stories-about-flying": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "footprints/a-triumph-of-surgery": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "footprints/footprints-without-feet": {
+          "total": 8,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "footprints/the-book-that-saved-the-earth": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "footprints/the-making-of-a-scientist": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "footprints/the-midnight-visitor": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "footprints/the-necklace": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "footprints/the-thief-s-story": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/a-tiger-in-the-zoo": {
+          "total": 9,
+          "images": 0,
+          "eligible": 9,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/amanda": {
+          "total": 11,
+          "images": 0,
+          "eligible": 11,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/dust-of-snow": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/fire-and-ice": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/fog": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/how-to-tell-wild-animals": {
+          "total": 9,
+          "images": 0,
+          "eligible": 9,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/the-ball-poem": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/the-tale-of-custard-the-dragon": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "poems/the-trees": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "curriculumGroup": {
+        "first-flight-poetry": {
+          "total": 51,
+          "images": 0,
+          "eligible": 51,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "first-flight-prose": {
+          "total": 30,
+          "images": 0,
+          "eligible": 30,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "footprints-without-feet": {
+          "total": 22,
+          "images": 0,
+          "eligible": 22,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "grammar": {
+          "total": 198,
+          "images": 0,
+          "eligible": 137,
+          "practice-only": 61,
+          "needs-review": 0
+        },
+        "reading": {
+          "total": 97,
+          "images": 2,
+          "eligible": 97,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "topic": {
+        "His First Flight": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Lencho and faith": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "Tea from Assam": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "The Black Aeroplane": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "adverbs": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "apartheid": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "appearance": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ballad and humour": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "captivity": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "case-based factual passages": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "cat metaphor": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "classroom humour": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "companionship": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "conflict and dialogue": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "conjunctions": {
+          "total": 3,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "contrast": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "courage": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "curiosity": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "data interpretation": {
+          "total": 6,
+          "images": 1,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "determiners": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "diary as confidante": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "discursive passages": {
+          "total": 19,
+          "images": 1,
+          "eligible": 19,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "education": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "freedom": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "freedom and obligations": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "humour": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "imagination": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "independence": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "inference": {
+          "total": 40,
+          "images": 0,
+          "eligible": 40,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "invisibility": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "irony": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "loss": {
+          "total": 7,
+          "images": 0,
+          "eligible": 7,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "modals": {
+          "total": 23,
+          "images": 0,
+          "eligible": 23,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "nature imagery": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "negation": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "non-finite verbs and parallel structures": {
+          "total": 18,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 18,
+          "needs-review": 0
+        },
+        "overindulgence": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "parental instructions": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "personification": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "phrasal verbs and idioms": {
+          "total": 15,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 15,
+          "needs-review": 0
+        },
+        "prepositions": {
+          "total": 11,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 11,
+          "needs-review": 0
+        },
+        "question tags": {
+          "total": 1,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "recovery": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "reported speech": {
+          "total": 30,
+          "images": 0,
+          "eligible": 30,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "rhyme and rhythm": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "rhyme scheme": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "satire": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "subject verb concord": {
+          "total": 21,
+          "images": 0,
+          "eligible": 21,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "suspense": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "symbolism": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "tenses": {
+          "total": 51,
+          "images": 0,
+          "eligible": 51,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "tone and characterisation": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "trust": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "vocabulary": {
+          "total": 20,
+          "images": 0,
+          "eligible": 20,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "vocabulary in context": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "word choice": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "word forms and editing": {
+          "total": 8,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 8,
+          "needs-review": 0
+        }
+      },
+      "year": {
+        "2023": {
+          "total": 146,
+          "images": 2,
+          "eligible": 120,
+          "practice-only": 26,
+          "needs-review": 0
+        },
+        "2024": {
+          "total": 100,
+          "images": 0,
+          "eligible": 80,
+          "practice-only": 20,
+          "needs-review": 0
+        },
+        "2025": {
+          "total": 74,
+          "images": 0,
+          "eligible": 66,
+          "practice-only": 8,
+          "needs-review": 0
+        },
+        "2026": {
+          "total": 78,
+          "images": 0,
+          "eligible": 71,
+          "practice-only": 7,
+          "needs-review": 0
+        }
+      }
+    },
+    "402": {
+      "total": 167,
+      "images": 0,
+      "eligible": 142,
+      "practice-only": 25,
+      "needs-review": 0,
+      "chapter": {
+        "employability/communication-skills": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "employability/entrepreneurial-skills": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "employability/green-skills": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "employability/ict-skills": {
+          "total": 19,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 11,
+          "needs-review": 0
+        },
+        "employability/self-management-skills": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/advanced-features-of-writer": {
+          "total": 12,
+          "images": 0,
+          "eligible": 9,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "it/analyse-data-using-scenarios-and-goal-seek": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/forms-and-reports": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/health-safety-and-security-at-workplace": {
+          "total": 10,
+          "images": 0,
+          "eligible": 10,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/introduction-to-database-management-system": {
+          "total": 15,
+          "images": 0,
+          "eligible": 13,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "it/introduction-to-styles": {
+          "total": 9,
+          "images": 0,
+          "eligible": 8,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "it/linking-spreadsheet-data": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/prevent-accidents-and-emergencies": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/queries-in-base": {
+          "total": 7,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "it/share-and-review-a-spreadsheet": {
+          "total": 9,
+          "images": 0,
+          "eligible": 9,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/starting-with-libreoffice-base": {
+          "total": 7,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "it/using-macros-in-spreadsheet": {
+          "total": 4,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "it/working-with-images": {
+          "total": 12,
+          "images": 0,
+          "eligible": 12,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/working-with-multiple-tables": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "it/workplace-quality-measures": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "curriculumGroup": {
+        "database-management": {
+          "total": 37,
+          "images": 0,
+          "eligible": 28,
+          "practice-only": 9,
+          "needs-review": 0
+        },
+        "digital-documentation": {
+          "total": 33,
+          "images": 0,
+          "eligible": 29,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "electronic-spreadsheets": {
+          "total": 30,
+          "images": 0,
+          "eligible": 29,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "employability-skills": {
+          "total": 45,
+          "images": 0,
+          "eligible": 34,
+          "practice-only": 11,
+          "needs-review": 0
+        },
+        "workplace-safety": {
+          "total": 22,
+          "images": 0,
+          "eligible": 22,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "topic": {
+        "SQL syntax": {
+          "total": 4,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 4,
+          "needs-review": 0
+        },
+        "accessibility settings": {
+          "total": 3,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "accidents and emergencies": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "air and water": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "anchoring": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "applying styles": {
+          "total": 5,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "career": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "comments": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "communication methods": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "computer health": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "consolidation": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "controls": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "criteria": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "cropping": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "data types": {
+          "total": 5,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 3,
+          "needs-review": 0
+        },
+        "editing and positioning images": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "entrepreneurship": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "ergonomics": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "evacuation": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "feedback": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "file management": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "first aid": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "form wizard": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "goal seek": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "hazards": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "hyperlinks": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "independent work": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "individual action": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "inserting": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "keys": {
+          "total": 3,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "macro functions": {
+          "total": 2,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "mail merge": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "merging": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "myths": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "networks and internet connections": {
+          "total": 6,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 6,
+          "needs-review": 0
+        },
+        "operating systems": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "query design": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "recording": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "records": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "referential integrity": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "relational model": {
+          "total": 10,
+          "images": 0,
+          "eligible": 9,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "relationships": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "running": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "safety policies": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "scenarios": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "security": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "self-awareness": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sharing": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sheet references": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "solver": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sorting": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "spreadsheet basics": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "stress": {
+          "total": 3,
+          "images": 0,
+          "eligible": 3,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "style categories": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "subtotals": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "sustainable development": {
+          "total": 4,
+          "images": 0,
+          "eligible": 4,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "table creation": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "table of contents": {
+          "total": 5,
+          "images": 0,
+          "eligible": 5,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "tables": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "templates": {
+          "total": 3,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 1,
+          "needs-review": 0
+        },
+        "tracking changes": {
+          "total": 6,
+          "images": 0,
+          "eligible": 6,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "web applications and browser data": {
+          "total": 2,
+          "images": 0,
+          "eligible": 0,
+          "practice-only": 2,
+          "needs-review": 0
+        },
+        "wrapping": {
+          "total": 2,
+          "images": 0,
+          "eligible": 2,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "writing": {
+          "total": 1,
+          "images": 0,
+          "eligible": 1,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      },
+      "year": {
+        "2023": {
+          "total": 40,
+          "images": 0,
+          "eligible": 29,
+          "practice-only": 11,
+          "needs-review": 0
+        },
+        "2024": {
+          "total": 30,
+          "images": 0,
+          "eligible": 16,
+          "practice-only": 14,
+          "needs-review": 0
+        },
+        "2025": {
+          "total": 48,
+          "images": 0,
+          "eligible": 48,
+          "practice-only": 0,
+          "needs-review": 0
+        },
+        "2026": {
+          "total": 49,
+          "images": 0,
+          "eligible": 49,
+          "practice-only": 0,
+          "needs-review": 0
+        }
+      }
+    }
+  },
+  "totals": {
+    "total": 3320,
+    "images": 209,
+    "eligible": 3148,
+    "practice-only": 172,
+    "needs-review": 0
+  }
+}

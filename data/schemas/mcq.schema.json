@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MarkMigo subject MCQ master",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "board",
+      "class",
+      "subject",
+      "chapter",
+      "topic",
+      "curriculumGroup",
+      "type",
+      "marks",
+      "difficulty",
+      "question",
+      "options",
+      "answer",
+      "explanation",
+      "images",
+      "source",
+      "status",
+      "active",
+      "version",
+      "syllabusSession",
+      "syllabusStatus",
+      "syllabusReason"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "board": {
+        "const": "CBSE"
+      },
+      "class": {
+        "const": 10
+      },
+      "subject": {
+        "type": "string",
+        "pattern": "^[0-9]{3}$"
+      },
+      "chapter": {
+        "type": "string",
+        "minLength": 1
+      },
+      "topic": {
+        "type": "string",
+        "minLength": 1
+      },
+      "curriculumGroup": {
+        "type": "string",
+        "minLength": 1
+      },
+      "type": {
+        "const": "MCQ"
+      },
+      "marks": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "difficulty": {
+        "enum": [
+          null,
+          "easy",
+          "medium",
+          "hard"
+        ]
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "options": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "items": {
+          "type": "object",
+          "required": [
+            "key",
+            "text"
+          ],
+          "properties": {
+            "key": {
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "answer": {
+        "enum": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "explanation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "images": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "path",
+            "alt"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "pattern": "^images/[^/]+-[0-9]{2}\\.webp$"
+            },
+            "alt": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "source": {
+        "type": "object",
+        "required": [
+          "paperId",
+          "year",
+          "session",
+          "ref"
+        ],
+        "properties": {
+          "paperId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": "integer"
+          },
+          "session": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "status": {
+        "type": "string",
+        "minLength": 1
+      },
+      "active": {
+        "type": "boolean"
+      },
+      "version": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "syllabusSession": {
+        "type": "string",
+        "minLength": 1
+      },
+      "syllabusStatus": {
+        "enum": [
+          "eligible",
+          "practice-only",
+          "needs-review"
+        ]
+      },
+      "syllabusReason": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    }
+  }
+}

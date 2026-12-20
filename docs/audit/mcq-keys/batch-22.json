@@ -1,0 +1,24 @@
+{
+  "sha256": "172cb82bdc8d2a920313c5de36541bd5d2de8680d64eea8fd2f457440bf6d357",
+  "note": "Reviewed nutrition, respiration, circulation and image formation. Heart labels agree with pulmonary artery and pulmonary veins.",
+  "issues": {},
+  "previousSha256": "aa7140d977a48e66d94fd37cb86f02f3e01c27ceda1bcd0486b0146bac1ab68c",
+  "resolved": {
+    "11": [
+      "Ambiguity",
+      "Statement II reads as a denial that photosynthesis requires CO₂. Specify that photosynthesis has stopped in darkness and the leaf currently needs no further CO₂ uptake."
+    ],
+    "15": [
+      "Condition",
+      "Replace ‘effect’ with ‘affect’. Less saliva can reduce starch digestion, not bring it about."
+    ],
+    "43": [
+      "Condition",
+      "Ask for the end product of glycolysis. Pyruvate is correct at the end, not the first intermediate."
+    ],
+    "53": [
+      "Explanation",
+      "The locations are appropriate for the school model. Remove the implication that conversion of pyruvate to lactate yields extra ATP. It regenerates NAD⁺, allowing glycolysis to continue."
+    ]
+  }
+}

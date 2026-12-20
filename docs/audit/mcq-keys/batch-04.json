@@ -1,0 +1,12 @@
+{
+  "sha256": "49999e4c3ccd390d6d646ed626aa2a831febe41c9efb5d4c3f84d1cdc85e1f02",
+  "note": "Checked special angles, identities, determinants and constant terms for parallel or coincident lines. Row 42 has only 30° among the four listed choices.",
+  "issues": {},
+  "previousSha256": "d78640ab2e945a90de3e515303cdca4e5da2261f8b4755c8d48ef6c169e44dde",
+  "resolved": {
+    "15": [
+      "Condition",
+      "C assumes an acute angle and positive lengths 0 < a < b. State those conditions in the question. The sine alone does not fix the cosine sign."
+    ]
+  }
+}

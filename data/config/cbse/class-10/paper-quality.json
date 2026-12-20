@@ -1,0 +1,268 @@
+{
+  "exclude": [
+    "cbse-10-087-2025-main-32-5-1-q004",
+    "cbse-10-087-2025-main-32-5-1-q015",
+    "cbse-10-184-2023-main-2-4-1-q007-a-v",
+    "cbse-10-184-2023-main-2-6-1-q006-a-i",
+    "cbse-10-184-2025-compartment-2-s-1-q003",
+    "cbse-10-184-2025-main-2-1-1-q003",
+    "cbse-10-184-2025-main-2-2-1-q003",
+    "cbse-10-184-2025-main-2-3-1-q003",
+    "cbse-10-184-2025-main-2-4-1-q003",
+    "cbse-10-184-2025-main-2-5-1-q003",
+    "cbse-10-184-2025-main-2-6-1-q003",
+    "cbse-10-184-2026-main-2-1-1-q003",
+    "cbse-10-184-2026-main-2-2-1-q003",
+    "cbse-10-184-2026-main-2-3-1-q003",
+    "cbse-10-184-2026-main-2-4-1-q003",
+    "cbse-10-184-2026-main-2-5-1-q002-ii",
+    "cbse-10-184-2026-main-2-5-1-q003",
+    "cbse-10-184-2026-second-board-exam-2-7-1-q003",
+    "cbse-10-241-2025-compartment-430-s-1-q021",
+    "cbse-10-402-2024-main-89-information-technology-q003-i",
+    "cbse-10-402-2024-main-89-information-technology-q003-ii",
+    "cbse-10-402-2024-main-89-information-technology-q003-v",
+    "cbse-10-402-2025-compartment-information-technology-q002-iv",
+    "cbse-10-402-2025-main-information-technology-q002-iii",
+    "cbse-10-402-2026-main-information-technology-q005-iii",
+    "cbse-10-402-2026-second-board-exam-information-technology-q001-i",
+    "cbse-10-402-2026-second-board-exam-information-technology-q002-iii",
+    "cbse-10-402-2026-second-board-exam-information-technology-q002-vi",
+    "cbse-10-402-2026-second-board-exam-information-technology-q003-iv",
+    "cbse-10-402-2026-second-board-exam-information-technology-q004-vi"
+  ],
+  "separate": [
+    [
+      "cbse-10-041-2024-main-30-5-2-q017",
+      "cbse-10-041-2026-main-30-3-1-q009"
+    ],
+    [
+      "cbse-10-041-2025-main-30-3-1-q018",
+      "cbse-10-041-2025-main-30-3-2-q011"
+    ],
+    [
+      "cbse-10-041-2024-main-30-2-1-q014",
+      "cbse-10-041-2026-second-board-exam-30-7-1-q013"
+    ],
+    [
+      "cbse-10-402-2025-main-information-technology-q003-iii",
+      "cbse-10-402-2026-main-information-technology-q003-i"
+    ],
+    [
+      "cbse-10-402-2025-compartment-information-technology-q005-ii",
+      "cbse-10-402-2025-main-information-technology-q005-vi"
+    ]
+  ],
+  "grammar": {
+    "cbse-10-184-2025-compartment-2-s-1-q003": {
+      "width": 1046,
+      "height": 209,
+      "visible": 0
+    },
+    "cbse-10-184-2025-main-2-1-1-q003": {
+      "width": 928,
+      "height": 189,
+      "visible": 0
+    },
+    "cbse-10-184-2025-main-2-2-1-q003": {
+      "width": 981,
+      "height": 490,
+      "visible": 344
+    },
+    "cbse-10-184-2025-main-2-3-1-q003": {
+      "width": 991,
+      "height": 169,
+      "visible": 0
+    },
+    "cbse-10-184-2025-main-2-4-1-q003": {
+      "width": 934,
+      "height": 437,
+      "visible": 306
+    },
+    "cbse-10-184-2025-main-2-5-1-q003": {
+      "width": 1037,
+      "height": 304,
+      "visible": 0
+    },
+    "cbse-10-184-2025-main-2-6-1-q003": {
+      "width": 1036,
+      "height": 997,
+      "visible": 851
+    },
+    "cbse-10-184-2026-main-2-1-1-q003": {
+      "width": 882,
+      "height": 968,
+      "visible": 836
+    },
+    "cbse-10-184-2026-main-2-2-1-q003": {
+      "width": 928,
+      "height": 189,
+      "visible": 0
+    },
+    "cbse-10-184-2026-main-2-3-1-q003": {
+      "width": 928,
+      "height": 189,
+      "visible": 0
+    },
+    "cbse-10-184-2026-main-2-4-1-q003": {
+      "width": 965,
+      "height": 199,
+      "visible": 0
+    },
+    "cbse-10-184-2026-main-2-5-1-q003": {
+      "width": 965,
+      "height": 517,
+      "visible": 348
+    },
+    "cbse-10-184-2026-second-board-exam-2-7-1-q003": {
+      "width": 911,
+      "height": 285,
+      "visible": 0
+    }
+  },
+  "corrections": {
+    "CBSE-10-041-FULL-001": {
+      "cbse-10-041-2024-main-30-5-2-q017": "cbse-10-041-2023-compartment-30-c-q013"
+    },
+    "CBSE-10-041-FULL-007": {
+      "cbse-10-041-2025-main-30-3-2-q011": "cbse-10-041-2023-compartment-30-c-1-q011",
+      "cbse-10-041-2024-main-30-2-1-q014": "cbse-10-041-2024-main-30-4-1-q018"
+    },
+    "CBSE-10-087-FULL-002": {
+      "cbse-10-087-2025-main-32-5-1-q015": "cbse-10-087-2023-main-32-1-2-q003"
+    },
+    "CBSE-10-087-PRACTICE-006": {
+      "cbse-10-087-2025-main-32-5-1-q004": "cbse-10-087-2023-main-32-4-1-q002"
+    },
+    "CBSE-10-184-FULL-001": {
+      "cbse-10-184-2025-main-2-2-1-q003": "cbse-10-184-2025-main-2-2-1-q003-grammar"
+    },
+    "CBSE-10-184-FULL-002": {
+      "cbse-10-184-2025-main-2-5-1-q003": "cbse-10-184-2025-main-2-5-1-q003-grammar"
+    },
+    "CBSE-10-184-FULL-003": {
+      "cbse-10-184-2025-main-2-3-1-q003": "cbse-10-184-2025-main-2-3-1-q003-grammar"
+    },
+    "CBSE-10-184-FULL-004": {
+      "cbse-10-184-2025-main-2-1-1-q003": "cbse-10-184-2025-main-2-1-1-q003-grammar"
+    },
+    "CBSE-10-184-FULL-005": {
+      "cbse-10-184-2025-main-2-6-1-q003": "cbse-10-184-2025-main-2-6-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-001": {
+      "cbse-10-184-2025-compartment-2-s-1-q003": "cbse-10-184-2025-compartment-2-s-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-002": {
+      "cbse-10-184-2026-main-2-2-1-q003": "cbse-10-184-2026-main-2-2-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-003": {
+      "cbse-10-184-2026-main-2-1-1-q003": "cbse-10-184-2026-main-2-1-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-005": {
+      "cbse-10-184-2025-main-2-4-1-q003": "cbse-10-184-2025-main-2-4-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-006": {
+      "cbse-10-184-2026-second-board-exam-2-7-1-q003": "cbse-10-184-2026-second-board-exam-2-7-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-007": {
+      "cbse-10-184-2026-main-2-5-1-q003": "cbse-10-184-2026-main-2-5-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-008": {
+      "cbse-10-184-2026-main-2-3-1-q003": "cbse-10-184-2026-main-2-3-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-009": {
+      "cbse-10-184-2026-main-2-4-1-q003": "cbse-10-184-2026-main-2-4-1-q003-grammar"
+    },
+    "CBSE-10-184-PRACTICE-010": {
+      "cbse-10-184-2025-main-2-5-1-q003": "cbse-10-184-2025-main-2-5-1-q003-grammar"
+    },
+    "CBSE-10-184-QUICK-002": {
+      "cbse-10-184-2023-main-2-6-1-q006-a-i": "cbse-10-184-2023-main-2-2-1-q006-iv"
+    },
+    "CBSE-10-184-QUICK-003": {
+      "cbse-10-184-2026-main-2-5-1-q002-ii": "cbse-10-184-2023-main-2-2-1-q001-ii"
+    },
+    "CBSE-10-184-QUICK-007": {
+      "cbse-10-184-2023-main-2-4-1-q007-a-v": "cbse-10-184-2025-main-2-3-1-q007-b-ii"
+    },
+    "CBSE-10-241-FULL-009": {
+      "cbse-10-241-2025-compartment-430-s-1-q021": "cbse-10-241-2025-main-430-6-1-q025"
+    },
+    "CBSE-10-402-FULL-001": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q001-i": "cbse-10-402-2023-compartment-information-technology-q001-i",
+      "cbse-10-402-2025-compartment-information-technology-q002-iv": "cbse-10-402-2026-main-information-technology-q002-i",
+      "cbse-10-402-2024-main-89-information-technology-q003-ii": "cbse-10-402-2025-main-information-technology-q003-i",
+      "cbse-10-402-2026-second-board-exam-information-technology-q004-vi": "cbse-10-402-2025-main-information-technology-q004-ii"
+    },
+    "CBSE-10-402-FULL-002": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q003-iv": "cbse-10-402-2023-main-89-information-technology-q003-ii"
+    },
+    "CBSE-10-402-FULL-003": {
+      "cbse-10-402-2024-main-89-information-technology-q003-v": "cbse-10-402-2026-second-board-exam-information-technology-q003-vi",
+      "cbse-10-402-2026-main-information-technology-q005-iii": "cbse-10-402-2026-second-board-exam-information-technology-q005-iii"
+    },
+    "CBSE-10-402-FULL-004": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q002-vi": "cbse-10-402-2025-main-information-technology-q002-v",
+      "cbse-10-402-2026-second-board-exam-information-technology-q002-iii": "cbse-10-402-2025-main-information-technology-q002-vi",
+      "cbse-10-402-2025-main-information-technology-q002-iii": "cbse-10-402-2026-main-information-technology-q002-ii"
+    },
+    "CBSE-10-402-FULL-005": {
+      "cbse-10-402-2024-main-89-information-technology-q003-i": "cbse-10-402-2023-main-89-information-technology-q003-ii",
+      "cbse-10-402-2026-main-information-technology-q003-i": "cbse-10-402-2024-main-89-information-technology-q003-iii"
+    },
+    "CBSE-10-402-PRACTICE-001": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q002-iii": "cbse-10-402-2026-main-information-technology-q002-i",
+      "cbse-10-402-2025-compartment-information-technology-q002-iv": "cbse-10-402-2023-compartment-information-technology-q002-vi",
+      "cbse-10-402-2024-main-89-information-technology-q003-ii": "cbse-10-402-2023-main-89-information-technology-q003-vi"
+    },
+    "CBSE-10-402-PRACTICE-002": {
+      "cbse-10-402-2026-main-information-technology-q005-iii": "cbse-10-402-2025-main-information-technology-q005-v"
+    },
+    "CBSE-10-402-PRACTICE-003": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q002-vi": "cbse-10-402-2026-main-information-technology-q002-vi"
+    },
+    "CBSE-10-402-PRACTICE-004": {
+      "cbse-10-402-2024-main-89-information-technology-q003-i": "cbse-10-402-2026-main-information-technology-q003-i",
+      "cbse-10-402-2026-second-board-exam-information-technology-q004-vi": "cbse-10-402-2023-compartment-information-technology-q004-iv"
+    },
+    "CBSE-10-402-PRACTICE-005": {
+      "cbse-10-402-2025-compartment-information-technology-q005-ii": "cbse-10-402-2025-compartment-information-technology-q005-i"
+    },
+    "CBSE-10-402-PRACTICE-006": {
+      "cbse-10-402-2026-main-information-technology-q005-iii": "cbse-10-402-2026-main-information-technology-q005-i"
+    },
+    "CBSE-10-402-PRACTICE-007": {
+      "cbse-10-402-2025-main-information-technology-q002-iii": "cbse-10-402-2025-compartment-information-technology-q002-v",
+      "cbse-10-402-2024-main-89-information-technology-q003-v": "cbse-10-402-2025-main-information-technology-q003-i"
+    },
+    "CBSE-10-402-PRACTICE-008": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q002-iii": "cbse-10-402-2023-main-89-information-technology-q002-i"
+    },
+    "CBSE-10-402-PRACTICE-009": {
+      "cbse-10-402-2025-compartment-information-technology-q002-iv": "cbse-10-402-2025-compartment-information-technology-q002-iii"
+    },
+    "CBSE-10-402-PRACTICE-010": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q003-iv": "cbse-10-402-2025-compartment-information-technology-q003-ii"
+    },
+    "CBSE-10-402-QUICK-003": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q004-vi": "cbse-10-402-2024-main-89-information-technology-q004-i"
+    },
+    "CBSE-10-402-QUICK-004": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q002-vi": "cbse-10-402-2025-main-information-technology-q002-iv"
+    },
+    "CBSE-10-402-QUICK-005": {
+      "cbse-10-402-2026-second-board-exam-information-technology-q002-iii": "cbse-10-402-2026-second-board-exam-information-technology-q002-i"
+    },
+    "CBSE-10-402-QUICK-007": {
+      "cbse-10-402-2024-main-89-information-technology-q003-ii": "cbse-10-402-2026-main-information-technology-q003-ii",
+      "cbse-10-402-2025-main-information-technology-q002-iii": "cbse-10-402-2025-compartment-information-technology-q002-ii"
+    },
+    "CBSE-10-402-QUICK-008": {
+      "cbse-10-402-2024-main-89-information-technology-q003-v": "cbse-10-402-2026-main-information-technology-q003-v",
+      "cbse-10-402-2025-compartment-information-technology-q002-iv": "cbse-10-402-2023-compartment-information-technology-q002-vi"
+    },
+    "CBSE-10-402-QUICK-010": {
+      "cbse-10-402-2024-main-89-information-technology-q003-i": "cbse-10-402-2026-second-board-exam-information-technology-q003-ii"
+    }
+  }
+}

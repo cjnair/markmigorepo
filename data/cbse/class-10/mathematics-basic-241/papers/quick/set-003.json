@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-241-QUICK-003",
+  "registryId": 24,
+  "version": 1,
+  "title": "Quick test 03",
+  "subject": "241",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "guest",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2023-main-430-1-2-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-s-1-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-1-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-4-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-6-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-1-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-1-2-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-main-430-1-2-q011",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "3c7848ad953f36e274ac4d5fa868b7bea42adda2ac7fb39539b84e8b52ca8e81"
+}

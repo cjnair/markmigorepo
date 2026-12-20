@@ -1,0 +1,108 @@
+{
+  "paperId": "CBSE-10-041-PRACTICE-019",
+  "registryId": 89,
+  "version": 1,
+  "title": "Practice set 19",
+  "subject": "041",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 14,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Objective questions",
+      "required": 6,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-3-2-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-1-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-3-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-1164-30-b-mathematics-standard-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q020",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Very short answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-3-q023",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-6-1-q022",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-2-2-q021",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Short answers",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-6-3-q026",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q029",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-6-1-q029",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "label": "Long answers",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q032",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "label": "Case studies",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-b-s-maths-standard-blind-q036",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "0a31f1e4914d6aa84bdb18401b04ed23b032f5b143ec13aea0e41ca53bf10eef"
+}

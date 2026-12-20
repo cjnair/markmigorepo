@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-086-QUICK-005",
+  "registryId": 36,
+  "version": 1,
+  "title": "Quick test 05",
+  "subject": "086",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2023-compartment-31-c-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2025-compartment-31-s-1-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2025-main-31-3-3-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-main-31-2-3-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-5-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-main-31-b-science-vi-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-main-31-1-2-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-main-31-4-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-compartment-31-s-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-1-q024",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "be2e29120da3f954845305d78fcff86736b36c8c5e2929709efc52a6e2f7723f"
+}

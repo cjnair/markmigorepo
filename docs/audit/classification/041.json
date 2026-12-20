@@ -1,0 +1,148 @@
+{
+  "session": "2026-27",
+  "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+  "chapters": {
+    "math/real-numbers": {
+      "group": "number-systems",
+      "topics": [
+        "prime factorisation",
+        "HCF and LCM",
+        "irrationality proofs",
+        "rational and irrational numbers",
+        "units digits and powers",
+        "primes and composites"
+      ]
+    },
+    "math/polynomials": {
+      "group": "algebra",
+      "topics": [
+        "zeroes and graphs",
+        "zeroes and coefficients",
+        "forming a quadratic polynomial",
+        "polynomial evaluation and degree"
+      ]
+    },
+    "math/pair-of-linear-equations-in-two-variables": {
+      "group": "algebra",
+      "topics": [
+        "graphical solution",
+        "consistency",
+        "substitution",
+        "elimination",
+        "word problems",
+        "lines and intercepts"
+      ]
+    },
+    "math/quadratic-equations": {
+      "group": "algebra",
+      "topics": [
+        "standard form",
+        "factorisation",
+        "quadratic formula",
+        "discriminant",
+        "word problems",
+        "checking roots"
+      ]
+    },
+    "math/arithmetic-progressions": {
+      "group": "algebra",
+      "topics": [
+        "identifying an AP",
+        "common difference",
+        "nth term",
+        "missing terms",
+        "sum of n terms",
+        "word problems"
+      ]
+    },
+    "math/triangles": {
+      "group": "geometry",
+      "topics": [
+        "similar figures",
+        "basic proportionality theorem",
+        "converse of BPT",
+        "AAA similarity",
+        "SSS similarity",
+        "SAS similarity",
+        "corresponding sides and angles"
+      ]
+    },
+    "math/coordinate-geometry": {
+      "group": "coordinate-geometry",
+      "topics": [
+        "distance formula",
+        "internal section formula",
+        "midpoint"
+      ]
+    },
+    "math/introduction-to-trigonometry": {
+      "group": "trigonometry",
+      "topics": [
+        "ratios",
+        "standard angles",
+        "relations between ratios",
+        "identities",
+        "variation of ratios"
+      ]
+    },
+    "math/some-applications-of-trigonometry": {
+      "group": "trigonometry",
+      "topics": [
+        "elevation",
+        "depression",
+        "heights and distances"
+      ]
+    },
+    "math/circles": {
+      "group": "geometry",
+      "topics": [
+        "radius and tangent",
+        "equal tangents",
+        "proofs",
+        "chords and central angles",
+        "common tangents"
+      ]
+    },
+    "math/areas-related-to-circles": {
+      "group": "mensuration",
+      "topics": [
+        "arc length",
+        "sectors",
+        "segments",
+        "shaded regions",
+        "inscribed polygons",
+        "circle area and circumference"
+      ]
+    },
+    "math/surface-areas-and-volumes": {
+      "group": "mensuration",
+      "topics": [
+        "combined solids",
+        "exposed area",
+        "volume and capacity",
+        "cone dimensions"
+      ]
+    },
+    "math/statistics": {
+      "group": "statistics-and-probability",
+      "topics": [
+        "grouped mean",
+        "median",
+        "mode",
+        "cumulative frequency",
+        "empirical mean-median-mode relation",
+        "ungrouped mean"
+      ]
+    },
+    "math/probability": {
+      "group": "statistics-and-probability",
+      "topics": [
+        "sample space",
+        "favourable outcomes",
+        "complementary events",
+        "probability bounds",
+        "geometric probability"
+      ]
+    }
+  }
+}

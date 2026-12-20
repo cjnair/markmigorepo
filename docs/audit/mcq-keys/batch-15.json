@@ -1,0 +1,16 @@
+{
+  "sha256": "ce1fb941b3c01fa1fc0d3cfaf1c54ccdfa47bbdb072ff59f544b8209e9f58a66",
+  "note": "Checked discriminants, equation reductions, divisibility, prime factors and irrational expressions. Row 6 correctly distinguishes the listed choice from both solutions.",
+  "issues": {},
+  "previousSha256": "cebccb588ef2f12b516f06f99bd3db013a5d7fe803817f135521081c0962d8ae",
+  "resolved": {
+    "27": [
+      "Condition",
+      "State a = 1. The intended monic equation gives 5, but scaling the equation by 1/5 gives another listed value, 1."
+    ],
+    "100": [
+      "Ambiguity",
+      "B treats uniqueness alone as insufficient. A is also defensible because uniqueness prevents a second factorisation containing 5 once 4ⁿ = 2^(2n) is known. Use an explicit reason about the absence of 5."
+    ]
+  }
+}

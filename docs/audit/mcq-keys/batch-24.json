@@ -1,0 +1,16 @@
+{
+  "sha256": "e082b48f6579f229e3addf91e03199136c127e99f009813e0f3bc0b643b076ca",
+  "note": "Reviewed metal properties, food webs, energy transfer, waste and optics. The inverted order of labels on the two prism drawings is handled correctly.",
+  "issues": {},
+  "previousSha256": "c7c04b5c9a5a186ebb9b123119ee83cb30071e09cb0ecad45abb4f37f47c69e3",
+  "resolved": {
+    "53": [
+      "Ambiguity",
+      "The key assumes grass → rabbit → wolf → lion in group (i). A lion feeding on a wolf is not a standard link. Use an unambiguous chain and explain it."
+    ],
+    "59": [
+      "Condition",
+      "Specify a pollutant that biomagnifies. Persistence alone does not guarantee increasing concentrations up to T5."
+    ]
+  }
+}

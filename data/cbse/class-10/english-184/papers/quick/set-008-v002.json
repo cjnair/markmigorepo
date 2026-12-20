@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-184-QUICK-008",
+  "registryId": 59,
+  "version": 2,
+  "title": "Quick test 08",
+  "subject": "184",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2023-main-2-2-2-q003-xi",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-second-board-exam-2-8-1-q002-v",
+          "version": 2
+        },
+        {
+          "questionId": "cbse-10-184-2023-main-2-2-1-q007-iii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2024-main-2-1-2-q006-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-main-2-4-1-q006-b-iii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-main-2-1-1-q006-a-i",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-main-2-1-2-q006-b-i",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2023-main-2-6-1-q006-b-i",
+          "version": 2
+        },
+        {
+          "questionId": "cbse-10-184-2026-second-board-exam-2-7-1-q007-a-ii",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2023-main-2-1-1-q007-v",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "8789fea7c3d4b69111c7fb94dd8eeca6cb4a4beb0cae029ae1fcac30191053a6"
+}

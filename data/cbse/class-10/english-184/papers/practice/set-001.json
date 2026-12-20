@@ -1,0 +1,54 @@
+{
+  "paperId": "CBSE-10-184-PRACTICE-001",
+  "registryId": 171,
+  "version": 1,
+  "title": "Practice set 01",
+  "subject": "184",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 4,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Reading skills",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2026-main-2-3-1-q001",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Grammar and creative writing",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-compartment-2-s-1-q003",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Literature",
+      "required": 2,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2026-second-board-exam-2-7-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-second-board-exam-2-8-1-q007",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "a7c39dcd55ae1b34acb12ded6d996d5d1c86acdfab1c547c81162408d8b4b706"
+}

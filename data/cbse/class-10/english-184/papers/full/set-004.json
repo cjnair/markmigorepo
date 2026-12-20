@@ -1,0 +1,82 @@
+{
+  "paperId": "CBSE-10-184-FULL-004",
+  "registryId": 169,
+  "version": 1,
+  "title": "Full mock 04",
+  "subject": "184",
+  "paperType": "full",
+  "durationMinutes": 180,
+  "totalQuestions": 11,
+  "totalMarks": 80,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Reading skills",
+      "required": 2,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-main-2-6-1-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-5-1-q002",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Grammar and creative writing",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-main-2-1-1-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-3-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-compartment-2-s-1-q005",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Literature",
+      "required": 6,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-compartment-2-s-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-3-1-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-compartment-2-s-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-second-board-exam-2-8-1-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-compartment-2-s-1-q010",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2025-main-2-2-1-q011",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "808138d64adf72e76e78a88f2e9c9c97b07c38fcc79f22900e84ec741e96e73f"
+}

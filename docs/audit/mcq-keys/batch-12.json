@@ -1,0 +1,12 @@
+{
+  "sha256": "346401e5b7c0e0dadc9751de4964b96a01c91705932c18fed1567b5bb0b80ea3",
+  "note": "Checked midpoint and section formulae, trig identities and special angles. Row 42 follows by multiplying conjugates.",
+  "issues": {},
+  "previousSha256": "1c196547bbb1094549e6c67e95dcf195bec22c80c1b1c92d7bd8588706761c4d",
+  "resolved": {
+    "42": [
+      "Domain",
+      "Key 1/2 is algebraically correct, but sec θ − tan θ = 2 requires tan θ = −3/4. Specify unrestricted angles or swap the given and requested expressions for an acute-angle exercise."
+    ]
+  }
+}

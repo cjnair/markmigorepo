@@ -1,0 +1,16 @@
+{
+  "sha256": "4e6bfb99c925edfd5d02a9a435edd63e167b49ff5088e09fe9acd2ba8316f90d",
+  "note": "Checked salts, indicators, pH, molecular structures and homologous series. The dot diagrams show one shared pair for chlorine and two for oxygen.",
+  "issues": {},
+  "previousSha256": "b5e4bea1d58ce652ddf54448a9c5e885c270bf33c1681320af1e5d9a3b066dfc",
+  "resolved": {
+    "46": [
+      "Condition",
+      "pH alone measures acidity or alkalinity, not intrinsic acid or base strength. Use mildly acidic, neutral, strongly alkaline and more acidic, or supply concentrations."
+    ],
+    "96": [
+      "Condition",
+      "The explanation rightly says generally. Include that word in statement (b) too, since melting points do not increase at every step."
+    ]
+  }
+}

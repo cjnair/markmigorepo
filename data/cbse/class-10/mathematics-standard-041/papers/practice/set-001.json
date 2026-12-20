@@ -1,0 +1,107 @@
+{
+  "paperId": "CBSE-10-041-PRACTICE-001",
+  "registryId": 11,
+  "version": 1,
+  "title": "Practice set 01",
+  "subject": "041",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 14,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-1-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-s-3-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-3-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q001",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "type": "VSA",
+      "marksEach": 2,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-2-1-q021",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-2-q025",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q021",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "type": "SA",
+      "marksEach": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q030",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-1-q029",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-b-s-maths-standard-blind-q030",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "type": "LA",
+      "marksEach": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q035",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "type": "CASE_STUDY",
+      "marksEach": 4,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-s-1-q036",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "08b322ade55beaffebd3d81d7dc3437ae8c0eaa7c3c645aeaebf698e9d6efc44"
+}

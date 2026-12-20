@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deployment plan · MarkMigo</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#20233e;--muted:#60677d;--line:#dfe3ee;--purple:#5940d1;--lav:#efecff;--green:#116853}
+body{margin:0;background:#f6f7fc;color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+header{background:white;border-bottom:1px solid var(--line)}
+main,.bar{max-width:1170px;margin:auto;padding:0 28px}
+.bar,nav,.brand,.row,summary,.tag,.steps{display:flex;align-items:center;gap:12px}
+.bar,.row{justify-content:space-between;flex-wrap:wrap}
+.bar{padding-block:17px}.brand{font-size:22px;font-weight:850;letter-spacing:-1px}
+nav{gap:22px}a{color:var(--purple);text-decoration:none;font-weight:650}a:hover{text-decoration:underline}
+button{font:inherit;font-size:14px;font-weight:650;background:white;border:1px solid var(--line);padding:9px 14px;border-radius:10px;color:var(--purple);cursor:pointer}
+button:hover{background:var(--lav)}:focus-visible{outline:3px solid #907bff;outline-offset:3px}
+main{padding-block:34px 64px}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.04em;line-height:1.14}
+h1{font-size:clamp(32px,5vw,51px);margin:18px 0 12px}h2{font-size:26px}h3{font-size:17px}
+p,small{color:var(--muted)}small{font-size:13px}
+.hero,.box,details{border-radius:18px;border:1px solid var(--line);background:white}
+.hero{background:linear-gradient(115deg,#25234a,#443493);color:white;padding:34px;display:grid;grid-template-columns:1fr 265px;gap:32px;align-items:center}
+.hero p,.hero small{color:#e0ddfa}.hero p{max-width:620px;font-size:16px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.hero .eyebrow{color:#ffdf82}.meter{padding:20px;background:#ffffff12;border:1px solid #ffffff36;border-radius:14px}
+.meter strong{font-size:32px;display:block;letter-spacing:-1px}
+progress{width:100%;height:9px;appearance:none;border:none;border-radius:12px;overflow:hidden;background:#ffffff30}
+progress::-webkit-progress-bar{background:#ffffff30}progress::-webkit-progress-value{background:#ffda65}progress::-moz-progress-bar{background:#ffda65}
+section{margin-top:36px;scroll-margin-top:18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.box{padding:21px}.box p,.box h3{margin-top:9px}
+.tag{display:inline-flex;padding:4px 10px;border-radius:8px;font-weight:700;font-size:12px;background:var(--lav);color:var(--purple)}
+.ok{background:#e2f6ed;color:var(--green)}.wait{background:#fff2d2;color:#864900}.stop{background:#ffeaec;color:#a02a43}
+.intro{margin:8px 0 16px}details{margin:10px 0;border-radius:14px;overflow:hidden}
+summary{cursor:pointer;padding:17px 20px;list-style:none;font-weight:700;font-size:16px}
+summary::-webkit-details-marker{display:none}summary:hover{background:#f9f8ff}
+summary:after{content:'+';font-size:22px;color:var(--purple)}details[open] summary:after{content:'−'}
+.number{font-size:13px;color:var(--purple);background:var(--lav);border-radius:10px;padding:8px 10px}
+summary small{margin-left:auto;white-space:nowrap;font-weight:600}
+.tasks{margin:0 21px 18px;border-top:1px solid var(--line);padding-top:8px}
+label{display:flex;align-items:flex-start;gap:12px;padding:9px 0;cursor:pointer}
+input{width:18px;height:18px;flex:none;accent-color:var(--purple);margin:3px 0 0}
+label:has(:checked){color:var(--green)}
+.proof{font-size:14px;background:#f5f6fb;padding:13px 16px;border-radius:10px;margin-top:10px}
+.steps{margin-top:16px;gap:10px}.steps div{background:var(--lav);color:#392c86;text-align:center;padding:14px 8px;border-radius:12px;flex:1;font-weight:700}.steps small{display:block;font-weight:450}
+.steps b{color:var(--purple)}.decision{border-left:5px solid var(--purple)}
+footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px}
+@media(max-width:800px){.grid,.hero{grid-template-columns:1fr}.hero{padding:24px;gap:20px}.bar,main{padding-inline:16px}nav{gap:14px;flex-wrap:wrap;font-size:13px}.steps{flex-direction:column;gap:4px}.steps div{width:100%}.steps b{transform:rotate(90deg)}summary{padding:14px 12px;gap:9px;font-size:15px}.tasks{margin:0 15px 15px}summary .tag{display:none}.grid{gap:10px}}
+@media print{body{background:white;font-size:11pt}nav,button,#storage{display:none}.hero{background:white;color:var(--ink);border-color:#aaa}.hero p,.hero small,.hero .eyebrow{color:#444}.box,details,.hero{break-inside:avoid}main{padding:0}.grid{display:block}.box{margin-block:8px}section{margin-top:18px}}
+</style>
+<header><div class="bar">
+<div class="brand"><svg width="36" height="36" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="14" fill="#6146df"/><path d="M9 31V13l13 12 13-12v18" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="m18 12 4 4 7-7" stroke="#ffdb54" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>MarkMigo</div>
+<nav><a href="#readiness">Readiness</a><a href="#plan">Checklist</a><a href="#hosting">Hosting</a><a href="#launch">Launch</a><button id="print">Print / Save PDF</button></nav>
+</div></header>
+<main>
+<div class="hero"><div><div class="eyebrow">CBSE Class 10 &nbsp; / &nbsp; Pilot launch</div>
+<h1>Deployment plan</h1>
+<p>Ready for a controlled guest preview. Before inviting 10–20 students, verify real sign-in, protect student records and rehearse recovery on the hosted system.</p></div>
+<div class="meter"><small>Pre-pilot checks · Phases 1–6</small><strong id="count" aria-live="polite">—</strong><progress id="meter" aria-label="Pre-pilot checks completed"></progress><small id="storage">Checklist saved in this browser.</small></div></div>
+<section id="readiness"><div class="row"><h2>Readiness review</h2><small>Assessment on 20 December 2026</small></div>
+<div class="grid">
+<article class="box"><span class="tag ok">Verified locally</span><h3>195 papers across 6 subjects</h3><p>All 277 paper versions validated. 20 automated tests passed. Local features include scoring, manual written review, analytics and plan controls.</p></article>
+<article class="box"><span class="tag wait">Needs verification</span><h3>Hosting and persistence</h3><p>Docker and PostgreSQL configuration exists. The container build is untested and the PostgreSQL test was skipped. The project is still untracked in Git.</p></article>
+<article class="box"><span class="tag stop">Blocks student launch</span><h3>Production sign-in</h3><p>The hosted preview allows guests only. The local demo displays login codes on screen. Keep that server private until secure student and admin authentication is available.</p></article>
+</div></section>
+<section id="plan"><div class="row"><h2>Deployment checklist</h2><button id="expand">Expand all</button></div>
+<p class="intro">Check an item after verifying it. The counter tracks preparation only. Pilot feedback and future features are separate.</p>
+<noscript>Enable JavaScript to display the interactive checklist.</noscript><div id="phases"></div></section>
+<section id="hosting"><h2>Proposed hosting on Oracle Cloud</h2>
+<div class="steps"><div>Students<small>Browser over HTTPS</small></div><b>→</b><div>Cloudflare<small>DNS and HTTPS</small></div><b>→</b><div>OCI Compute<small>Nginx → FastAPI</small></div><b>→</b><div>PostgreSQL<small>Private network</small></div></div>
+<div class="grid">
+<article class="box"><h3>Private application files</h3><p>Deploy the JSON question bank, paper definitions and 2,144 WebP images with the app. Serve images through access checks. Keep old PNG archives and local databases off the server.</p></article>
+<article class="box"><h3>Persistent student records</h3><p>Store accounts, plan history, attempts, marks, reports and bookmarks in PostgreSQL. For the pilot, a private database volume on the same VM is an option. Keep backups off the VM.</p></article>
+<article class="box"><h3>External services</h3><p>Use a transactional email provider for login codes. Keep uploads private with access checks and retention rules. Disable uploads for the pilot if secure storage is unfinished.</p></article>
+</div></section>
+<section id="launch" class="box decision"><h2>Launch decision</h2>
+<p><strong>Go</strong> when phases 1–6 pass on staging, an administrator has reviewed the evidence and the previous release can be restored. Invite the pilot group first.</p>
+<p><strong>Pause</strong> if a student can see another student’s work, sign-in fails, scores change unexpectedly or saved answers disappear. Stop new starts, preserve submitted work and investigate before reopening.</p>
+<p><strong>Rollback</strong> by pausing writes, taking a fresh backup and switching to the last compatible image. Restore a database only after reconciling any newer attempts. Recheck login, resume and scoring before allowing traffic.</p></section>
+<footer class="row"><small>MarkMigo · Internal launch checklist</small><a href="#plan">Back to checklist ↑</a></footer>
+</main>
+<script>
+const phases=[
+['Prepare the release',[
+'Create a private MarkMigo repository and review the files before the first commit. Exclude secrets, local accounts, backups and the virtual environment.',
+'Revoke exposed tokens, rotate shared credentials and keep deployment secrets outside source control.',
+'Build the Docker image from a clean checkout. Run the tests and paper catalog validation. Record the image version for rollback.'
+],'A clean build starts with the complete catalog and contains no local student data.'],
+['Enable student sign-in',[
+'Configure Google Sign-In and email verification codes. Test sender delivery, expiry, single use and retry limits.',
+'Activate Free access immediately after verification. Keep Pro grants and trials admin-only.',
+'Use secure session cookies. Test one-hour inactivity expiry, sign-out and recovery of saved answers after signing in again.'
+],'A new student can register, take a test and return to their results. Production never displays a login code.'],
+['Secure administrator access',[
+'Require an approved admin identity and multi-factor authentication. Remove the demo admin code from the production flow.',
+'Verify that students cannot call admin actions or grant themselves Pro. Test trial expiry, suspension and restoration.',
+'Check the audit log for the actor, student, action and expiry after each access change.'
+],'Only authorised administrators can activate Pro, review written answers or change account access.'],
+['Validate PostgreSQL and storage',[
+'Run migrations and the PostgreSQL integration suite against a disposable test database. Separate migration and runtime permissions.',
+'Start with a clean pilot database. If real records must move, rehearse a backed-up SQLite import and reconcile attempts, scores, permissions and image links.',
+'Restart and redeploy during a test. Verify answers, timers, subscriptions and feedback survive. Keep paper publishing disabled until it has durable writable storage.'
+],'A resumed test retains its answers and deadline. A submitted test has the same score after redeployment.'],
+['Protect student data and rehearse recovery',[
+'Review data collection, privacy notices, consent, retention and deletion for students under 18. Confirm permission to distribute the question material.',
+'Test ownership checks on results, images and uploads with two different accounts. Keep answer keys private during tests.',
+'Schedule encrypted off-server backups. Restore one into an isolated environment and compare account counts, attempts and grades.'
+],'A second student cannot retrieve private records. A recovery rehearsal restores the expected data.'],
+['Deploy and verify staging',[
+'Configure OCI networking, HTTPS, Cloudflare DNS and the reverse proxy. Keep the database private and restrict server administration.',
+'Set APP_ENV to staging, APP_URL to the exact HTTPS origin, DATABASE_URL to the private PostgreSQL connection and ENABLE_DEMO_LOGIN to false.',
+'Check /health/live and /health/ready. Monitor failures, disk usage and backup jobs without logging secrets or answers.',
+'Test guest, Free, Pro and admin flows on phone and desktop. Simulate simultaneous submissions, reconnects and timer expiry. Rehearse rollback.'
+],'The release passes end-to-end checks over HTTPS. Repeat smoke tests with production settings before sending invitations.'],
+['Run the student pilot',[
+'Invite 10–20 students and provide a support contact. Activate Pro manually for selected participants.',
+'Track sign-in success, completed exams, lost-answer reports and score discrepancies. Review question feedback and manual grading turnaround.',
+'Resolve launch blockers and review pilot feedback before opening registration more widely.'
+],'No unresolved access, data loss or scoring issues remain before expanding the audience.'],
+['Introduce paid subscriptions',[
+'Choose a payment provider and define cancellation, expiry and refund handling.',
+'Verify signed payment events, duplicate notifications and failed payments in a sandbox before enabling paid Pro activation.'
+],'A confirmed payment grants access once. Failed transactions never grant access.'],
+['Trial assisted written evaluation',[
+'Prepare marking schemes and teacher-scored examples for each question type. Review privacy and cost before processing student work.',
+'Compare suggested marks with teacher grades and route uncertain answers to human review.'
+],'Keep manual grading available until accuracy, review workload and cost are acceptable.']
+]
+const el=id=>document.getElementById(id), key='markmigo.deployment.v1'
+let saved=[]
+const temporary=()=>el('storage').textContent='Changes last for this tab only.'
+try{saved=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(saved))saved=[]}catch{temporary()}
+el('phases').innerHTML=phases.map(([title,tasks,proof],i)=>
+ '<details '+(i===0?'open':'')+'><summary><span class="number">0'+(i+1)+'</span>'+title+'<small></small><span class="tag">'+(i<6?'Pre-pilot':i===6?'Pilot':'Later')+'</span></summary><div class="tasks">'+
+ tasks.map((task,j)=>'<label><input type="checkbox" value="'+i+'-'+j+'"><span>'+task+'</span></label>').join('')+
+ '<p class="proof"><strong>Pass when</strong> · '+proof+'</p></div></details>').join('')
+const boxes=[...document.querySelectorAll('input')],groups=[...document.querySelectorAll('details')]
+boxes.forEach(b=>b.checked=saved.includes(b.value))
+function update(){
+ const required=boxes.filter(b=>Number(b.value.split('-')[0])<6)
+ const n=required.filter(b=>b.checked).length
+ el('meter').max=required.length;el('meter').value=n;el('count').textContent=n+' of '+required.length
+ groups.forEach(d=>d.querySelector('small').textContent=d.querySelectorAll(':checked').length+' / '+d.querySelectorAll('input').length)
+}
+el('phases').onchange=()=>{update();try{localStorage.setItem(key,JSON.stringify(boxes.filter(b=>b.checked).map(b=>b.value)))}catch{temporary()}}
+update()
+function expandText(){el('expand').textContent=groups.every(d=>d.open)?'Collapse all':'Expand all'}
+groups.forEach(d=>d.ontoggle=expandText)
+el('expand').onclick=()=>{const open=groups.some(d=>!d.open);groups.forEach(d=>d.open=open);expandText()}
+let prior
+window.onbeforeprint=()=>{prior=groups.map(d=>d.open);groups.forEach(d=>d.open=true)}
+window.onafterprint=()=>{groups.forEach((d,i)=>d.open=prior[i])}
+el('print').onclick=()=>window.print()
+</script>
+</html>

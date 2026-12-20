@@ -1,0 +1,107 @@
+{
+  "paperId": "CBSE-10-041-PRACTICE-002",
+  "registryId": 12,
+  "version": 1,
+  "title": "Practice set 02",
+  "subject": "041",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 14,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2024-compartment-30-s-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-2-1-q010",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-2-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-2-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-6-1-q012",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "type": "VSA",
+      "marksEach": 2,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-7-2-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-1-q022",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q021",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "type": "SA",
+      "marksEach": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-1-q031",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-5-1-q026",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-b-s-maths-standard-blind-q031",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "type": "LA",
+      "marksEach": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q034",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "type": "CASE_STUDY",
+      "marksEach": 4,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q036",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "fc051662fb9b1a503406946bdd272af572785929fb3ec8d4097ed33f304f5664"
+}

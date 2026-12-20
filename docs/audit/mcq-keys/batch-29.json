@@ -1,0 +1,24 @@
+{
+  "sha256": "d144ecb433551caade376ddc701a09ab7d16080c23870cc15734f206d0462ddc",
+  "note": "Checked soil and dam pairings, historical event sequences and printed works. Row 75 needs an asset check based on the visible Chinese text.",
+  "issues": {},
+  "previousSha256": "83aa3351eec034d1c5b5fd4201d006b4790c762a3419c455f504ee45518ccd7c",
+  "resolved": {
+    "43": [
+      "Ambiguity",
+      "Both initial events are dated to 1919. Specify a dated Khilafat milestone rather than the broad start of a movement to establish the order."
+    ],
+    "55": [
+      "Source",
+      "The explanation simply names the portrait. Add a caption reference or identifying work to support the attribution."
+    ],
+    "62": [
+      "Source",
+      "The stated cause is unsupported. The regional-language newspaper examples elsewhere in the bank are largely nineteenth-century. Check the century and evidence for competition before using this key."
+    ],
+    "75": [
+      "Diagram",
+      "The crop reads ‘我等同入法性’ and ‘以小乘法而見濟度’, consistent with the Lotus Sutra parable chapter. The image alone does not substantiate Diamond Sutra. Check the printed edition or replace the crop with an identifiable frontispiece before scoring."
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "sha256": "5f7e3631f062fec4c0c0eaeb3ba97f1848aacd008aa69ef7642486d09e1898cc",
+  "note": "Checked solid ratios, parallel segments and vertex correspondences. Row 46 matches AB to QR, so the scale factor is 2.",
+  "issues": {},
+  "previousSha256": "63447d9af427ff78a4bc5e9905176f53e0f7ca6417418d0185811480bb55b8d5",
+  "resolved": {
+    "21": [
+      "Diagram",
+      "The angles imply 40° at C, but BC = 6 and B = 60° require AC = 6 sin 60° / sin 80° ≈ 5.28, not 3√3. Give just the angles and a scale factor or correct both triangles."
+    ]
+  }
+}

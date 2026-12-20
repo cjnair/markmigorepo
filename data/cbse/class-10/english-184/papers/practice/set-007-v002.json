@@ -1,0 +1,54 @@
+{
+  "paperId": "CBSE-10-184-PRACTICE-007",
+  "registryId": 177,
+  "version": 2,
+  "title": "Practice set 07",
+  "subject": "184",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 4,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Reading skills",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2025-main-2-2-1-q001",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Grammar and creative writing",
+      "required": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2026-main-2-5-1-q003-grammar",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Literature",
+      "required": 2,
+      "questions": [
+        {
+          "questionId": "cbse-10-184-2026-main-2-1-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-184-2026-main-2-5-1-q007",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "7913ad918bf0f11db9b40981a76fe2b9548eeb02b4c218073817d89b8c73686a"
+}

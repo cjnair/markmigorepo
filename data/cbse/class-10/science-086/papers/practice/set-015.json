@@ -1,0 +1,98 @@
+{
+  "paperId": "CBSE-10-086-PRACTICE-015",
+  "registryId": 145,
+  "version": 1,
+  "title": "Practice set 15",
+  "subject": "086",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 15,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Biology",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2025-compartment-31-s-1-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-1-2-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2025-main-31-2-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-1-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-4-1-q015",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Chemistry",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2026-main-31-4-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-main-31-1-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2024-main-31-2-3-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-4-3-q025",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-4-1-q029",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Physics",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2024-main-31-2-1-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2023-main-31-6-1-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-3-1-q034",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-3-1-q036",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-5-3-q036",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "af44dcb5cd4cecc2e3f72b0f8d3193f518fdef0f786ed93e86dd31e37fb71bf1"
+}

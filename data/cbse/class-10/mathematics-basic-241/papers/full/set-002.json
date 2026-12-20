@@ -1,0 +1,204 @@
+{
+  "paperId": "CBSE-10-241-FULL-002",
+  "registryId": 92,
+  "version": 1,
+  "title": "Full mock 02",
+  "subject": "241",
+  "paperType": "full",
+  "durationMinutes": 180,
+  "totalQuestions": 38,
+  "totalMarks": 80,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Objective questions",
+      "required": 20,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-s-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-5-3-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-s-1-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-s-3-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-compartment-430-b-s-mathematics-basic-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-4-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-4-1-0df57a9550-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-8-1-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-1-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-5-3-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-5-2-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-8-2-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-1-1-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-1-2-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-1-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-4-1-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-1167-430-b-mathematics-basic-q019",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-5-1-q020",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Very short answers",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-7-3-q022",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-7-2-q023",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-5-2-q022",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-4-3-q022",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-6-1-q021",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Short answers",
+      "required": 6,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-1-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-7-1-q030",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-4-1-q030",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-4-1-q031",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-1-q026",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-2-q027",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "label": "Long answers",
+      "required": 4,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-1-2-q034",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-1-q032",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-4-3-q032",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-8-1-q035",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "label": "Case studies",
+      "required": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-5-1-q038",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-1-q038",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-8-1-q037",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "2b44349b0d023c8b8aa84aff2266f38a267554868f7cff8486441a239b60ab19"
+}

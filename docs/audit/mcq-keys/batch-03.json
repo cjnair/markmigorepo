@@ -1,0 +1,12 @@
+{
+  "sha256": "8ee1395c47d1644aa7d387f59f2db656120a03e2fccd3c5f60ed2b31ee8484bb",
+  "note": "Checked coordinate distances, internal division ratios, midpoints, and trigonometric signs and domains. The six linked diagrams support the keyed results.",
+  "issues": {},
+  "previousSha256": "a4bd1eea4f0755c49152fed895fe622db722af1c0dd77468d5008766ff2d3d13",
+  "resolved": {
+    "32": [
+      "Explanation",
+      "The distance is 5, but one displayed coordinate expression can vanish. Say ‘the two coordinate differences’ instead of ‘the two nonzero coordinates’."
+    ]
+  }
+}

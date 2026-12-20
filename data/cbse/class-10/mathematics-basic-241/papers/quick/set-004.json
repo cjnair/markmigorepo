@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-241-QUICK-004",
+  "registryId": 25,
+  "version": 1,
+  "title": "Quick test 04",
+  "subject": "241",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-3-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-1-3-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-compartment-430-b-s-mathematics-basic-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-main-430-5-1-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates-q019",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-4-2-9d520b0228-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-compartment-430-b-s-mathematics-basic-q013",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-1-2-q014",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "5936abe42b6ba4cd2b1b8cf274c4e7738ef33d79f0e51f9a07d768dce15147a1"
+}

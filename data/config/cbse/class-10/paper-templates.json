@@ -1,0 +1,32 @@
+{
+  "quick": {
+    "paperType": "quick",
+    "durationMinutes": 15,
+    "counts": [
+      10
+    ],
+    "allowShorter": true
+  },
+  "mixed": {
+    "paperType": "practice",
+    "durationMinutes": 60,
+    "counts": [
+      6,
+      3,
+      3,
+      1,
+      1
+    ]
+  },
+  "board": {
+    "paperType": "full",
+    "durationMinutes": 180,
+    "counts": [
+      20,
+      5,
+      6,
+      4,
+      3
+    ]
+  }
+}

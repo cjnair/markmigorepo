@@ -1,0 +1,98 @@
+{
+  "paperId": "CBSE-10-086-PRACTICE-006",
+  "registryId": 136,
+  "version": 1,
+  "title": "Practice set 06",
+  "subject": "086",
+  "paperType": "practice",
+  "durationMinutes": 60,
+  "totalQuestions": 15,
+  "totalMarks": 30,
+  "syllabusSession": "2026-27",
+  "pattern": "cbse-2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "label": "Biology",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2026-main-31-3-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2025-main-31-4-1-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-7-3-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-3-3-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-4-1-q015",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "label": "Chemistry",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2025-main-31-5-3-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-7-3-q021",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2025-main-31-5-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-8-1-q025",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-1-q029",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "label": "Physics",
+      "required": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-086-2024-compartment-31-s-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-3-1-q030",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-7-1-q033",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-second-board-exam-31-7-3-q036",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-086-2026-main-31-2-2-q035",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "43747d735788779a25d69b23accd8f0698c7d8ba173e81fd82457619cad33153"
+}

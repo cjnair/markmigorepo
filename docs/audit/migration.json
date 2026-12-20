@@ -1,0 +1,1444 @@
+{
+  "session": "2026-27",
+  "subjects": {
+    "041": {
+      "original": "mock-exams/content/master/subjects/Maths_041_MasterQ.json",
+      "sha256": "06613a1b05dcd01ef7c93a01396c9f938be642dd6e95972df4f25a3ad7bb3844",
+      "questions": 877,
+      "images": 95
+    },
+    "241": {
+      "original": "mock-exams/content/master/subjects/Maths_241_MasterQ.json",
+      "sha256": "2d35c0d86f5c30fc4a571fb5e9336ebafa193afc02bfa71f0c9e7efc32601645",
+      "questions": 783,
+      "images": 55
+    },
+    "086": {
+      "original": "mock-exams/content/master/subjects/Science_086_MasterQ.json",
+      "sha256": "f82480fecb7e557b903dc85f9fd5ea60e994cafac8cdf4d8220c6c2ade145c33",
+      "questions": 731,
+      "images": 42
+    },
+    "087": {
+      "original": "mock-exams/content/master/subjects/SocialScience_087_MasterQ.json",
+      "sha256": "4c98cdab161859fb1344a6b041a44a1f4f46eca918da39fe6cc12c46ba3f1b1c",
+      "questions": 427,
+      "images": 19
+    },
+    "184": {
+      "original": "mock-exams/content/master/subjects/English_184_MasterQ.json",
+      "sha256": "fcf30a9e56c8fe1208a883fc523c1aa3bac3b448f29966f062109dd3e9a3f113",
+      "questions": 408,
+      "images": 2
+    },
+    "402": {
+      "original": "mock-exams/content/master/subjects/IT_402_MasterQ.json",
+      "sha256": "30669d46d43ff2419921a8d6d327b187f4ca6b3aeb37450a7862b4c6c14ff331",
+      "questions": 168,
+      "images": 0
+    }
+  },
+  "originalPracticeFiles": {
+    "cbse-10-041-2023-compartment-30-c-1": "content/papers/mathematics-standard/2023/cbse-10-041-2023-compartment-30-c-1/practice.json",
+    "cbse-10-041-2023-compartment-30-c-2": "content/papers/mathematics-standard/2023/cbse-10-041-2023-compartment-30-c-2/practice.json",
+    "cbse-10-041-2023-compartment-30-c-3": "content/papers/mathematics-standard/2023/cbse-10-041-2023-compartment-30-c-3/practice.json",
+    "cbse-10-041-2023-compartment-30-c": "content/papers/mathematics-standard/2023/cbse-10-041-2023-compartment-30-c/practice.json",
+    "cbse-10-041-2023-main-30-1-1": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-1-1/practice.json",
+    "cbse-10-041-2023-main-30-1-2": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-1-2/practice.json",
+    "cbse-10-041-2023-main-30-1-3": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-1-3/practice.json",
+    "cbse-10-041-2023-main-30-2-1": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-2-1/practice.json",
+    "cbse-10-041-2023-main-30-2-2": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-2-2/practice.json",
+    "cbse-10-041-2023-main-30-2-3": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-2-3/practice.json",
+    "cbse-10-041-2023-main-30-4-1": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-1/practice.json",
+    "cbse-10-041-2023-main-30-4-2": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-2/practice.json",
+    "cbse-10-041-2023-main-30-4-3": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-3/practice.json",
+    "cbse-10-041-2023-main-30-5-1": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-5-1/practice.json",
+    "cbse-10-041-2023-main-30-5-2": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-5-2/practice.json",
+    "cbse-10-041-2023-main-30-5-3": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-5-3/practice.json",
+    "cbse-10-041-2023-main-30-6-1": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-6-1/practice.json",
+    "cbse-10-041-2023-main-30-6-2": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-6-2/practice.json",
+    "cbse-10-041-2023-main-30-6-3": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-6-3/practice.json",
+    "cbse-10-041-2023-main-30-b-5-maths-std-for-vi-candidates": "content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-b-5-maths-std-for-vi-candidates/practice.json",
+    "cbse-10-041-2024-compartment-30-b-mathematics-standard": "content/papers/mathematics-standard/2024/cbse-10-041-2024-compartment-30-b-mathematics-standard/practice.json",
+    "cbse-10-041-2024-compartment-30-s-1": "content/papers/mathematics-standard/2024/cbse-10-041-2024-compartment-30-s-1/practice.json",
+    "cbse-10-041-2024-compartment-30-s-2": "content/papers/mathematics-standard/2024/cbse-10-041-2024-compartment-30-s-2/practice.json",
+    "cbse-10-041-2024-compartment-30-s-3": "content/papers/mathematics-standard/2024/cbse-10-041-2024-compartment-30-s-3/practice.json",
+    "cbse-10-041-2024-main-30-1-1": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-1-1/practice.json",
+    "cbse-10-041-2024-main-30-1-2": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-1-2/practice.json",
+    "cbse-10-041-2024-main-30-1-3": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-1-3/practice.json",
+    "cbse-10-041-2024-main-30-2-1": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-2-1/practice.json",
+    "cbse-10-041-2024-main-30-2-2": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-2-2/practice.json",
+    "cbse-10-041-2024-main-30-2-3": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-2-3/practice.json",
+    "cbse-10-041-2024-main-30-3-1": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-3-1/practice.json",
+    "cbse-10-041-2024-main-30-3-2": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-3-2/practice.json",
+    "cbse-10-041-2024-main-30-3-3": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-3-3/practice.json",
+    "cbse-10-041-2024-main-30-4-1": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-4-1/practice.json",
+    "cbse-10-041-2024-main-30-4-2": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-4-2/practice.json",
+    "cbse-10-041-2024-main-30-4-3": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-4-3/practice.json",
+    "cbse-10-041-2024-main-30-5-1": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-5-1/practice.json",
+    "cbse-10-041-2024-main-30-5-2": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-5-2/practice.json",
+    "cbse-10-041-2024-main-30-5-3": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-5-3/practice.json",
+    "cbse-10-041-2024-main-30-b-mathematics": "content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-b-mathematics/practice.json",
+    "cbse-10-041-2025-compartment-30-b-s-maths-standard-blind": "content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-b-s-maths-standard-blind/practice.json",
+    "cbse-10-041-2025-compartment-30-s-1": "content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-1/practice.json",
+    "cbse-10-041-2025-compartment-30-s-2": "content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-2/practice.json",
+    "cbse-10-041-2025-compartment-30-s-3": "content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-3/practice.json",
+    "cbse-10-041-2025-main-30-1-1": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-1-1/practice.json",
+    "cbse-10-041-2025-main-30-1-2": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-1-2/practice.json",
+    "cbse-10-041-2025-main-30-1-3": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-1-3/practice.json",
+    "cbse-10-041-2025-main-30-2-1": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-2-1/practice.json",
+    "cbse-10-041-2025-main-30-2-2": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-2-2/practice.json",
+    "cbse-10-041-2025-main-30-2-3": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-2-3/practice.json",
+    "cbse-10-041-2025-main-30-3-1": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-3-1/practice.json",
+    "cbse-10-041-2025-main-30-3-2": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-3-2/practice.json",
+    "cbse-10-041-2025-main-30-3-3": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-3-3/practice.json",
+    "cbse-10-041-2025-main-30-4-1": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-4-1/practice.json",
+    "cbse-10-041-2025-main-30-4-2": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-4-2/practice.json",
+    "cbse-10-041-2025-main-30-4-3": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-4-3/practice.json",
+    "cbse-10-041-2025-main-30-5-1": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-5-1/practice.json",
+    "cbse-10-041-2025-main-30-5-2": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-5-2/practice.json",
+    "cbse-10-041-2025-main-30-5-3": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-5-3/practice.json",
+    "cbse-10-041-2025-main-30-6-1": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-6-1/practice.json",
+    "cbse-10-041-2025-main-30-6-2": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-6-2/practice.json",
+    "cbse-10-041-2025-main-30-6-3": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-6-3/practice.json",
+    "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired": "content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired/practice.json",
+    "cbse-10-041-2026-main-1164-30-b-mathematics-standard": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-1164-30-b-mathematics-standard/practice.json",
+    "cbse-10-041-2026-main-30-1-1": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-1-1/practice.json",
+    "cbse-10-041-2026-main-30-1-2": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-1-2/practice.json",
+    "cbse-10-041-2026-main-30-1-3": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-1-3/practice.json",
+    "cbse-10-041-2026-main-30-2-1": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-2-1/practice.json",
+    "cbse-10-041-2026-main-30-2-2": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-2-2/practice.json",
+    "cbse-10-041-2026-main-30-2-3": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-2-3/practice.json",
+    "cbse-10-041-2026-main-30-3-1": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-1/practice.json",
+    "cbse-10-041-2026-main-30-3-2": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-2/practice.json",
+    "cbse-10-041-2026-main-30-3-3": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-3/practice.json",
+    "cbse-10-041-2026-main-30-4-1": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-1/practice.json",
+    "cbse-10-041-2026-main-30-4-2": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-2/practice.json",
+    "cbse-10-041-2026-main-30-4-3": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-3/practice.json",
+    "cbse-10-041-2026-main-30-5-1": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-1/practice.json",
+    "cbse-10-041-2026-main-30-5-2": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-2/practice.json",
+    "cbse-10-041-2026-main-30-5-3": "content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-3/practice.json",
+    "cbse-10-041-2026-second-board-exam-30-7-1": "content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-7-1/practice.json",
+    "cbse-10-041-2026-second-board-exam-30-7-2": "content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-7-2/practice.json",
+    "cbse-10-041-2026-second-board-exam-30-7-3": "content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-7-3/practice.json",
+    "cbse-10-041-2026-second-board-exam-30-8-1": "content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/practice.json",
+    "cbse-10-041-2026-second-board-exam-30-8-2": "content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-2/practice.json",
+    "cbse-10-041-2026-second-board-exam-30-8-3": "content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-3/practice.json",
+    "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026": "content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026/practice.json",
+    "cbse-10-241-2023-compartment-430-c-1": "content/papers/mathematics-basic/2023/cbse-10-241-2023-compartment-430-c-1/practice.json",
+    "cbse-10-241-2023-compartment-430-c-2": "content/papers/mathematics-basic/2023/cbse-10-241-2023-compartment-430-c-2/practice.json",
+    "cbse-10-241-2023-compartment-430-c-3": "content/papers/mathematics-basic/2023/cbse-10-241-2023-compartment-430-c-3/practice.json",
+    "cbse-10-241-2023-compartment-430-c": "content/papers/mathematics-basic/2023/cbse-10-241-2023-compartment-430-c/practice.json",
+    "cbse-10-241-2023-main-430-1-1": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-1-1/practice.json",
+    "cbse-10-241-2023-main-430-1-2": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-1-2/practice.json",
+    "cbse-10-241-2023-main-430-1-3": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-1-3/practice.json",
+    "cbse-10-241-2023-main-430-2-1": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-2-1/practice.json",
+    "cbse-10-241-2023-main-430-2-2": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-2-2/practice.json",
+    "cbse-10-241-2023-main-430-2-3": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-2-3/practice.json",
+    "cbse-10-241-2023-main-430-4-1-0df57a9550": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-4-1-0df57a9550/practice.json",
+    "cbse-10-241-2023-main-430-4-2-9d520b0228": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-4-2-9d520b0228/practice.json",
+    "cbse-10-241-2023-main-430-4-3-1f225eb0bb": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-4-3-1f225eb0bb/practice.json",
+    "cbse-10-241-2023-main-430-5-1": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-5-1/practice.json",
+    "cbse-10-241-2023-main-430-5-2": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-5-2/practice.json",
+    "cbse-10-241-2023-main-430-5-3": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-5-3/practice.json",
+    "cbse-10-241-2023-main-430-6-1": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-6-1/practice.json",
+    "cbse-10-241-2023-main-430-6-2": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-6-2/practice.json",
+    "cbse-10-241-2023-main-430-6-3": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-6-3/practice.json",
+    "cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates": "content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-b-maths-basic-for-vi-candidates/practice.json",
+    "cbse-10-241-2024-compartment-430-b-s-mathematics-basic": "content/papers/mathematics-basic/2024/cbse-10-241-2024-compartment-430-b-s-mathematics-basic/practice.json",
+    "cbse-10-241-2024-compartment-430-s-1": "content/papers/mathematics-basic/2024/cbse-10-241-2024-compartment-430-s-1/practice.json",
+    "cbse-10-241-2024-compartment-430-s-2": "content/papers/mathematics-basic/2024/cbse-10-241-2024-compartment-430-s-2/practice.json",
+    "cbse-10-241-2024-compartment-430-s-3": "content/papers/mathematics-basic/2024/cbse-10-241-2024-compartment-430-s-3/practice.json",
+    "cbse-10-241-2024-main-430-1-1": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-1-1/practice.json",
+    "cbse-10-241-2024-main-430-1-2": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-1-2/practice.json",
+    "cbse-10-241-2024-main-430-2-1": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-2-1/practice.json",
+    "cbse-10-241-2024-main-430-2-2": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-2-2/practice.json",
+    "cbse-10-241-2024-main-430-2-3": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-2-3/practice.json",
+    "cbse-10-241-2024-main-430-3-1": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-3-1/practice.json",
+    "cbse-10-241-2024-main-430-3-2": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-3-2/practice.json",
+    "cbse-10-241-2024-main-430-3-3": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-3-3/practice.json",
+    "cbse-10-241-2024-main-430-4-1": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-4-1/practice.json",
+    "cbse-10-241-2024-main-430-4-2": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-4-2/practice.json",
+    "cbse-10-241-2024-main-430-4-3": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-4-3/practice.json",
+    "cbse-10-241-2024-main-430-5-1": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-5-1/practice.json",
+    "cbse-10-241-2024-main-430-5-2": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-5-2/practice.json",
+    "cbse-10-241-2024-main-430-5-3": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-5-3/practice.json",
+    "cbse-10-241-2024-main-430-b-maths-basic-for-vi": "content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-b-maths-basic-for-vi/practice.json",
+    "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind": "content/papers/mathematics-basic/2025/cbse-10-241-2025-compartment-430-b-s-maths-basic-blind/practice.json",
+    "cbse-10-241-2025-compartment-430-s-1": "content/papers/mathematics-basic/2025/cbse-10-241-2025-compartment-430-s-1/practice.json",
+    "cbse-10-241-2025-compartment-430-s-2": "content/papers/mathematics-basic/2025/cbse-10-241-2025-compartment-430-s-2/practice.json",
+    "cbse-10-241-2025-compartment-430-s-3": "content/papers/mathematics-basic/2025/cbse-10-241-2025-compartment-430-s-3/practice.json",
+    "cbse-10-241-2025-main-430-1-1": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-1-1/practice.json",
+    "cbse-10-241-2025-main-430-1-2": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-1-2/practice.json",
+    "cbse-10-241-2025-main-430-1-3": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-1-3/practice.json",
+    "cbse-10-241-2025-main-430-2-1": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-2-1/practice.json",
+    "cbse-10-241-2025-main-430-2-2": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-2-2/practice.json",
+    "cbse-10-241-2025-main-430-2-3": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-2-3/practice.json",
+    "cbse-10-241-2025-main-430-3-1": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-3-1/practice.json",
+    "cbse-10-241-2025-main-430-3-2": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-3-2/practice.json",
+    "cbse-10-241-2025-main-430-3-3": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-3-3/practice.json",
+    "cbse-10-241-2025-main-430-4-1": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-4-1/practice.json",
+    "cbse-10-241-2025-main-430-4-2": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-4-2/practice.json",
+    "cbse-10-241-2025-main-430-4-3": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-4-3/practice.json",
+    "cbse-10-241-2025-main-430-5-1": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-5-1/practice.json",
+    "cbse-10-241-2025-main-430-5-2": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-5-2/practice.json",
+    "cbse-10-241-2025-main-430-5-3": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-5-3/practice.json",
+    "cbse-10-241-2025-main-430-6-1": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-6-1/practice.json",
+    "cbse-10-241-2025-main-430-6-2": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-6-2/practice.json",
+    "cbse-10-241-2025-main-430-6-3": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-6-3/practice.json",
+    "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates": "content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates/practice.json",
+    "cbse-10-241-2026-main-1167-430-b-mathematics-basic": "content/papers/mathematics-basic/2026/cbse-10-241-2026-main-1167-430-b-mathematics-basic/practice.json",
+    "cbse-10-241-2026-main-430-1-1": "content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-1-1/practice.json",
+    "cbse-10-241-2026-main-430-4-1": "content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-1/practice.json",
+    "cbse-10-241-2026-main-430-4-2": "content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-2/practice.json",
+    "cbse-10-241-2026-main-430-4-3": "content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-3/practice.json",
+    "cbse-10-241-2026-main-430-5-1": "content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-5-1/practice.json",
+    "cbse-10-241-2026-main-430-5-2": "content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-5-2/practice.json",
+    "cbse-10-241-2026-main-430-5-3": "content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-5-3/practice.json",
+    "cbse-10-241-2026-second-board-exam-430-7-1": "content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-1/practice.json",
+    "cbse-10-241-2026-second-board-exam-430-7-2": "content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-2/practice.json",
+    "cbse-10-241-2026-second-board-exam-430-7-3": "content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-3/practice.json",
+    "cbse-10-241-2026-second-board-exam-430-8-1": "content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-8-1/practice.json",
+    "cbse-10-241-2026-second-board-exam-430-8-2": "content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-8-2/practice.json",
+    "cbse-10-241-2026-second-board-exam-430-8-3": "content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-8-3/practice.json",
+    "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026": "content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026/practice.json",
+    "cbse-10-086-2023-compartment-31-b-c-science": "content/papers/science/2023/cbse-10-086-2023-compartment-31-b-c-science/practice.json",
+    "cbse-10-086-2023-compartment-31-c-1": "content/papers/science/2023/cbse-10-086-2023-compartment-31-c-1/practice.json",
+    "cbse-10-086-2023-compartment-31-c-2": "content/papers/science/2023/cbse-10-086-2023-compartment-31-c-2/practice.json",
+    "cbse-10-086-2023-compartment-31-c-3": "content/papers/science/2023/cbse-10-086-2023-compartment-31-c-3/practice.json",
+    "cbse-10-086-2023-main-31-1-1": "content/papers/science/2023/cbse-10-086-2023-main-31-1-1/practice.json",
+    "cbse-10-086-2023-main-31-1-2": "content/papers/science/2023/cbse-10-086-2023-main-31-1-2/practice.json",
+    "cbse-10-086-2023-main-31-1-3": "content/papers/science/2023/cbse-10-086-2023-main-31-1-3/practice.json",
+    "cbse-10-086-2023-main-31-2-1": "content/papers/science/2023/cbse-10-086-2023-main-31-2-1/practice.json",
+    "cbse-10-086-2023-main-31-2-2": "content/papers/science/2023/cbse-10-086-2023-main-31-2-2/practice.json",
+    "cbse-10-086-2023-main-31-2-3": "content/papers/science/2023/cbse-10-086-2023-main-31-2-3/practice.json",
+    "cbse-10-086-2023-main-31-4-1": "content/papers/science/2023/cbse-10-086-2023-main-31-4-1/practice.json",
+    "cbse-10-086-2023-main-31-4-2": "content/papers/science/2023/cbse-10-086-2023-main-31-4-2/practice.json",
+    "cbse-10-086-2023-main-31-4-3": "content/papers/science/2023/cbse-10-086-2023-main-31-4-3/practice.json",
+    "cbse-10-086-2023-main-31-5-1": "content/papers/science/2023/cbse-10-086-2023-main-31-5-1/practice.json",
+    "cbse-10-086-2023-main-31-6-1": "content/papers/science/2023/cbse-10-086-2023-main-31-6-1/practice.json",
+    "cbse-10-086-2023-main-31-6-2": "content/papers/science/2023/cbse-10-086-2023-main-31-6-2/practice.json",
+    "cbse-10-086-2023-main-31-6-3": "content/papers/science/2023/cbse-10-086-2023-main-31-6-3/practice.json",
+    "cbse-10-086-2023-main-31-b-5-science-for-vi": "content/papers/science/2023/cbse-10-086-2023-main-31-b-5-science-for-vi/practice.json",
+    "cbse-10-086-2024-compartment-31-b-s-science": "content/papers/science/2024/cbse-10-086-2024-compartment-31-b-s-science/practice.json",
+    "cbse-10-086-2024-compartment-31-s-1": "content/papers/science/2024/cbse-10-086-2024-compartment-31-s-1/practice.json",
+    "cbse-10-086-2024-compartment-31-s-2": "content/papers/science/2024/cbse-10-086-2024-compartment-31-s-2/practice.json",
+    "cbse-10-086-2024-compartment-31-s-3": "content/papers/science/2024/cbse-10-086-2024-compartment-31-s-3/practice.json",
+    "cbse-10-086-2024-main-31-1-1": "content/papers/science/2024/cbse-10-086-2024-main-31-1-1/practice.json",
+    "cbse-10-086-2024-main-31-1-2": "content/papers/science/2024/cbse-10-086-2024-main-31-1-2/practice.json",
+    "cbse-10-086-2024-main-31-1-3": "content/papers/science/2024/cbse-10-086-2024-main-31-1-3/practice.json",
+    "cbse-10-086-2024-main-31-2-1": "content/papers/science/2024/cbse-10-086-2024-main-31-2-1/practice.json",
+    "cbse-10-086-2024-main-31-2-2": "content/papers/science/2024/cbse-10-086-2024-main-31-2-2/practice.json",
+    "cbse-10-086-2024-main-31-2-3": "content/papers/science/2024/cbse-10-086-2024-main-31-2-3/practice.json",
+    "cbse-10-086-2024-main-31-3-1": "content/papers/science/2024/cbse-10-086-2024-main-31-3-1/practice.json",
+    "cbse-10-086-2024-main-31-3-2": "content/papers/science/2024/cbse-10-086-2024-main-31-3-2/practice.json",
+    "cbse-10-086-2024-main-31-3-3": "content/papers/science/2024/cbse-10-086-2024-main-31-3-3/practice.json",
+    "cbse-10-086-2024-main-31-4-1": "content/papers/science/2024/cbse-10-086-2024-main-31-4-1/practice.json",
+    "cbse-10-086-2024-main-31-4-2": "content/papers/science/2024/cbse-10-086-2024-main-31-4-2/practice.json",
+    "cbse-10-086-2024-main-31-4-3": "content/papers/science/2024/cbse-10-086-2024-main-31-4-3/practice.json",
+    "cbse-10-086-2024-main-31-5-1": "content/papers/science/2024/cbse-10-086-2024-main-31-5-1/practice.json",
+    "cbse-10-086-2024-main-31-5-2": "content/papers/science/2024/cbse-10-086-2024-main-31-5-2/practice.json",
+    "cbse-10-086-2024-main-31-5-3": "content/papers/science/2024/cbse-10-086-2024-main-31-5-3/practice.json",
+    "cbse-10-086-2024-main-31-b-science-vi": "content/papers/science/2024/cbse-10-086-2024-main-31-b-science-vi/practice.json",
+    "cbse-10-086-2025-compartment-31-b-s-science-blind": "content/papers/science/2025/cbse-10-086-2025-compartment-31-b-s-science-blind/practice.json",
+    "cbse-10-086-2025-compartment-31-s-1": "content/papers/science/2025/cbse-10-086-2025-compartment-31-s-1/practice.json",
+    "cbse-10-086-2025-compartment-31-s-2": "content/papers/science/2025/cbse-10-086-2025-compartment-31-s-2/practice.json",
+    "cbse-10-086-2025-compartment-31-s-3": "content/papers/science/2025/cbse-10-086-2025-compartment-31-s-3/practice.json",
+    "cbse-10-086-2025-main-31-1-1": "content/papers/science/2025/cbse-10-086-2025-main-31-1-1/practice.json",
+    "cbse-10-086-2025-main-31-1-2": "content/papers/science/2025/cbse-10-086-2025-main-31-1-2/practice.json",
+    "cbse-10-086-2025-main-31-1-3": "content/papers/science/2025/cbse-10-086-2025-main-31-1-3/practice.json",
+    "cbse-10-086-2025-main-31-2-1": "content/papers/science/2025/cbse-10-086-2025-main-31-2-1/practice.json",
+    "cbse-10-086-2025-main-31-2-2": "content/papers/science/2025/cbse-10-086-2025-main-31-2-2/practice.json",
+    "cbse-10-086-2025-main-31-2-3": "content/papers/science/2025/cbse-10-086-2025-main-31-2-3/practice.json",
+    "cbse-10-086-2025-main-31-3-1": "content/papers/science/2025/cbse-10-086-2025-main-31-3-1/practice.json",
+    "cbse-10-086-2025-main-31-3-2": "content/papers/science/2025/cbse-10-086-2025-main-31-3-2/practice.json",
+    "cbse-10-086-2025-main-31-3-3": "content/papers/science/2025/cbse-10-086-2025-main-31-3-3/practice.json",
+    "cbse-10-086-2025-main-31-4-1": "content/papers/science/2025/cbse-10-086-2025-main-31-4-1/practice.json",
+    "cbse-10-086-2025-main-31-4-2": "content/papers/science/2025/cbse-10-086-2025-main-31-4-2/practice.json",
+    "cbse-10-086-2025-main-31-4-3": "content/papers/science/2025/cbse-10-086-2025-main-31-4-3/practice.json",
+    "cbse-10-086-2025-main-31-5-1": "content/papers/science/2025/cbse-10-086-2025-main-31-5-1/practice.json",
+    "cbse-10-086-2025-main-31-5-2": "content/papers/science/2025/cbse-10-086-2025-main-31-5-2/practice.json",
+    "cbse-10-086-2025-main-31-5-3": "content/papers/science/2025/cbse-10-086-2025-main-31-5-3/practice.json",
+    "cbse-10-086-2025-main-31-6-1": "content/papers/science/2025/cbse-10-086-2025-main-31-6-1/practice.json",
+    "cbse-10-086-2025-main-31-6-2": "content/papers/science/2025/cbse-10-086-2025-main-31-6-2/practice.json",
+    "cbse-10-086-2025-main-31-6-3": "content/papers/science/2025/cbse-10-086-2025-main-31-6-3/practice.json",
+    "cbse-10-086-2025-main-31-b-science-for-visually-impaired-candidates": "content/papers/science/2025/cbse-10-086-2025-main-31-b-science-for-visually-impaired-candidates/practice.json",
+    "cbse-10-086-2026-main-31-1-1": "content/papers/science/2026/cbse-10-086-2026-main-31-1-1/practice.json",
+    "cbse-10-086-2026-main-31-1-2": "content/papers/science/2026/cbse-10-086-2026-main-31-1-2/practice.json",
+    "cbse-10-086-2026-main-31-1-3": "content/papers/science/2026/cbse-10-086-2026-main-31-1-3/practice.json",
+    "cbse-10-086-2026-main-31-2-1": "content/papers/science/2026/cbse-10-086-2026-main-31-2-1/practice.json",
+    "cbse-10-086-2026-main-31-2-2": "content/papers/science/2026/cbse-10-086-2026-main-31-2-2/practice.json",
+    "cbse-10-086-2026-main-31-2-3": "content/papers/science/2026/cbse-10-086-2026-main-31-2-3/practice.json",
+    "cbse-10-086-2026-main-31-3-1": "content/papers/science/2026/cbse-10-086-2026-main-31-3-1/practice.json",
+    "cbse-10-086-2026-main-31-3-2": "content/papers/science/2026/cbse-10-086-2026-main-31-3-2/practice.json",
+    "cbse-10-086-2026-main-31-3-3": "content/papers/science/2026/cbse-10-086-2026-main-31-3-3/practice.json",
+    "cbse-10-086-2026-main-31-4-1": "content/papers/science/2026/cbse-10-086-2026-main-31-4-1/practice.json",
+    "cbse-10-086-2026-main-31-4-2": "content/papers/science/2026/cbse-10-086-2026-main-31-4-2/practice.json",
+    "cbse-10-086-2026-main-31-4-3": "content/papers/science/2026/cbse-10-086-2026-main-31-4-3/practice.json",
+    "cbse-10-086-2026-main-31-5-1": "content/papers/science/2026/cbse-10-086-2026-main-31-5-1/practice.json",
+    "cbse-10-086-2026-main-31-5-2": "content/papers/science/2026/cbse-10-086-2026-main-31-5-2/practice.json",
+    "cbse-10-086-2026-main-31-5-3": "content/papers/science/2026/cbse-10-086-2026-main-31-5-3/practice.json",
+    "cbse-10-086-2026-main-31-b-science-for-v-i": "content/papers/science/2026/cbse-10-086-2026-main-31-b-science-for-v-i/practice.json",
+    "cbse-10-086-2026-second-board-exam-31-7-1": "content/papers/science/2026/cbse-10-086-2026-second-board-exam-31-7-1/practice.json",
+    "cbse-10-086-2026-second-board-exam-31-7-2": "content/papers/science/2026/cbse-10-086-2026-second-board-exam-31-7-2/practice.json",
+    "cbse-10-086-2026-second-board-exam-31-7-3": "content/papers/science/2026/cbse-10-086-2026-second-board-exam-31-7-3/practice.json",
+    "cbse-10-086-2026-second-board-exam-31-8-1": "content/papers/science/2026/cbse-10-086-2026-second-board-exam-31-8-1/practice.json",
+    "cbse-10-086-2026-second-board-exam-31-8-2": "content/papers/science/2026/cbse-10-086-2026-second-board-exam-31-8-2/practice.json",
+    "cbse-10-086-2026-second-board-exam-31-8-3": "content/papers/science/2026/cbse-10-086-2026-second-board-exam-31-8-3/practice.json",
+    "cbse-10-086-2026-second-board-exam-31-b-science-for-v-i-e22026": "content/papers/science/2026/cbse-10-086-2026-second-board-exam-31-b-science-for-v-i-e22026/practice.json",
+    "cbse-10-087-2023-main-32-1-1": "content/papers/social-science/2023/cbse-10-087-2023-main-32-1-1/practice.json",
+    "cbse-10-087-2023-main-32-1-2": "content/papers/social-science/2023/cbse-10-087-2023-main-32-1-2/practice.json",
+    "cbse-10-087-2023-main-32-1-3": "content/papers/social-science/2023/cbse-10-087-2023-main-32-1-3/practice.json",
+    "cbse-10-087-2023-main-32-2-1": "content/papers/social-science/2023/cbse-10-087-2023-main-32-2-1/practice.json",
+    "cbse-10-087-2023-main-32-2-2": "content/papers/social-science/2023/cbse-10-087-2023-main-32-2-2/practice.json",
+    "cbse-10-087-2023-main-32-4-1": "content/papers/social-science/2023/cbse-10-087-2023-main-32-4-1/practice.json",
+    "cbse-10-087-2023-main-32-4-2": "content/papers/social-science/2023/cbse-10-087-2023-main-32-4-2/practice.json",
+    "cbse-10-087-2023-main-32-5-1": "content/papers/social-science/2023/cbse-10-087-2023-main-32-5-1/practice.json",
+    "cbse-10-087-2023-main-32-5-2": "content/papers/social-science/2023/cbse-10-087-2023-main-32-5-2/practice.json",
+    "cbse-10-087-2023-main-32-6-1": "content/papers/social-science/2023/cbse-10-087-2023-main-32-6-1/practice.json",
+    "cbse-10-087-2023-main-32-6-2": "content/papers/social-science/2023/cbse-10-087-2023-main-32-6-2/practice.json",
+    "cbse-10-087-2024-main-32-1-1": "content/papers/social-science/2024/cbse-10-087-2024-main-32-1-1/practice.json",
+    "cbse-10-087-2024-main-32-1-2": "content/papers/social-science/2024/cbse-10-087-2024-main-32-1-2/practice.json",
+    "cbse-10-087-2024-main-32-2-1": "content/papers/social-science/2024/cbse-10-087-2024-main-32-2-1/practice.json",
+    "cbse-10-087-2024-main-32-2-2": "content/papers/social-science/2024/cbse-10-087-2024-main-32-2-2/practice.json",
+    "cbse-10-087-2024-main-32-3-1": "content/papers/social-science/2024/cbse-10-087-2024-main-32-3-1/practice.json",
+    "cbse-10-087-2024-main-32-3-2": "content/papers/social-science/2024/cbse-10-087-2024-main-32-3-2/practice.json",
+    "cbse-10-087-2024-main-32-4-1": "content/papers/social-science/2024/cbse-10-087-2024-main-32-4-1/practice.json",
+    "cbse-10-087-2024-main-32-4-2": "content/papers/social-science/2024/cbse-10-087-2024-main-32-4-2/practice.json",
+    "cbse-10-087-2024-main-32-5-1": "content/papers/social-science/2024/cbse-10-087-2024-main-32-5-1/practice.json",
+    "cbse-10-087-2025-main-32-1-1": "content/papers/social-science/2025/cbse-10-087-2025-main-32-1-1/practice.json",
+    "cbse-10-087-2025-main-32-2-1": "content/papers/social-science/2025/cbse-10-087-2025-main-32-2-1/practice.json",
+    "cbse-10-087-2025-main-32-3-1": "content/papers/social-science/2025/cbse-10-087-2025-main-32-3-1/practice.json",
+    "cbse-10-087-2025-main-32-3-2": "content/papers/social-science/2025/cbse-10-087-2025-main-32-3-2/practice.json",
+    "cbse-10-087-2025-main-32-4-1": "content/papers/social-science/2025/cbse-10-087-2025-main-32-4-1/practice.json",
+    "cbse-10-087-2025-main-32-4-2": "content/papers/social-science/2025/cbse-10-087-2025-main-32-4-2/practice.json",
+    "cbse-10-087-2025-main-32-5-1": "content/papers/social-science/2025/cbse-10-087-2025-main-32-5-1/practice.json",
+    "cbse-10-087-2025-main-32-6-1": "content/papers/social-science/2025/cbse-10-087-2025-main-32-6-1/practice.json",
+    "cbse-10-087-2026-main-32-1-1": "content/papers/social-science/2026/cbse-10-087-2026-main-32-1-1/practice.json",
+    "cbse-10-087-2026-main-32-1-2": "content/papers/social-science/2026/cbse-10-087-2026-main-32-1-2/practice.json",
+    "cbse-10-087-2026-main-32-2-1": "content/papers/social-science/2026/cbse-10-087-2026-main-32-2-1/practice.json",
+    "cbse-10-087-2026-main-32-3-1": "content/papers/social-science/2026/cbse-10-087-2026-main-32-3-1/practice.json",
+    "cbse-10-087-2026-main-32-3-2": "content/papers/social-science/2026/cbse-10-087-2026-main-32-3-2/practice.json",
+    "cbse-10-087-2026-main-32-4-1": "content/papers/social-science/2026/cbse-10-087-2026-main-32-4-1/practice.json",
+    "cbse-10-087-2026-main-32-5-1": "content/papers/social-science/2026/cbse-10-087-2026-main-32-5-1/practice.json",
+    "cbse-10-087-2026-second-board-exam-32-7-1": "content/papers/social-science/2026/cbse-10-087-2026-second-board-exam-32-7-1/practice.json",
+    "cbse-10-087-2026-second-board-exam-32-8-1": "content/papers/social-science/2026/cbse-10-087-2026-second-board-exam-32-8-1/practice.json",
+    "cbse-10-184-2023-main-2-1-1": "content/papers/english/2023/cbse-10-184-2023-main-2-1-1/practice.json",
+    "cbse-10-184-2023-main-2-1-2": "content/papers/english/2023/cbse-10-184-2023-main-2-1-2/practice.json",
+    "cbse-10-184-2023-main-2-1-3": "content/papers/english/2023/cbse-10-184-2023-main-2-1-3/practice.json",
+    "cbse-10-184-2023-main-2-2-1": "content/papers/english/2023/cbse-10-184-2023-main-2-2-1/practice.json",
+    "cbse-10-184-2023-main-2-2-2": "content/papers/english/2023/cbse-10-184-2023-main-2-2-2/practice.json",
+    "cbse-10-184-2023-main-2-2-3": "content/papers/english/2023/cbse-10-184-2023-main-2-2-3/practice.json",
+    "cbse-10-184-2023-main-2-4-1": "content/papers/english/2023/cbse-10-184-2023-main-2-4-1/practice.json",
+    "cbse-10-184-2023-main-2-4-2": "content/papers/english/2023/cbse-10-184-2023-main-2-4-2/practice.json",
+    "cbse-10-184-2023-main-2-4-3": "content/papers/english/2023/cbse-10-184-2023-main-2-4-3/practice.json",
+    "cbse-10-184-2023-main-2-5-1": "content/papers/english/2023/cbse-10-184-2023-main-2-5-1/practice.json",
+    "cbse-10-184-2023-main-2-5-2": "content/papers/english/2023/cbse-10-184-2023-main-2-5-2/practice.json",
+    "cbse-10-184-2023-main-2-5-3": "content/papers/english/2023/cbse-10-184-2023-main-2-5-3/practice.json",
+    "cbse-10-184-2023-main-2-6-1": "content/papers/english/2023/cbse-10-184-2023-main-2-6-1/practice.json",
+    "cbse-10-184-2023-main-2-6-2": "content/papers/english/2023/cbse-10-184-2023-main-2-6-2/practice.json",
+    "cbse-10-184-2023-main-2-6-3": "content/papers/english/2023/cbse-10-184-2023-main-2-6-3/practice.json",
+    "cbse-10-184-2024-main-2-1-1": "content/papers/english/2024/cbse-10-184-2024-main-2-1-1/practice.json",
+    "cbse-10-184-2024-main-2-1-2": "content/papers/english/2024/cbse-10-184-2024-main-2-1-2/practice.json",
+    "cbse-10-184-2024-main-2-1-3": "content/papers/english/2024/cbse-10-184-2024-main-2-1-3/practice.json",
+    "cbse-10-184-2024-main-2-2-1": "content/papers/english/2024/cbse-10-184-2024-main-2-2-1/practice.json",
+    "cbse-10-184-2024-main-2-2-2": "content/papers/english/2024/cbse-10-184-2024-main-2-2-2/practice.json",
+    "cbse-10-184-2024-main-2-2-3": "content/papers/english/2024/cbse-10-184-2024-main-2-2-3/practice.json",
+    "cbse-10-184-2024-main-2-3-1": "content/papers/english/2024/cbse-10-184-2024-main-2-3-1/practice.json",
+    "cbse-10-184-2024-main-2-4-1": "content/papers/english/2024/cbse-10-184-2024-main-2-4-1/practice.json",
+    "cbse-10-184-2024-main-2-4-2": "content/papers/english/2024/cbse-10-184-2024-main-2-4-2/practice.json",
+    "cbse-10-184-2024-main-2-4-3": "content/papers/english/2024/cbse-10-184-2024-main-2-4-3/practice.json",
+    "cbse-10-184-2024-main-2-5-1": "content/papers/english/2024/cbse-10-184-2024-main-2-5-1/practice.json",
+    "cbse-10-184-2024-main-2-5-2": "content/papers/english/2024/cbse-10-184-2024-main-2-5-2/practice.json",
+    "cbse-10-184-2024-main-2-5-3": "content/papers/english/2024/cbse-10-184-2024-main-2-5-3/practice.json",
+    "cbse-10-184-2025-main-2-1-1": "content/papers/english/2025/cbse-10-184-2025-main-2-1-1/practice.json",
+    "cbse-10-184-2025-main-2-2-1": "content/papers/english/2025/cbse-10-184-2025-main-2-2-1/practice.json",
+    "cbse-10-184-2025-main-2-3-1": "content/papers/english/2025/cbse-10-184-2025-main-2-3-1/practice.json",
+    "cbse-10-184-2025-main-2-4-1": "content/papers/english/2025/cbse-10-184-2025-main-2-4-1/practice.json",
+    "cbse-10-184-2025-main-2-5-2": "content/papers/english/2025/cbse-10-184-2025-main-2-5-2/practice.json",
+    "cbse-10-184-2025-main-2-6-1": "content/papers/english/2025/cbse-10-184-2025-main-2-6-1/practice.json",
+    "cbse-10-184-2025-main-2-6-2": "content/papers/english/2025/cbse-10-184-2025-main-2-6-2/practice.json",
+    "cbse-10-184-2026-main-2-1-1": "content/papers/english/2026/cbse-10-184-2026-main-2-1-1/practice.json",
+    "cbse-10-184-2026-main-2-1-2": "content/papers/english/2026/cbse-10-184-2026-main-2-1-2/practice.json",
+    "cbse-10-184-2026-main-2-2-1": "content/papers/english/2026/cbse-10-184-2026-main-2-2-1/practice.json",
+    "cbse-10-184-2026-main-2-3-1": "content/papers/english/2026/cbse-10-184-2026-main-2-3-1/practice.json",
+    "cbse-10-184-2026-main-2-4-1": "content/papers/english/2026/cbse-10-184-2026-main-2-4-1/practice.json",
+    "cbse-10-184-2026-main-2-5-1": "content/papers/english/2026/cbse-10-184-2026-main-2-5-1/practice.json",
+    "cbse-10-184-2026-second-board-exam-2-7-1": "content/papers/english/2026/cbse-10-184-2026-second-board-exam-2-7-1/practice.json",
+    "cbse-10-184-2026-second-board-exam-2-8-1": "content/papers/english/2026/cbse-10-184-2026-second-board-exam-2-8-1/practice.json",
+    "cbse-10-402-2023-compartment-information-technology": "content/papers/information-technology/2023/cbse-10-402-2023-compartment-information-technology/practice.json",
+    "cbse-10-402-2023-main-89-information-technology": "content/papers/information-technology/2023/cbse-10-402-2023-main-89-information-technology/practice.json",
+    "cbse-10-402-2024-main-89-information-technology": "content/papers/information-technology/2024/cbse-10-402-2024-main-89-information-technology/practice.json",
+    "cbse-10-402-2025-compartment-information-technology": "content/papers/information-technology/2025/cbse-10-402-2025-compartment-information-technology/practice.json",
+    "cbse-10-402-2025-main-information-technology": "content/papers/information-technology/2025/cbse-10-402-2025-main-information-technology/practice.json",
+    "cbse-10-402-2026-main-information-technology": "content/papers/information-technology/2026/cbse-10-402-2026-main-information-technology/practice.json",
+    "cbse-10-402-2026-second-board-exam-information-technology": "content/papers/information-technology/2026/cbse-10-402-2026-second-board-exam-information-technology/practice.json"
+  },
+  "images": {
+    "data/cbse/class-10/english-184/images/cbse-10-184-2023-main-2-2-1-q002-ii-01.webp": {
+      "original": "mock-exams/content/papers/english/2023/cbse-10-184-2023-main-2-2-1/images/q002-ii/figure.png",
+      "sha256": "a6f2a9fdec2895883850ee3b12986be1a5147f36dae36ecca76d7ad4a78b93cc",
+      "originalSha256": "b45a50aed4c6a8450f9f5c2ecc66741f02905b60514463645a4c51cb864ad0c3"
+    },
+    "data/cbse/class-10/english-184/images/cbse-10-184-2023-main-2-4-2-q002-v-01.webp": {
+      "original": "mock-exams/content/papers/english/2023/cbse-10-184-2023-main-2-4-2/images/q002-v/figure.png",
+      "sha256": "59cb110eb776e01094b30c0e313ddc25f5d287f4894d8d284fbe69b1282fe3e0",
+      "originalSha256": "577f7b6cf2b9c49eb6848c002d82f0fdac59b8710667f8de8ff532989496a283"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2023-main-430-1-1-q017-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-1-1/images/q017/figure.png",
+      "sha256": "24435de807ea975b1929508ea62d3727a955b5a2c33690c3f733a505e0f538db",
+      "originalSha256": "99b148cb0ad4277348c0e1f37ad2009616dc8e67c468479131bcda35e8fcd96b"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2023-main-430-1-2-q002-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-1-2/images/q002/figure.png",
+      "sha256": "4d84dfab53e0db5c0c8cf0e3c6bfc46b565373e9b674d59ceb035126046c12b0",
+      "originalSha256": "00dc3402b002f187c7e1e1f81d8f0d874b237478b56a10e3be260a40d473db3f"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2023-main-430-1-2-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-1-2/images/q012/figure.png",
+      "sha256": "ef9dde2a93bbbc2664453496f8a8d5faff4f67fe18564919b2c441b786fc5634",
+      "originalSha256": "8a6cb73e671cc4c94a204cc4ccbc0c97e27707141ebb425d91027640d5f975da"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2023-main-430-1-3-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-1-3/images/q004/figure.png",
+      "sha256": "0d835821dc9876f0939acfe1900d9c06f0308cb2584c70888113ae2b0a10bc64",
+      "originalSha256": "80fb0b650bd013e129fb2a0d5c1cc97af720f81751cd215e20b06e0617d4a3fe"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2023-main-430-1-3-q013-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-1-3/images/q013/figure.png",
+      "sha256": "ab30777b3ba27091240cb692ce5fc4d7291fe092c8f15a507db67331fb5a67ee",
+      "originalSha256": "0c896c99cb102f3498e54446f932bc576e5b7008f9d8c8308a9fad94a0948c68"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2023-main-430-2-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-2-1/images/q012/figure.png",
+      "sha256": "afe3b6c63efdb368c425c2f95011619da50f7fadc7c5790135b9388586cecfb0",
+      "originalSha256": "317e91ea0ed35807c79c07e8c9b893e6fedb7f4f04a0af00c120a995bade31f9"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2023-main-430-6-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2023/cbse-10-241-2023-main-430-6-1/images/q007/figure.png",
+      "sha256": "bb476ceb037a46cc574cba483cacef380cdea8df18e4ac7470fc7768e7b2b85c",
+      "originalSha256": "e20b54b7ce27973f6b8c7cc47bd8a9d9b51fc81c144e93591b97007d499bd2e1"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2024-compartment-430-s-1-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2024/cbse-10-241-2024-compartment-430-s-1/images/q005/figure.png",
+      "sha256": "776fe7f09de851e204e690c470534e021e786c45a56e541776381237d168c97c",
+      "originalSha256": "b09fb938462cd8b8482f597258518c06e69b1415d9ab83f47bb74987f46597d2"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2024-main-430-1-1-q019-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-1-1/images/q019/figure.png",
+      "sha256": "34fc3a67425f493d1f23834e49675d9fd8f8790ab52d3913e330089779ad5cc7",
+      "originalSha256": "efcbba2a1c4be36db61be91aee60b3fae7f0d5c6ddcb401864eb524bcf8d8adc"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2024-main-430-3-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-3-1/images/q011/polynomial-graph.png",
+      "sha256": "1238412ace073dd0f0a811347f58eeea8f44e82003662253a41d4de6f95add89",
+      "originalSha256": "365cd945b6cb8c367543f646875d31753a9bb28ce445da069592ad687ee82bc1"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2024-main-430-3-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-3-1/images/q012/annular-sector.png",
+      "sha256": "29df76fc67c2bbe4953b4dce0aaba33163ef44f2c33677f8bf0bef4c11e91660",
+      "originalSha256": "df66a9c7b46293962623f45f9169087b30a37d05035b5713f96904afab644370"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2024-main-430-4-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2024/cbse-10-241-2024-main-430-4-1/images/q015/grouped-frequency-table.png",
+      "sha256": "56b1feccbbfcf3328d88bc4e5c9f94b21b74839ff35e456b42d652a054911421",
+      "originalSha256": "989088f1c6e81c9e118950ab2571f3baa6d2f86a4ff12189e24b7aef3964595a"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-compartment-430-s-1-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-compartment-430-s-1/images/q005/figure.png",
+      "sha256": "a62aef90dd2d2fba28fe83eea18cd2451b7349ef96e64b24f20fb861467a8610",
+      "originalSha256": "24a7c684ccfb807e76eae68829303bb90598bed71b220dd3f63415c2b6af3061"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-compartment-430-s-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-compartment-430-s-1/images/q012/figure.png",
+      "sha256": "ab7e240bbe29753bf87becadaf70c7d4147eef95b60f8f6de6b9f1f321c76cfd",
+      "originalSha256": "8d5709efabbce7a031b8b338939eab8942cb291d164fa598ce7c9dee1104f5d0"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-compartment-430-s-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-compartment-430-s-1/images/q014/figure.png",
+      "sha256": "bf3e32d9d71fc9d1880af85620ba0555128630e236159dc87fd2065efed2add8",
+      "originalSha256": "35c68a78ec6a349d7a15b3892cce2803ebdf7267ea76782f54e5ee6569907cc6"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-1-1-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-1-1/images/q008/triangles.png",
+      "sha256": "9aae3c4bedc0e07730e6544640557e528af66dda96219f41c7f8a742d3af7957",
+      "originalSha256": "abc1bd8d933851af73b822ce6a3efa0b56d46c7803d4c975ab0f81af6497a2d9"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-1-1-q009-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-1-1/images/q009/tangent.png",
+      "sha256": "24265125f47c7ac45030e7e3103667d20ef32671a2bf4c5a09b07c35bc7a263c",
+      "originalSha256": "b9cc216e9af4f993583af21b0601deec2ad3f13906b5b8177bd236fefc2ae9dd"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-1-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-1-1/images/q012/angle-of-depression.png",
+      "sha256": "49ab78254cc41990c14de7bba4bcdcf664cb4c96bd26bb7656c23c5c68101a66",
+      "originalSha256": "58eb58803d9fc8555ed9a8b3e578dd7af63ce9f778fd691e9db87f380651340c"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-1-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-1-1/images/q013/sector.png",
+      "sha256": "a4801eb10853b1d652f04623eb32bdda80afc43a625bf63dff5a7f9491888656",
+      "originalSha256": "455d5cf81bf30d302231a02efad990467b36f16b2c3f727a2075bf65070f653c"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-1-3-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-1-3/images/q014/figure.png",
+      "sha256": "18e44499b8969869202dbf36e8ee8b1b6d3e9bebdcbcfb18e6ee7b086ce83712",
+      "originalSha256": "037a6e6142be2de9a928395ee668836b26a0bd948130c698b7b2ff5f403f0004"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-2-1-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-2-1/images/q008/parallel-segments.png",
+      "sha256": "eba31974fd57b95c5cfaf9842d53acdf568a9a9215692fe0637359a998f90bf3",
+      "originalSha256": "88d6b1d45dd01d7a83f0c6a67035bd65820a897643c009783528a95088ea2254"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-2-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-2-1/images/q013/shaded-minor-segment.png",
+      "sha256": "4fe1818f0519cdb136b39a0b91ac44adba8ae81a48938065f40d2291b42cfcf1",
+      "originalSha256": "d4324951b7377d807ec968e72c98d94634f6470f36f3ac8888474a936d9f8257"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-3-1-q010-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-3-1/images/q010/triangle-side-ratios.png",
+      "sha256": "cf612ed2e1f4542da467e28f3d272a3106a04b94d6e4da2ba61bbbf4d6d67e2f",
+      "originalSha256": "b2d0e6dd3548db621e8d940424c52fac8a2204fa4a1a360f81009978d8e34eab"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-3-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-3-1/images/q011/concentric-circles-and-points.png",
+      "sha256": "d664e3923e82183c30fd572ad2b0faef68bb3c6cccecc4447bcad4ae7c127799",
+      "originalSha256": "4e60a5bdf7eabc97043ad9dea71bf52144674df458127601a872abdd979b32cb"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-3-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-3-1/images/q012/angle-of-elevation.png",
+      "sha256": "3cde466b5d7fdcd10470f7cf7c82f63bfbbdc9166adf856adb7759604346c0b6",
+      "originalSha256": "97631a9050e137f8c45e6f481536b9accf70c339eef2b5a2af2796be82c1eff4"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-3-2-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-3-2/images/q005/figure.png",
+      "sha256": "3a8756eeb10c6542fe33b5e79f954b6217edee7b8469a8007fba5fa5fa8102d6",
+      "originalSha256": "4ac302cc1411b28a56551b91f8e68d99f485dd7848cf0fa5498241f66f678699"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-3-3-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-3-3/images/q016/figure.png",
+      "sha256": "064847e5d5f3cff47708560517b23af6b0da7e2b638df8f25db65bf5c7f505bc",
+      "originalSha256": "a397a0e3c3a48f43c865279c4526bbca7ea68458dab39fa08b6c6330389fe377"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-4-2-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-4-2/images/016/polynomial-touching-axis.png",
+      "sha256": "e5ad1c04f48b6b92d1efe20a89823b4713f098ba0f19f58ccd3bde9316ca5abb",
+      "originalSha256": "cadb82b059317e5adb153af807bd274ec0004525cf684a01c3ae4b7954283c94"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-5-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-5-1/images/q004/polynomial-graph.png",
+      "sha256": "05e9f064a1045ea90ad47d628759340d88e290720951cb3a43ab7dacc97d1bd6",
+      "originalSha256": "f7362d8a98ace66dba4b6d6f2b5f619fe92872dfbfe372f1ac8f3a9a4e3fe352"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-5-1-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-5-1/images/q005/diameter-and-tangent.png",
+      "sha256": "b5fd6e6b9775a5bf4701b2788da99aef4db62a2c136a788d36bf4e6288a86465",
+      "originalSha256": "d485ad7f2dfe406783718871db8217908bdcdf2670d838210417d7fe4a2c548a"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-5-2-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-5-2/images/q006/figure.png",
+      "sha256": "a50186d9c11e130ad4bb117706c285472c83b550703731da8b185b9e7aafb1fb",
+      "originalSha256": "60689820fb6fb813087bdeb4a3f725741a0acec59c4e1087a84028f897abf10d"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-6-1-q001-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-6-1/images/q001/three-zero-polynomial.png",
+      "sha256": "d9df3d2e07c7a27f93aeac90b0d84ae9f3279493c0390d1cc37a6856437bf7b1",
+      "originalSha256": "874980689e4eafeb66d798e964fec068cbe7561d089828f16eec73213a986f25"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2025-main-430-6-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2025/cbse-10-241-2025-main-430-6-1/images/q004/cones-joined-at-apex.png",
+      "sha256": "8bc393cb04bea8eeaf784235efd33ac15de338df7c767060c7ca131c487f2db7",
+      "originalSha256": "981ef9b0c13617a544f51319c8da715dd7dd0a7e811fc1889775c5d68858dfbf"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-1-1-q010-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-1-1/images/q010/positive-zeroes.png",
+      "sha256": "298acff50b8e0b8f64d47e8a911517167ec4a36eac40aefb4171f31fdae63564",
+      "originalSha256": "783044fe547426f4c8a04f157152df147309a7772b904102aa7399102b716bc8"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-4-1-q003-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-1/images/q003/figure.png",
+      "sha256": "d36ed81984b1ae4b93efdf3df1d635c500b20d13ac6d750dadd9e96016fe49e0",
+      "originalSha256": "5d00ead0514968ae268a4d165ea7d6969a7754e7f29524909aea7f09fabcda68"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-4-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-1/images/q004/figure.png",
+      "sha256": "52d964765b4f75710bc93e22a268a31c00944c55d9e9ce7502612720a80db3e5",
+      "originalSha256": "8c6d020fea900b77b5101822b68282aeed20355c80065d388841a5e2f35c32a5"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-4-1-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-1/images/q006/figure.png",
+      "sha256": "6f64dbd15567b3d0703b2ef2cda28d24d59f30420ac513db6e6ae774b8d4d8d9",
+      "originalSha256": "8149c40ce3bdcc29aaf680f88e099418b046741d5bdcc133852f33a974df96e1"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-4-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-1/images/q011/figure.png",
+      "sha256": "0ff533452dabe6fb8a2eca9989787d8deeda46284fd4a4ae2c5a3dd695c6d5ee",
+      "originalSha256": "2d17a865d3c0830c163fca1dab561982bdcda3977f8d40ffde884fd326fa3516"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-4-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-1/images/q012/figure.png",
+      "sha256": "c5cfeba68833d696605e210ae2ee1241fefeb15f97f4d5ddabeb047162472382",
+      "originalSha256": "62e59b5b372bfeacf65be2a2c783333b84c43aba1e2eceb5a8bbb3b426719ad6"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-4-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-4-1/images/q015/figure.png",
+      "sha256": "2a1307be3c589c5e653073e89b79d904aee62a573fbdb4b323287fca10dbaa45",
+      "originalSha256": "885a4645a7dde562c23e4d033ab443b2d5870435b45d121d6cce7a6750c4c8de"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-5-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-5-1/images/q004/figure.png",
+      "sha256": "42ab4944a0cf3e44274d2bf9dfbb453ef4ccff10877a6445262f36b8104e9819",
+      "originalSha256": "c88f62ffe1a76fc7720eb5cfdc886a7a143c316bad58f6d1707a58752cd8fc11"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-5-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-5-1/images/q007/figure.png",
+      "sha256": "e36927039705757022638373c2a6a4bf7532e190023a31bf703a013dc32ff956",
+      "originalSha256": "1d531b0e81c96f76afece10cfbf65fcdd3fec2c22a260e732fbf5f5ea2b291b8"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-5-1-q009-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-5-1/images/q009/figure.png",
+      "sha256": "5a0c1b5a484a1ec8bf41ae537d437ba6a5adc3b8ef6bd770775789d4d7dc4fcb",
+      "originalSha256": "b8216c90d3b0c3b9a6253ed98d6447ad3dcd6c6a5aa1d47f03fbe88c99cb7b8f"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-5-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-5-1/images/q011/figure.png",
+      "sha256": "9825036b657844e5ded4a00145f7e4e9b63d1a6457bcad254a9fadf3fea60ee6",
+      "originalSha256": "bd6abd8364b7cc97e432a90b6cea7fbc6d126b1c649ed71dd9bcf2c3b762655e"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-main-430-5-3-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-main-430-5-3/images/q011/figure.png",
+      "sha256": "3cb847970281e644acad5e118429baca0370e3e39ee142ea7d8f8bc434c5bc97",
+      "originalSha256": "c769ce2aceefa0494af9c097df3840c16b337a284e1bfae74795195ab6f01a72"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-7-1-q003-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-1/images/q003/figure.png",
+      "sha256": "5f47f3a4a35f351ee1d0eba1be94e18f14a6e8f7e6134c40fab0aebb0bde98b4",
+      "originalSha256": "fc6b71baacd8e0a7a23b379a97505dda89695af0d900f1b38ff436589f420ca6"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-7-1-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-1/images/q005/figure.png",
+      "sha256": "5e70536de9106ca468b80e5029b5d681108b23f3a9e8af16e7ffe1a808afdf40",
+      "originalSha256": "eb6783001c239bbf0c11e8f4b491b72e04ea4cb6b7dcb3b6cc9ccef297c081df"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-7-1-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-1/images/q008/figure.png",
+      "sha256": "0ccd725a32d791bed45a700e084b7bf5bff4e0a50fca70a027bdbed1176e01ce",
+      "originalSha256": "c25953b8d7944e40170079d52be76e6a53a42b81b5c9d58c74345b89643eade4"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-7-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-1/images/q015/figure.png",
+      "sha256": "feedd3ccfa59aa6391c33bdd44a20e37fa6f3cc096644775788010dcbb9f7d42",
+      "originalSha256": "ac9b092d089a7ce4f495dc09ce1333f75962575699772cb9d0bfd91f8ec556a3"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-7-3-q001-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-3/images/q001/figure.png",
+      "sha256": "e5297d77f847ee17adc206c4c8a4be96c05d25d772e79c29ac46082112cf8b05",
+      "originalSha256": "67b22138ae35e67a783342e35c7655711bbabdbd6289dd3dfc6f12661cc9e2c6"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-7-3-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-7-3/images/q012/figure.png",
+      "sha256": "d8724687f224154df7646d018f6256747efc51a5fa70f894fbd266cf2d72026d",
+      "originalSha256": "d16488d8ea6bf7761343332ca4a2860c7bb18b3c255249918d83ba5fb5a67454"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-8-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-8-1/images/q011/figure.png",
+      "sha256": "604c03b51c9ef09208da9e3ccfe6cf71c3842ca48005e476fab55a8087c686d3",
+      "originalSha256": "952c300ff5e8a8518eb10f51147caa72a57069523972743fa466b0d0eccf33e3"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-8-1-q018-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-8-1/images/q018/figure.png",
+      "sha256": "46b72a2087be702a716d8b80513f45a142af41df8b6d044813e826ef5722f3a9",
+      "originalSha256": "5db9323c1614bcb09e39bdd7857e8d097207755915c4cab24f1cb3f7f9b33d61"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-8-3-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-8-3/images/q011/figure.png",
+      "sha256": "8c93ceadcc77eed9ded0dee5b60d6dbf507d5fac70f6232880ed0e2ee804d125",
+      "originalSha256": "4afb69eafaf9fe85a404d567b4b97545b775d0ed425c389340e65219e153cb94"
+    },
+    "data/cbse/class-10/mathematics-basic-241/images/cbse-10-241-2026-second-board-exam-430-8-3-q017-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-basic/2026/cbse-10-241-2026-second-board-exam-430-8-3/images/q017/figure.png",
+      "sha256": "911c7639008a88ab7b8f7c2480d2f8d4f119ae5922b637ebf471e2626f4a3e2c",
+      "originalSha256": "9621ac23838a54060f23c45ee95296b27a7bc3d74cd68112b5b67fad57a5a223"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-1-1-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-1-1/images/q005/figure.png",
+      "sha256": "03ba0150beb8c28114961d5feb947eb6f6c628b712e3b3f84b987b52941347ca",
+      "originalSha256": "5cc0ea7444667330fa965c5f07a3c2d693ff6cd1531a6a2b46414686d8faf4da"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-1-1-q020-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-1-1/images/q020/figure.png",
+      "sha256": "a729cebcdc8b4672e22b23f4cbf65f76f98a38bbfcdaeee2a9ec66b2745be29b",
+      "originalSha256": "9985e8936ef729764993582fb500032e91391eb9d9970c689add55bb65db4a3e"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-1-3-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-1-3/images/q008/figure.png",
+      "sha256": "4b3b56780e5c30856e8f30480a244bde01abdb6bfd032ce759bc5824da98a8c5",
+      "originalSha256": "9c445f166b5be7018217e1e11869b02b6941abccd91e48165f89306ca0de2dd4"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-2-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-2-1/images/q012/figure.png",
+      "sha256": "385f6c4f707a2d5befb643a463be49d7ba675baae31de567df082304732acf1c",
+      "originalSha256": "1623e07541a524ec7eb98664831657a978da4bd14db9efee069dae3fae924c4c"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-2-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-2-1/images/q015/figure.png",
+      "sha256": "db6257d2369f0b17c3b661122cb40af2961e3be50ccbf0a07b06a8121925541a",
+      "originalSha256": "eda32986794c7e4b9025cc75c3a3251880d8911e62d96780692915a8b7b20d30"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-2-1-q018-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-2-1/images/q018/figure.png",
+      "sha256": "8bb31be1bdf9fe22522934a28427c3473e05956baa54483bcdf76c93d99c9578",
+      "originalSha256": "829107df200349399b8e40c6b33030421d9218799d38d0683e187529cbb5048f"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-4-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-1/images/q012/figure.png",
+      "sha256": "443b5923ef259c8d308001ce15fa71c846042ab73b6367c6a94edb4d145afd26",
+      "originalSha256": "755f420bb6a9322acbb8db42ca3043e6c10b83155dc9a6dca9f3d2e7a945c099"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-4-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-1/images/q014/figure.png",
+      "sha256": "c223fd5246d07711f2d3ec60de84752b73e953b4a88a9473616daa42f872c322",
+      "originalSha256": "fa8afa61832bbb17d7854b468fe35c83dc0e5144eaea5d807ea0beea8233cc68"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-4-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-1/images/q015/figure.png",
+      "sha256": "d7fac9d36a357bb926c68b9872070ee2af69197a4fd39c49126f143ef9af77ed",
+      "originalSha256": "89bac6859ac0ead82f5844466c9f0a752734d6bd96464526477ca5303402817f"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-4-1-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-1/images/q016/figure.png",
+      "sha256": "dec030c9347bf82e0eb9037bd712d1bf54b89a5b027caa108efcf4d2bbd1cbf8",
+      "originalSha256": "ad7ab2f95594e774eda8bf36e7702135bf31db0a6421cb1218bc28e93f3af220"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-4-2-q013-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-2/images/q013/figure.png",
+      "sha256": "f219f8435f86d790c59c08916c536cbc5d5adf27089ef958b4220d3fdedbd0ec",
+      "originalSha256": "8b055dbab0ded82384620f80c4d9b40bcc0a18d2781daba92d5657435dffad03"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-4-3-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-3/images/q016/figure.png",
+      "sha256": "8b9d2da1509d96cab4b6e0743bf5c09b1fe35d6e0d0cb5c9162fd8e0dbe5570c",
+      "originalSha256": "189e1e1290b8f03f293c3369fdf47aa2fcf6911c725e099e185dd99a3fad01a7"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-4-3-q017-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-4-3/images/q017/figure.png",
+      "sha256": "1ca51401f3adb5ecac9e44b48b91e43cd5498d761ecb713c0d6b46d5f82a746b",
+      "originalSha256": "6dc24b596903189317f57196bb4b7367c96570b24bf6afd3382a0607d1cda1d8"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-5-1-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-5-1/images/q008/figure.png",
+      "sha256": "e88e3d84ca4810856499b0f356fe4f85701d071a4b1673b8955202b70dfdb65f",
+      "originalSha256": "1f35cede2c907fc1b6a09a41505a0158e2275b95d4a91dfb6f9a5c590883fbed"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-5-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-5-1/images/q011/figure.png",
+      "sha256": "12cc80e8c673f7047322dc192c04cf3e07179e1c3909468e979fe85764a48540",
+      "originalSha256": "d8982059cb050012b77c32c2f2f30d08e6ca6c884c4681ec35febd61170f5be2"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-5-1-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-5-1/images/q016/figure.png",
+      "sha256": "028a4d8c544d755a040e3a740c2c6b919b2620fb4ac079292c5903a0b1ab0e06",
+      "originalSha256": "290296bf4509c6326ee803422780edeb9aa6f35c1ece5bdb48fcbcf5bd866837"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-5-3-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-5-3/images/q007/figure.png",
+      "sha256": "363b4866c107309e99fa8e8682efde7fe15293be690262db6d141b78525394f2",
+      "originalSha256": "d4486cbdede1654c4155db1e30d882afa637e27c88260e72efc932a9b25f0b7c"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-6-1-q010-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-6-1/images/q010/figure.png",
+      "sha256": "9f5c3980e1e2d6a95832057fee3d410be706324d79ff94507a65f5ae7a0cf0ec",
+      "originalSha256": "f86131f99c65984318c86ba6b7ea6bbe68155878ea49ad6c9a4b83ca90dd1603"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2023-main-30-6-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2023/cbse-10-041-2023-main-30-6-1/images/q014/figure.png",
+      "sha256": "2f8ccd3a6a264429799b212cfd313f8bcf4b3c9b4b506d1c956fd8ab3f3489bb",
+      "originalSha256": "bd281955331d9869d7dad40aca4423ddb00b1e0e7b2d8806c9bf089e22213a6c"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-compartment-30-s-1-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-compartment-30-s-1/images/q006/figure.png",
+      "sha256": "b758421ddf891f0de82db6680bddceb27b6952aa2f4ed6bfd44dfe097652cf02",
+      "originalSha256": "f8a4f861466f920848ec27683348c7fd94d781f023166cf5f52ef868bd1fc82b"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-compartment-30-s-1-q020-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-compartment-30-s-1/images/q020/figure.png",
+      "sha256": "43dcd1f24f5c48ba7eef2299fac005c20a878ba98c89db0ff2b6998fbd0b18d1",
+      "originalSha256": "4607dd2e9aa8bd5285009f2e456e2912fab141365592be1bf1af0d58acf38338"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-compartment-30-s-2-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-compartment-30-s-2/images/q006/figure.png",
+      "sha256": "84436f343f74282d29a309fdf8a8e464b296c41fb389d34d37029e3dd0d571e7",
+      "originalSha256": "dfeaba351e8425ab06068d487669c9f49c47ed5610dd6ae8ecdc9a4d30bdbbb1"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-main-30-1-1-q018-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-1-1/images/q018/figure.png",
+      "sha256": "2be0a5ddefc9d9c9945bb3d67d4480927fec7f41581c191cf494e806eab8e47a",
+      "originalSha256": "542f784339a6f90f3ddb9990c3419bcdb611c2d9dab4f3471eed2bd6db53710a"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-main-30-2-1-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-2-1/images/q006/parallel-sides.png",
+      "sha256": "f2d8fedb9e4f7002cad1689317e3e9203ab65bc79255f48ef4ace96f8b44ab77",
+      "originalSha256": "2f7b91db868f0d5522198127e52262f6edaf63675cc63aeaa69c5ae8feef02ce"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-main-30-2-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-2-1/images/q011/intersecting-chords.png",
+      "sha256": "fecbb305040aaaec29a866c039ebbe83f07ebad5e85bd885ad319b1715fbc314",
+      "originalSha256": "b9e2d50ef7e6c8c57ab6d47b6449279dedd4a30d16366f55afe895f90a799c08"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-main-30-2-1-q017-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-2-1/images/q017/tangent-angle.png",
+      "sha256": "743f76b6129f9b0e12f3d02e711259b04ce2ca672ff3777798b9c73def1bd60c",
+      "originalSha256": "bcc4bc52d31c7a80be60a133b9b0c21c97fdcd831df9b1319f1cd3879fbb4d0d"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-main-30-2-2-q002-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-2-2/images/q002/figure.png",
+      "sha256": "12fbfc67881e6307d01b5de5aeb05582cb26d0fe613d8361c8d1a870f528946f",
+      "originalSha256": "3851418da1557910507380b83b7c56c1e910a9826e319d20bef1806b9d568a60"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-main-30-4-1-q018-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-4-1/images/q018/three-common-tangents.png",
+      "sha256": "4563357f48411990de3a2b14d5aba304cd48734671ecd5e0f51208b2851ac8e5",
+      "originalSha256": "e741ebe7d85ce19da08e3c8a78783904ed8d0d46df2fce73652c906606299166"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-main-30-4-2-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-4-2/images/q004/figure.png",
+      "sha256": "e2c4ce0a7f1c4e6d1d0e163a8a9c402c603cc92192bdb992f4c69049e6dfd1bf",
+      "originalSha256": "c8cc8880096979eaeec1b60f542d913a806aef84aab643f457b4c2f31dd3d4e0"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2024-main-30-5-1-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2024/cbse-10-041-2024-main-30-5-1/images/016/two-tangents.png",
+      "sha256": "871f7db9f790f617b398c5d3ee1cac2ff1b353fbc3cedc30ef1cc8eb1b7d98ec",
+      "originalSha256": "c3fa1b5ac6870a232392e6ab091c2d4872557b60ac09b69084fb2f197f257415"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-compartment-30-s-1-q001-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-1/images/q001/figure.png",
+      "sha256": "c9ebd6c918a8f3e108a294e9a802d80c1ecc6cec6de90fec0de5cde62f64e100",
+      "originalSha256": "5c70d0b92dc3e102351f8a797390b58a0dacaadb899af5a5b30bde4f0531a506"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-compartment-30-s-1-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-1/images/q005/figure.png",
+      "sha256": "b31e4669cc45cf97de9bb7263b6684aaf0ef1e4b6c2c56be46516a8111fad578",
+      "originalSha256": "9878232430bcd5655c9648299bbfbdf4446aa7168a08a5eb61e1054fbbc6bad8"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-compartment-30-s-1-q010-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-1/images/q010/figure.png",
+      "sha256": "8a8bf093ee06c2ef3e4f4f2afeb033d58e2f2e8c80ad5cb7f082adb77ebf3e9d",
+      "originalSha256": "87e8eaa93bca88da62002138da9001e9977cbb15f4f4a067767c2d4a5519234b"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-compartment-30-s-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-1/images/q014/figure.png",
+      "sha256": "e651deb838368262f66cf28fbec0d293dccb3cd4a85fa98a042e9d8f1e47f957",
+      "originalSha256": "07331e08f8bf63cb2971af120baa977b48eb3dd12a627d86a8e206d67ac10d3a"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-compartment-30-s-1-q018-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-1/images/q018/figure.png",
+      "sha256": "2818ca069b18d02888e39fa2496b97ab737082f4b763b11877d8da47130d2d88",
+      "originalSha256": "64340c5a3acdb8693ef5499f18ddf8c2fb916fc5e5ea336e814b6bd7bfa50198"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-compartment-30-s-1-q019-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-1/images/q019/figure.png",
+      "sha256": "040ccc12f433b8d9ef4cd94668e7f2b5cef9c5d18f5930221dd2594f92c404ee",
+      "originalSha256": "795d28901c52a9be8e85708aa424b6da9f96528909cd585e9baf90fa91fd7037"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-compartment-30-s-2-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-2/images/q006/figure.png",
+      "sha256": "692dea23fc0b7ead83a9902bab12d55a7762e03f413e6b9dd1547ce809d10482",
+      "originalSha256": "a78d94840fa2ccb1b23e2bffcdc8b640ef5becc4361859d940f618b3911053b9"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-compartment-30-s-3-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-compartment-30-s-3/images/q006/figure.png",
+      "sha256": "aa89e7b6ea9418b32e87ae62b92ea27019613f93c683efda1d74ba37bd6024eb",
+      "originalSha256": "d77cd77ca5461bd1daf080742886819bac3b11eab0ef4ce99de8a9dc28200437"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-1-1-q010-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-1-1/images/q010/polynomial-zeroes.png",
+      "sha256": "95b6b6227e3e765aa4332a0acdefe4ad59c06e3da9fd03195eab0ffb498d6abf",
+      "originalSha256": "72e499cb8bca3f8eac3f4ff652bb7a71b97d60b37d27c19451797a51416e0222"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-1-1-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-1-1/images/q016/circle-tangent.png",
+      "sha256": "743c30c9af7254d720c64e1ad1a48648a7bbda59711c06f1783ccc8cb1012348",
+      "originalSha256": "0ccc4eb8c994475aa2baa9fda31c07d7d822809589b934c3454429fbce496643"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-2-2-q009-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-2-2/images/q009/parallel-segment.png",
+      "sha256": "4301b2abb2dcdecbc8691b0a7bc49fc068cd079971f27440be2030a567ace4b1",
+      "originalSha256": "362da0fa965080249f2abf2639bd3bdcb8dac7db9fa2a31c441974c5c3f5c523"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-2-2-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-2-2/images/q015/tangent-and-diameter.png",
+      "sha256": "d9e2b0a827855cac84b9bac56163fc1e706102e818bc970ca2f1927a7237cb8f",
+      "originalSha256": "c126f3901723f94cca0e9093deef224d92fd6bffc308a71fa60cee423f1999a5"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-3-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-3-1/images/q011/similar-triangles.png",
+      "sha256": "5bc2c6c38e954f53fe2cacccdb731eceb86b2861956bb88c8bfd01b1aaf8cd83",
+      "originalSha256": "f3a63ffb53666bd1280c5aa699ffc58bfd0bfcc1c6effb2b52fc0bcfae1fa536"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-3-2-q001-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-3-2/images/q001/angle-between-tangents.png",
+      "sha256": "4a1eef9dd05c05f0407433914097af5743f37db5d9a0d6a508c92aa1dc2b8f94",
+      "originalSha256": "ad19702f46cc67a52538f97a4281331bcb13b2296f2df8dcdc6bfc7c8fb41b83"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-3-2-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-3-2/images/q011/altitude-to-hypotenuse.png",
+      "sha256": "975eee783832b5628de1641e41e811226af134006077f63680a99e36a7782724",
+      "originalSha256": "49dfc67bcf2928c716fed6bd2b11b9f330fe680acf8459d5b95a5b1c080db9a3"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-3-2-q017-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-3-2/images/q017/similar-triangle-side.png",
+      "sha256": "587c374d43db995fe95e67b7acc17cf7465fc6a93baa6d2f1fecb2edce83cdfe",
+      "originalSha256": "39d5db2d70750d3ab51bf6c49a8d2cbcdcd1fb137b53872a34378cdac3e9880c"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-4-3-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-4-3/images/q005/figure.png",
+      "sha256": "bb55b6ed1b947612a63577578431c688047aa14fae5ef13e8db593fa7586c29e",
+      "originalSha256": "9469feb7ae1f355922aac65a5ef72621d937614a69d2ca3909f3df67ed01ab93"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-5-1-q009-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-5-1/images/q009/trapezium-parallel-segment.png",
+      "sha256": "10b5c9e0a4970ae5723e7a5cce7ac84cd7e26dfaeebe1c3eb05aa559040ca735",
+      "originalSha256": "016c0a415581c5510e46dd49f9c0c935d74356c6bf45463e5c48e050a67ae30e"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-5-1-q017-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-5-1/images/q017/class-marks.png",
+      "sha256": "3dc6382331713f2fc409b147a23e5f5b91dfd11b6e92434fc5dae6fcd4691639",
+      "originalSha256": "16bbbda0be1cbc2b9d677afd82a51ddf9fc2c03dc8022c82d58fbf5d5a132f67"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-5-2-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-5-2/images/q006/figure.png",
+      "sha256": "8fd0e4cfdde13f0f609d0d026f22291b0a6c46944172d709e4b21a28fe8062de",
+      "originalSha256": "b0abcababf8da1acd19fa90cd370b50a8f0c0722a4bc0bdd3eaa9045a3948d4c"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-5-3-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-5-3/images/q015/figure.png",
+      "sha256": "da7bd8c594548dde67bf3f0fe3b11bee67b8547df92d088c43d3fc8b79373a0e",
+      "originalSha256": "ba0aee746c8d4ab503dde1b4c29ab443597bfca5915e3dedd11eea3f08dae934"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-6-1-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-6-1/images/q006/parallel-segments-triangle.png",
+      "sha256": "bf2d55d8415e426732547735e6db3eecaa75fa5d0b633dc1be3acd0dec9e8987",
+      "originalSha256": "a841e0b5fa81d1cfa2073a7b15f260831105100421cd04dde807c80ac413867d"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2025-main-30-6-3-q002-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2025/cbse-10-041-2025-main-30-6-3/images/q002/figure.png",
+      "sha256": "ccafa11cc9ddcc9874e17c961e7a7e490fc94ad0d266d948c63e5e68b81cbf2d",
+      "originalSha256": "8c9f8091df9bb97a496232ac460a68e0f79282d3a428e147bf800623479c1044"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-1-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-1-1/images/q004/graph-q04.png",
+      "sha256": "fb58d7d0432623444d197f75010dc307a8cc9f32ed59369d106f771d7d9e728d",
+      "originalSha256": "ad1ab7d6f628c4d3e3bd5de713d306dce01abe506674166a8a29cbe356535b51"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-1-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-1-1/images/q013/circle-q13.png",
+      "sha256": "4d698fca67e01dc5fa599aec9cdf9e2d1a949d9ce2d23ee45ce1b59ef18cdd96",
+      "originalSha256": "06979f0bea49c6942c57a75f45999eb4949ab932aad85ada46269ac4715d1029"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-1-2-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-1-2/images/q008/figure.png",
+      "sha256": "efc3bf13babcad39ab0c4f15aba225578956cdb3a6080819f374c7e3ed97b4e3",
+      "originalSha256": "cf0b162b643cedeb6d98eb913d708c3295534541390ae1b7b719242dfdfa79ee"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-2-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-2-1/images/q004/figure.png",
+      "sha256": "067a52811f0e06598995d8bedad378ee3c826b7097e3dd2ef30b425d3dddc81a",
+      "originalSha256": "25d2976f8249f10adb278954e1c46af897697bb018854f329ebcb61e8ddd16d9"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-2-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-2-1/images/q013/figure.png",
+      "sha256": "2459c31823366ba1c7e65324b63afde127b682ece993c5586d95230fb49b7515",
+      "originalSha256": "e38553d8550fe186330a1cc5dbfdb85dfdee840e2293952c60bea9e8e2f272a8"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-2-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-2-1/images/q014/figure.png",
+      "sha256": "f9c354f6ed17f36ebad8ab01d6834fac0785fc7cf78ec917ff89b589f453eb77",
+      "originalSha256": "e0c0ae17c05889f3784a5ac1dded77f18a231a518a278f6403934d8d0ae59ffd"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-2-3-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-2-3/images/q016/figure.png",
+      "sha256": "b55e7baf68f64f16483b785220c0497a0bcc48798188c61bcb0bcfc8bacde798",
+      "originalSha256": "b6932f3e0a2c66237bfd0cf0a79afb4b0ab5793b0e30819e98f8fa18a52d9e1e"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-3-1-q002-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-1/images/q002/figure.png",
+      "sha256": "80d38082995428ff9f7eddea6a89f2e4b54f7b1dfdb27f53241516f24488c5bf",
+      "originalSha256": "3d1c4bb4bf588a1ed7b66e9d96cccc5bbc87a22daa7b8fc61f7dd6e27de1eea3"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-3-1-q003-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-1/images/q003/figure.png",
+      "sha256": "02998fe087c33f5a1243e621c39a94eb06403d2a4011d7290c8efd98c97f9577",
+      "originalSha256": "2d84ac5ad8d24edcf0511926cf8f9dab021333738f8c05dbe97fc92fd2ad8e6f"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-3-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-1/images/q007/figure.png",
+      "sha256": "2119e801dea76585128411cd9acd00be2c2ca10724aa99fc5e8e719ec539fb91",
+      "originalSha256": "bb37362ec7c9a16c9b91627c8cb7742b53e63c3f567f6044881b734636e80673"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-3-1-q012-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-1/images/q012/figure.png",
+      "sha256": "b6e3541c4af88504a4f9692437909f955368820a1725c34eccca2c11c32883b7",
+      "originalSha256": "51d2db3852405335c4b1fc2812b77aad396ed93903b334778dac7b5046bf2b92"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-3-1-q017-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-1/images/q017/figure.png",
+      "sha256": "505934bf5d61b05f8eb993888f4f89df3d5acf7358a70f39014791cd322046a2",
+      "originalSha256": "c79a167e412eace26232780e2e97374600b8e51b171a95b51849e3c28a8a3e28"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-3-2-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-2/images/q014/figure.png",
+      "sha256": "19b2b95b523bd1eac2fb46a03ccd08b56e41730bee2f9ed338d07b5ba395ca53",
+      "originalSha256": "bcb56c4ba22d627e583317cde8997b98b53493ca23eb67747f1d4c643de05e84"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-3-3-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-3-3/images/q008/figure.png",
+      "sha256": "e87aa8daf6f5f3dd7536018eb682930a76f89d8d0cc6a71bc3d78f02355a942f",
+      "originalSha256": "382d3dfe3e15a625a06aa599e79a9c9697daed6349505afed46b3c2bbf906257"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-1/images/q004/figure.png",
+      "sha256": "71dbef7cb62d06b517059c415f279652787900ed8e61aed86609cacf6a831b22",
+      "originalSha256": "2112ac21487fa696bde3b5e5e0137f64b0412562eeec18d220dbb8278c3d140b"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-1-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-1/images/q005/figure.png",
+      "sha256": "756c8e9f2ef67bdfcd437a090b718bb9ad427934eb22cc22b58b3161efbce641",
+      "originalSha256": "66dc3b16d4481873c1f505a43ad3e3cef047469262cbacd236322e243143f011"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-1-q006-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-1/images/q006/figure.png",
+      "sha256": "3c9b86d8c7df5d817f05bbee3961a834d1298e0f23917167528ecc823e81da5c",
+      "originalSha256": "a3b9f9f0650f938e284d2f6c392018f348456e1c1f39e97d1b17a737a4c1299d"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-1/images/q007/figure.png",
+      "sha256": "8ed8e42b88908eb0a4772eda494ac2910bf05add126aea5d3a67812b3202556a",
+      "originalSha256": "7ccbaaa0723127b973a00eabf54610a245a0cdb51a7a844305448eee085e4919"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-1/images/q013/figure.png",
+      "sha256": "9a7925d426b6f9a808ffa7b6df42e0bd8ea273256103faa65fe9c8bc5c5a8356",
+      "originalSha256": "34f702632688fe6e6ce815d28e15e8ed7038ac7e2fe75bb7fc574e1b5dcc520a"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-1/images/q014/figure.png",
+      "sha256": "41f93bab68c879609d3d32a83dfdc415c6d802f1b675ff7e4b18e941d21c4154",
+      "originalSha256": "a3fbd3ca29abcd1477e3b4b9cac0ac39725c5ee7c16e29472c6b4889c73ba0e2"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-2-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-2/images/q007/figure.png",
+      "sha256": "e317d4bd181f9eeb5566c7a205bc0430f68b58a5e98aa5c6141bef99e7f0c037",
+      "originalSha256": "4c62b56fbce29b59a595269d76f4ebf4c18e90a68a5801de9c820c4a4c403af9"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-3-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-3/images/q007/figure.png",
+      "sha256": "c7cee017dab51f1e4151f42452f4d8f4e559dcd79c3ad65cd859bee099086f96",
+      "originalSha256": "e346e349aa81537d3db20256fee21ae89f0a75b2a16bffdd91cb02b19486f961"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-4-3-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-4-3/images/q008/figure.png",
+      "sha256": "cc68c0553fb7ca00646cf1d98c7b9a7f15cec1c33140f2a6ff9bd05fb454333a",
+      "originalSha256": "05d1514554f4b2a623caeda53e69196af312c21d2e7885e19599dd1b402a049f"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-5-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-1/images/q004/figure.png",
+      "sha256": "d0c278239eff9ba202a91fb96da914ac04d7cc5c5b7025fc0b98bd0bdec0f7bb",
+      "originalSha256": "0d378f12d3f90bbb610ca5da5f4da30e710e9ee317c197337244bf61dfe7e4fa"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-5-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-1/images/q007/figure.png",
+      "sha256": "6d1369d4265e7594a5812b12e3f86fc2159edc2b8e3af881d6fc5314f9dd6801",
+      "originalSha256": "723dc78a799a1b9843ae14559a62cb0e0dc391ebc5d5e44a96ddc612f576e497"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-5-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-1/images/q015/figure.png",
+      "sha256": "97385f47f24645cc3b345cc2b86f129eb48561f28c33a0f9e1d0753bf4378ffe",
+      "originalSha256": "7f2be0ab70f87e9d22316fb9a89fa936a1fff8b1315638c9bafb184750e6c1e4"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-5-1-q017-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-1/images/q017/figure.png",
+      "sha256": "d6c48020b7fe395d805f282ca0a2fa5a9d9abde6242636f2c9227f713925cb82",
+      "originalSha256": "bdb3db1c9d1f35006ce86f563cafa3bebbb1cb486f4247b3040cacde668086d9"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-5-3-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-3/images/q005/figure.png",
+      "sha256": "8275d83fbc9a4b31da6b93d8b14c835848f7c4377b3031e31c7bd86038e20274",
+      "originalSha256": "ee42bccc6a4e493a90a7971393da0b1df1cc195dbdbea9a61da836086b2f8b8a"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-main-30-5-3-q009-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-main-30-5-3/images/q009/figure.png",
+      "sha256": "69d5cf1998533599dd8e4dd1c5ad22c1163a11d354d5879a7909ee4c9b8420da",
+      "originalSha256": "9b505de1f6b3a8795290b8863f9448f528f2ea281f51e63c48db60866d6eaad6"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-7-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-7-1/images/q013/figure.png",
+      "sha256": "78cb019e81e10ca40b456556d870f5d0a4cca2779f26e1fd4fa7213713a7a485",
+      "originalSha256": "f9e1f3c00c8f868a095f3c09deeb29c614247936be0f9a3b465404a7db9bdc0d"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-7-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-7-1/images/q014/figure.png",
+      "sha256": "b556e0b7063a5e4979dcb12436b4b5197c9a52c6fea331597b3425ee10fdbde0",
+      "originalSha256": "b1389a5ee7a7515836f9357998a22ec2651c123df4a066627a2e897c8b89964a"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-1-q002-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/images/q002/figure.png",
+      "sha256": "b839f7728e9d92d515826096d002dd543ed2b487eeb3e0fca51ef21f29351b1f",
+      "originalSha256": "f43a3c7869e72ff202b96de28aebb91c7120a6e65ddccfb16819ca750f01d395"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-1-q003-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/images/q003/figure.png",
+      "sha256": "a670c16eb3141fb975f5feaa26779812986c1936b3b4ea65aa28c969dafc9a1d",
+      "originalSha256": "2f76a3cb7ee52bdb63b9bcf560892aa23f35142a637e82479f3d4a3fbd0751d2"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/images/q007/figure.png",
+      "sha256": "ab3d37ac3fb0f042ed5063a72d80ede6ad11d902c520fe80eecd7ea689fc98a1",
+      "originalSha256": "61cffe9764c8417bd1a3455023af58c4ea96ce0a033526d01eeb4df1dc1b833a"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-1-q008-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/images/q008/figure.png",
+      "sha256": "16e1905b29a61c8e31ae5d85ccd1c0c5e112d70db9ba07c9713f408d79ae101b",
+      "originalSha256": "240fadf1044934f50a93ab2cb1360d204eed8815cd53c0526aa08c396da1297b"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-1-q009-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/images/q009/figure.png",
+      "sha256": "84b4716cd224b003f6935b68992dbb0bd1df11794344a9008022bbde08c04995",
+      "originalSha256": "a5d593c208dacbdeca49f2a5a6ea9a365fe5873a37a1f73e4f6f9c3cf017ee02"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-1-q010-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/images/q010/figure.png",
+      "sha256": "04af4bac72c4602acb45ff80a62c8f130512e25fac15e4048eefbe484e1faab4",
+      "originalSha256": "43ff5a3f2356519ad36abfccc745fec27a8601fdd83757cece4f8dad65534fa1"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/images/q011/figure.png",
+      "sha256": "089e16e342bd9c7a128b71a38df8c2b285bfd5d7f47c9ee657c117df00d9fda6",
+      "originalSha256": "bc99bef06ac152bf1911e5bc872018f5d4694526454a725f71d2dc593872ce2d"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-1-q016-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-1/images/q016/figure.png",
+      "sha256": "f55ea3f66dd4c45cab52fdb45f07435b20b1d98fd6a1b7a4c62dad3c374a7a89",
+      "originalSha256": "04e9233c7c303e37a8b13ca5900dcc166341f53357faa0d66d3732b4d4a66520"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-2-q015-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-2/images/q015/figure.png",
+      "sha256": "bf6c3ed2de8bd0db9ac581964f94c911165cfbc8f7ec82b801b76991c432dbd9",
+      "originalSha256": "bfb6fe6aa6406d572b707957381c38025f24f4933b36c593e2c4d2a813d8ea51"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-3-q005-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-3/images/q005/figure.png",
+      "sha256": "080321aac611191508ea57ce2b45a83ab9b8110a9c861e7a01fb6ba6657a4093",
+      "originalSha256": "2d75f1ac527a83290e419d96120287f5100272f2e4dca6a166a15a6a7f972edf"
+    },
+    "data/cbse/class-10/mathematics-standard-041/images/cbse-10-041-2026-second-board-exam-30-8-3-q007-01.webp": {
+      "original": "mock-exams/content/papers/mathematics-standard/2026/cbse-10-041-2026-second-board-exam-30-8-3/images/q007/figure.png",
+      "sha256": "5f2c317e3f12e97e85c45ed705832edb2fae48057448fc6809b1fad297a48b95",
+      "originalSha256": "f8a7c29dae597e5eef3e891cb2d6e42d180872d153b720d9e3ebcf69116d1fb5"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-1-1-q001-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-1-1/images/001/limewater-setup.png",
+      "sha256": "9c0f2a1495372e38d748f25814196e2c6ce4aa49b655c00ec700f0c69b42d5c6",
+      "originalSha256": "7d48cba6123d13a5ea09ecb4d0e9fd92d49dd6360996a08c63966c18f0d17584"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-1-1-q002-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-1-1/images/002/lead-nitrate-diagram.png",
+      "sha256": "b96bd088507b0f5043b0835e787442c0c034753bc467fb296be88c888d73b9f3",
+      "originalSha256": "a5fa6e53748553891281da635733fcfd539d9f4b5d665c5ed6e5638bd4ec5d56"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-1-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-1-1/images/007/three-cyclic-structures.png",
+      "sha256": "7ad9edb211126dbbf5757bcaddc1bedb2dfde1f27279943a631b6e74f08d059e",
+      "originalSha256": "66765ffd8702076cc3cd2f1642dea3a62eb39c0c6ca22caf888a4c56718cb097"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-1-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-1-1/images/015/voltmeter-scale.png",
+      "sha256": "5c6b5a55d2da126741afcb952e9be361f648062296c91806c89c9d36480c737e",
+      "originalSha256": "ac2c2d73031dcdb5f6fd12fe4137cad2587c391699f57a3c66636c8f178ef312"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-1-3-q007-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-1-3/images/007/electrolytic-refining-copper.png",
+      "sha256": "8be80b8a0f83b897241af0162d8017c98d892c9874a285875783bfe6ceac8e6c",
+      "originalSha256": "e191bbdb2ad2c26f51e54f924fe5d058477e786ebfc3875a263e36e037f95597"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-2-1-q002-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-2-1/images/002/conductivity-circuit.png",
+      "sha256": "577f0e69af27662d94f0a2a4adb7d801867872274c090723d8ee6d226d644413",
+      "originalSha256": "7a7fd95af7658f40ea93d858e0b9a12aac6f04563960fb99c7fa0885aefb930d"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-2-1-q009-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-2-1/images/009/leaf-section-labelled.png",
+      "sha256": "764bfa1deadd9f30ed22aadb397d83507c5c1647059bc2c307611377c591fc44",
+      "originalSha256": "e65f2537c6f491acdadc63f5e4395e374d02ad4300398ef2a59451a553a3352d"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-2-1-q016-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-2-1/images/016/positron-and-field.png",
+      "sha256": "afb4f68a9cae265d2bb4907902660b14354fd91ce47461084c4b173bd964e1f7",
+      "originalSha256": "441f58bb82822e074de0b6bdad1d5de50e82c24782f75416917e1879d8533d65"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-4-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-4-1/images/q007/chlorine-electron-dots.png",
+      "sha256": "052053f36a7e4519e0ace27f2bb259663f57b1aca239abd88428125b79ec17d6",
+      "originalSha256": "1fc04d14e49e802223dc486dcaec593b19be94347971503b38b5d46f802d526e"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-4-1-q008-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-4-1/images/q008/water-movement-in-plant.png",
+      "sha256": "3039d8ebf2c4310e2bb5242785efea68d34fede5649b4a9e01310add13cf60de",
+      "originalSha256": "b29ccca2196e409ff71085da079aa5b78b9ff1d2308ba3a2500fa688a132e10b"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-4-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-4-1/images/q014/magnetic-fields-circular-loop.png",
+      "sha256": "03907680b0009c73de62a53166175ebb4f7758f7edcd8ef6b15f6da8fc454b6e",
+      "originalSha256": "1e7cb1dea8882e15017ff9f6c3764afb6de26e48c45c37885ee678d55e68c590"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-4-3-q015-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-4-3/images/015/alpha-particle-in-magnetic-field.png",
+      "sha256": "6830b530638adaaa27a1b59724d298ccb72570e3b6f7a960c765e8e957da03ff",
+      "originalSha256": "1b3bbf224d5a3b70ce3b40dfb78480af06526554d31fd0c89b4af3dae2f1bdc6"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-5-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-5-1/images/007/oxygen-electron-dots.png",
+      "sha256": "93b0d1b03799a544a4481d45fd24983eacd70e50a396bd62213dcf135f26fe06",
+      "originalSha256": "f212de458de8ffb4120d36a7eed698df29f340e93e70d7843130bb9b1d2a3dd7"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-6-1-q005-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-6-1/images/005/closed-stoma.png",
+      "sha256": "275b09cbcd1f2faabd156824b58a23b1e86405b1976205e53624f70379633efc",
+      "originalSha256": "18db79e9c05e4626ab17761f82af011580e202417e356bf9da6a83ae86b4f955"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-6-1-q010-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-6-1/images/010/primary-consumers-food-web.png",
+      "sha256": "d0884bc8c483d71ae0fa6169c160daa1c072b1c0ebb220c13d048ba2122eec4f",
+      "originalSha256": "20ea195dd078d57a8ef669647f6f44aa71d1eccc395c47e0c12300cbe78a0229"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-6-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-6-1/images/011/leishmania-fission.png",
+      "sha256": "788ab12f072a271f3bcca6eb15fdeff84398a2c15e950934fd031a4b68043bec",
+      "originalSha256": "eb51a7c4689a2f2f5f40acb3876b2d645ca0fc9ef0e5760ad7e76d516df09ec8"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-6-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-6-1/images/013/prism-ray-paths.png",
+      "sha256": "e33d2e5e9e58d52ab019f69b35290eb4c21ff633b2dc57cda3bbd3d0c5121cc4",
+      "originalSha256": "34e825dc7b012aa14df2de8bc6630b5f928535946f1bfac70c64b7130b6c3622"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2023-main-31-6-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/science/2023/cbse-10-086-2023-main-31-6-1/images/014/flower-parts.png",
+      "sha256": "f0385282d9b59dd4975e2fd26459c09f0dc1fd1d107451e70f9eabfc9d7dde0a",
+      "originalSha256": "b41af14b3436a2dd16cce5f54eb171bac1a088d86db46e0f2e7f34aa927aa895"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-1-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-1-1/images/q014/solenoid-field-options.png",
+      "sha256": "108a38a714cf561cde7834beea7410ad399f0d3d43ea90894abcd6dc86bed851",
+      "originalSha256": "59872af069a8df8219b4cc23b363ab1093e8d70423d1b162efcfd39056c3d207"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-2-1-q011-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-2-1/images/011/hydra-side-growth.png",
+      "sha256": "7f1844fcbb60a875505ed645b9ee5c096f4e057aba5c53855194439cdc2f41ad",
+      "originalSha256": "5bb24841d652b841ba6da46a5ce43afdcb4226fa984318920eeb715631adec3e"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-2-2-q011-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-2-2/images/011/mould-spore-diagram.png",
+      "sha256": "4039d3ea309b1eb187fdea41639c70d50542de27b77f8657800e3dd4bffc4062",
+      "originalSha256": "251547f96f8bda5034edd2439f8a878d06a7f7aa077ef1cc47aaf9a078e38dad"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-2-3-q008-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-2-3/images/008/buds-along-a-leaf.png",
+      "sha256": "48c1ae684f4b90c9ad83d53b79706c615f1d9bb304e91f4efe075e55ca22122c",
+      "originalSha256": "37f8402859d1420add823846dc994dae8d006612975523ff6be139a696ea2c53"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-2-3-q013-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-2-3/images/013/current-voltage-three-lines.png",
+      "sha256": "ae8d8d70a42a8d2c7f882129531a49f2e6548012bae7beac95342a60a7ec923d",
+      "originalSha256": "e54af6ba58d9f0ed8a368f3821a64a8f71f44a9f40f5ad7e8eb1701bd76fdb5a"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-3-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-3-1/images/q004/cyclohexane-structure.png",
+      "sha256": "9683df42d560ccbb9418df16fc8617ff5e5dc30b142481380d8066d74e11f0ee",
+      "originalSha256": "0b063607a0a4e70a306fdf909077570a8e46b96925dcc9e9b18c8af0000c50ff"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-3-3-q014-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-3-3/images/014/resistors-with-junctions.png",
+      "sha256": "de5c33823ff0f4ab6704f52eae0d0a146350d7bc8e4571161e25ba51588ee6a3",
+      "originalSha256": "846d2bb9e4c76c059908ea391a4843ea361e05008ce83ca8d888a4688ff59595"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-4-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-4-1/images/013/four-resistor-networks.png",
+      "sha256": "b54d1f879ef90764f0a948dd73c46eafeb4d7da2c292b2ff8447aebdd5d665eb",
+      "originalSha256": "db2f6cc7562e205ba22569f1fbe02433ace814ace5cc6eadedc8de5a28f6f50f"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-4-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-4-1/images/015/wire-and-current-loop.png",
+      "sha256": "dd41991f5008c49656f6871bd92662e92b6d0becb6209935bdf254f99d971ce4",
+      "originalSha256": "867c8f0e142a813df43755331b95b8a6abc2732e56694792b687aa53d6b5fc98"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2024-main-31-5-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/science/2024/cbse-10-086-2024-main-31-5-1/images/q015/magnetic-field.png",
+      "sha256": "74e7c0e3bb1b24c5958ea3f93b51367ac5d1367306d73116670a3334047bd4fb",
+      "originalSha256": "36ee9d55b6e14f7361e59065d8a9b584dafe231fdd78abe825c8faa44792115f"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-1-1-q003-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-1-1/images/q003/ph-scale.png",
+      "sha256": "d92a11f61a8e2c2feb77787df6e0511b92f9d6b6fbe0e81198e7cfd50ca4f5e6",
+      "originalSha256": "ae37f53791b5234bd42280f01ce9d8d620f9303d7b9731701b3c57c3e6c6e31f"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-1-1-q007-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-1-1/images/q007/magnesium-oxide-options.png",
+      "sha256": "e60ca5f00400b2d374a12e897b0825edddec8c38dfa1db3b0eed083a29de593b",
+      "originalSha256": "78b3d7343678898cba407f19c785f751bb8512c6041cb65c71d8f86080f2c12d"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-2-1-q008-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-2-1/images/008/sensitive-plant-before-and-after.png",
+      "sha256": "663f733273e51a4c2723cf169b9cacc254137eca75927b503aeb9e795ea40902",
+      "originalSha256": "ffd9fb8597dfecdc872cb72086b4802df578a71891e2cfc3b3334c2a26ae32e0"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-2-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-2-1/images/013/prism-angles.png",
+      "sha256": "1bbe52542e949f14f489ac04b62b529a1fa5809d7de72111c524acee0666ddff",
+      "originalSha256": "c9120e74be011761313cf218b460d7885201252bba62c1af7c64259b945a4ef7"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-2-1-q015-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-2-1/images/015/square-resistor-network.png",
+      "sha256": "4de1fc317350a8f391a8f25aa41960f55522970bab726b85ed44e6eee364db40",
+      "originalSha256": "32f67e141d8d5b98897966ef17cf229f88c3221cedcae832eba9ea090d2f3fd0"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-3-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-3-1/images/q004/hydrocarbon-structures.png",
+      "sha256": "cd630a6f789c0e78ad14f9023e76d0e675294c8ba6a53ca42cac827c68e9c7c1",
+      "originalSha256": "ec7a7db92d157ef3d50ce46cfe317d672424ae5bb833c58e3a57275d0e66e12b"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-5-1-q009-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-5-1/images/q009/brain-medulla.png",
+      "sha256": "4f3bfc1306022861d3652df92bd71c5b55e771381eb628740aaee3b645e125e7",
+      "originalSha256": "12fec80dd422d27ae175a4870611573be5e20db854264533320ebac276d2691c"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-6-1-q001-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-6-1/images/001/water-electrolysis-electrodes.png",
+      "sha256": "0ab2779e72d7fcfdb3a829e18d5dc93ef1b9601303a8bf86ef4015c0b9305d6d",
+      "originalSha256": "b9c1ed3b73063beaedb22d5d068038d9de1dc073915363c1baad542237b91416"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2025-main-31-6-1-q013-01.webp": {
+      "original": "mock-exams/content/papers/science/2025/cbse-10-086-2025-main-31-6-1/images/q013/incident-ray.png",
+      "sha256": "2754b08c07e63483461366c5df48d64b82a1b9b353e5cd04410be800b0bf930f",
+      "originalSha256": "70066482d7c704f19185385440900d6cf1bf30a71cf6f9e3d0935c8893b499e4"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2026-main-31-1-1-q002-01.webp": {
+      "original": "mock-exams/content/papers/science/2026/cbse-10-086-2026-main-31-1-1/images/q002/amoeba-binary-fission.png",
+      "sha256": "005de4a25b2bdb5752781eedb264f22cee1c92390b4584f3a1083b66fd626cde",
+      "originalSha256": "9439568212edd906ee55bcfa101361eef161ae6470f47073b4bdc36c23e926af"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2026-main-31-1-3-q006-01.webp": {
+      "original": "mock-exams/content/papers/science/2026/cbse-10-086-2026-main-31-1-3/images/006/heart-vessels.png",
+      "sha256": "3c30d51a608bc3859c76367c5c3ce00536067706d98a71eff15e6ccf45141714",
+      "originalSha256": "acaa01b08d6132ed5e89526d2a53bc2a8d714807bcd0d2ec26acb5ca50fb4d01"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2026-main-31-3-1-q002-01.webp": {
+      "original": "mock-exams/content/papers/science/2026/cbse-10-086-2026-main-31-3-1/images/q002/photosynthesis-bell-jars.png",
+      "sha256": "5265f4f0f7cd4deca5b9e961c2db2ddc3996c88e14c5190c9ddd78444a4991c9",
+      "originalSha256": "43eae1a8de7605d4b719366e603ee2c0edb870e5ddd32077308ca008355b9a5a"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2026-main-31-3-1-q022-01.webp": {
+      "original": "mock-exams/content/papers/science/2026/cbse-10-086-2026-main-31-3-1/images/q022/liquid-conductivity.png",
+      "sha256": "55138e9cfa4b6555dde95d10ecaf290c36a822d88f123af60f79b4e4585a46cc",
+      "originalSha256": "d2db25798f5a47a209f298d1d120a7922766ea20f76f4993aae3de9090584cbf"
+    },
+    "data/cbse/class-10/science-086/images/cbse-10-086-2026-main-31-3-1-q031-01.webp": {
+      "original": "mock-exams/content/papers/science/2026/cbse-10-086-2026-main-31-3-1/images/q031/light-through-prism.png",
+      "sha256": "97611f3f238e62d8c6debf2a4b5c1ceb9ae0fa3a62f5cf8d0bc99ab5f72b5398",
+      "originalSha256": "143cf8d604de80ec7b9ab7ebb82024cd7cb72b58d1a9738dd2c921bd54fe20bb"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2023-main-32-2-1-q004-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2023/cbse-10-087-2023-main-32-2-1/images/q004/lakshminath-bezbaroa-portrait.png",
+      "sha256": "1f653d6d0f12bf7ff53e03b7c258a77edf1a10bb423c28c21fb0556fff69592d",
+      "originalSha256": "bf193e4a23a22ba701b5fd1ed2e7abc2e21a05abeb93e5e112dfebe802e6b9ab"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2024-main-32-1-1-q020-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2024/cbse-10-087-2024-main-32-1-1/images/q020/bank-deposits-and-loans.png",
+      "sha256": "da1a5d3774be372c21ac3a38645f24be158a21afa178026447bd36c04fd3a496",
+      "originalSha256": "d1397691abde115a1269cdeda161d8e3c1671e08e9180c9ed3804764d568243d"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2024-main-32-2-2-q014-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2024/cbse-10-087-2024-main-32-2-2/images/q014/figure.png",
+      "sha256": "1b2d5b65ca4a41045953d35fcaad7627a5f4f6425a76b3e233dfd23921f4f823",
+      "originalSha256": "afc3658744806810d91206274ad832666d810f972e0e60bedd33ff82c508e0d5"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2024-main-32-3-2-q003-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2024/cbse-10-087-2024-main-32-3-2/images/q003/figure.png",
+      "sha256": "bc716cd1553aab1b82f08011e8f86ec108aa9eb74515bde6f5b9120dd9f7ca4e",
+      "originalSha256": "caa9c581ab480c0c86a63141067301e21a933cdbd03c59d542cf37ab40cb3618"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2024-main-32-4-1-q016-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2024/cbse-10-087-2024-main-32-4-1/images/q016/garment-shop.png",
+      "sha256": "57a19dfac162e40eec54c6b4346e5c64286027db63f367996f05d716a554afc0",
+      "originalSha256": "a36d61b5c198143822cba79d87d0d651f6fe0f42a20a9cafe1fd656b843c4657"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2024-main-32-5-1-q016-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2024/cbse-10-087-2024-main-32-5-1/images/q016/figure.png",
+      "sha256": "ea280cf4c282851aceed9d2d2d6909eea1dc05780739d68ca7d03a0d4ac9a9af",
+      "originalSha256": "6cc47223d017d496f224a31382da8156d72d2b913a12adcd23ba0678e7f9b33f"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2025-main-32-2-1-q017-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2025/cbse-10-087-2025-main-32-2-1/images/q017/factory-work.png",
+      "sha256": "4456ed58b466d20da8de7d7e0616294e0b35854ac20da578dad82a3291058687",
+      "originalSha256": "41685586a01707d1d76702425ba74f889e9dd4746b2c29fcb3f2c7c1cdf14d96"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2025-main-32-4-1-q014-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2025/cbse-10-087-2025-main-32-4-1/images/q014/hdi-comparison-table.png",
+      "sha256": "5a678424f2241c56d7726aab562c9703314583d2885415487186bffbcc3ac3c9",
+      "originalSha256": "133c2b11692dd5f8bb83bce88a2486454421ad920a87f99454e22710686880b0"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2025-main-32-4-2-q018-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2025/cbse-10-087-2025-main-32-4-2/images/q018/figure.png",
+      "sha256": "f9e2e7c3d99866c82e7252d0ae4e8a687704101067bcd8775524e24d5415481a",
+      "originalSha256": "e6fb748774ace6cf73ee43c20e9507b0d9fa9612f28dda52df946dfd2a0804e1"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2025-main-32-5-1-q017-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2025/cbse-10-087-2025-main-32-5-1/images/q017/figure.png",
+      "sha256": "0cd6ea728a61e78515b39eb6eb3fbaf4b6c5c59282e7adbd135eaad2602ef45c",
+      "originalSha256": "426df4d71cbe16a099857de92ea57ea5a13473449d9e03fadb56e3c78d06b876"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-main-32-1-1-q003-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-main-32-1-1/images/q003/ravi-varma-painting.png",
+      "sha256": "2d4c6ac7774f196c6ccee8a393f56b0c1fe5c156d8081829e5f3637037e5658e",
+      "originalSha256": "47d18392232d6e807f4fb726590a66bbf0c2438ad7fb8f171ce8534671a1f7bb"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-main-32-3-1-q006-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-main-32-3-1/images/q006/woodblock-printed-text.png",
+      "sha256": "570351893d5797b3819c6191258d353ae8b872311ca1a5913ba48eb800ed2cd0",
+      "originalSha256": "cfa5f1a92c17114a1a7ffc0c37c0f30995130e9337716210604a2227d0e3d6f3"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-main-32-3-1-q020-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-main-32-3-1/images/q020/parliament-building.png",
+      "sha256": "4d3b25ed0a2ff61b338299fe6093fb3369c8103d4684c50816adf1d1d3f8f841",
+      "originalSha256": "e54cd154e323a8455687015e8fa84d9a6386d4dfbb66c9ed5475e8709cc54810"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-main-32-4-1-q003-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-main-32-4-1/images/q003/mughal-workshop.png",
+      "sha256": "364b1de51b021fd262cae8569959d9d55ef288b7fc7aa227fe0f0e0b404a13bf",
+      "originalSha256": "020dc11f996100b007f73455ea31dabe803237a73ffb6f411447e9fedb96fdae"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-main-32-4-1-q021-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-main-32-4-1/images/q021/democracy-and-demands.png",
+      "sha256": "6ba21f7f33fdf393364f3ac1cbc76254896cdbdd2f08e88614d47a8c8383ee88",
+      "originalSha256": "1ad5c2366c3889049b35772b9063167691f036a0e5b6a3049bc96902ad9beb63"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-main-32-5-1-q003-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-main-32-5-1/images/q003/germania-allegory.png",
+      "sha256": "12ccf800b0c8822c7a43b829b4c20b5e0e12a72bee3e1be8b899ba2eef0e17f3",
+      "originalSha256": "c2eafff71d43d70eaebe061df6f2668810a287f0631419b547a273a6217e75f2"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-main-32-5-1-q021-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-main-32-5-1/images/q021/growth-and-income-cartoon.png",
+      "sha256": "099932f84bfe008417d016523d62a92b0109c471061d049a36106ea1182673d6",
+      "originalSha256": "47909d31d328f1cb93b44d4d2ef5daf2c0768a01eb735a0644445255c7d89f22"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-second-board-exam-32-7-1-q032-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-second-board-exam-32-7-1/images/032/housing-and-development.png",
+      "sha256": "c484214ee0bef971e109ba6916fc976d11ddc509150e592cade271699cce584b",
+      "originalSha256": "250fc3b1e6436fd9cacfb3cb716f0354b6129d24efc52227e64a526df18d9a63"
+    },
+    "data/cbse/class-10/social-science-087/images/cbse-10-087-2026-second-board-exam-32-8-1-q021-01.webp": {
+      "original": "mock-exams/content/papers/social-science/2026/cbse-10-087-2026-second-board-exam-32-8-1/images/021/sri-lanka-ethnic-map.png",
+      "sha256": "1882b4f9d24ffb19804147d34b31f1c710bd13cd0d7bc88fc33c54fed1783ada",
+      "originalSha256": "87f466d8d1b04105169079f23fd1b8463743f5e0fb7237db1e60be58f5b2e820"
+    }
+  }
+}

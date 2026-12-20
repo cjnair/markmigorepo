@@ -1,0 +1,1317 @@
+{
+  "math": {
+    "title": "Mathematics",
+    "source": "jemh1",
+    "chapters": [
+      {
+        "id": "real-numbers",
+        "name": "Real Numbers",
+        "scope": "board",
+        "topics": [
+          "prime factorisation",
+          "HCF and LCM",
+          "irrationality proofs"
+        ]
+      },
+      {
+        "id": "polynomials",
+        "name": "Polynomials",
+        "scope": "board",
+        "topics": [
+          "zeroes and graphs",
+          "zeroes and coefficients",
+          "forming a quadratic polynomial"
+        ]
+      },
+      {
+        "id": "pair-of-linear-equations-in-two-variables",
+        "name": "Pair of Linear Equations in Two Variables",
+        "scope": "board",
+        "topics": [
+          "graphical solution",
+          "consistency",
+          "substitution",
+          "elimination",
+          "word problems"
+        ]
+      },
+      {
+        "id": "quadratic-equations",
+        "name": "Quadratic Equations",
+        "scope": "board",
+        "topics": [
+          "standard form",
+          "factorisation",
+          "quadratic formula",
+          "discriminant",
+          "word problems"
+        ]
+      },
+      {
+        "id": "arithmetic-progressions",
+        "name": "Arithmetic Progressions",
+        "scope": "board",
+        "topics": [
+          "identifying an AP",
+          "common difference",
+          "nth term",
+          "missing terms",
+          "sum of n terms",
+          "word problems"
+        ]
+      },
+      {
+        "id": "triangles",
+        "name": "Triangles",
+        "scope": "board",
+        "topics": [
+          "similar figures",
+          "basic proportionality theorem",
+          "converse of BPT",
+          "AAA similarity",
+          "SSS similarity",
+          "SAS similarity"
+        ]
+      },
+      {
+        "id": "coordinate-geometry",
+        "name": "Coordinate Geometry",
+        "scope": "board",
+        "topics": [
+          "distance formula",
+          "internal section formula",
+          "midpoint"
+        ]
+      },
+      {
+        "id": "introduction-to-trigonometry",
+        "name": "Introduction to Trigonometry",
+        "scope": "board",
+        "topics": [
+          "ratios",
+          "standard angles",
+          "relations between ratios",
+          "identities"
+        ]
+      },
+      {
+        "id": "some-applications-of-trigonometry",
+        "name": "Some Applications of Trigonometry",
+        "scope": "board",
+        "topics": [
+          "elevation",
+          "depression",
+          "heights and distances"
+        ]
+      },
+      {
+        "id": "circles",
+        "name": "Circles",
+        "scope": "board",
+        "topics": [
+          "radius and tangent",
+          "equal tangents",
+          "proofs"
+        ]
+      },
+      {
+        "id": "areas-related-to-circles",
+        "name": "Areas Related to Circles",
+        "scope": "board",
+        "topics": [
+          "arc length",
+          "sectors",
+          "segments",
+          "shaded regions"
+        ]
+      },
+      {
+        "id": "surface-areas-and-volumes",
+        "name": "Surface Areas and Volumes",
+        "scope": "board",
+        "topics": [
+          "combined solids",
+          "exposed area",
+          "volume and capacity"
+        ]
+      },
+      {
+        "id": "statistics",
+        "name": "Statistics",
+        "scope": "board",
+        "topics": [
+          "grouped mean",
+          "median",
+          "mode",
+          "cumulative frequency"
+        ]
+      },
+      {
+        "id": "probability",
+        "name": "Probability",
+        "scope": "board",
+        "topics": [
+          "sample space",
+          "favourable outcomes",
+          "complementary events"
+        ]
+      }
+    ]
+  },
+  "science": {
+    "title": "Science",
+    "source": "jesc1",
+    "chapters": [
+      {
+        "id": "chemical-reactions-and-equations",
+        "name": "Chemical Reactions and Equations",
+        "scope": "board",
+        "topics": [
+          "balancing",
+          "reaction types",
+          "redox",
+          "heat exchange"
+        ]
+      },
+      {
+        "id": "acids-bases-and-salts",
+        "name": "Acids, Bases and Salts",
+        "scope": "board",
+        "topics": [
+          "indicators",
+          "neutralisation",
+          "pH",
+          "common salts"
+        ]
+      },
+      {
+        "id": "metals-and-non-metals",
+        "name": "Metals and Non-metals",
+        "scope": "board",
+        "topics": [
+          "properties",
+          "reactivity series",
+          "ionic bonding",
+          "metallurgy",
+          "corrosion"
+        ]
+      },
+      {
+        "id": "carbon-and-its-compounds",
+        "name": "Carbon and its Compounds",
+        "scope": "board",
+        "topics": [
+          "covalent bonding",
+          "homologous series",
+          "nomenclature",
+          "reactions",
+          "ethanol and ethanoic acid",
+          "soaps and detergents"
+        ]
+      },
+      {
+        "id": "life-processes",
+        "name": "Life Processes",
+        "scope": "board",
+        "topics": [
+          "nutrition",
+          "respiration",
+          "transport",
+          "excretion"
+        ]
+      },
+      {
+        "id": "control-and-coordination",
+        "name": "Control and Coordination",
+        "scope": "board",
+        "topics": [
+          "nervous system",
+          "reflexes",
+          "hormones",
+          "tropisms"
+        ]
+      },
+      {
+        "id": "how-do-organisms-reproduce",
+        "name": "How do Organisms Reproduce?",
+        "scope": "board",
+        "topics": [
+          "asexual reproduction",
+          "flowering plants",
+          "human reproduction",
+          "reproductive health"
+        ]
+      },
+      {
+        "id": "heredity",
+        "name": "Heredity",
+        "scope": "partial",
+        "topics": [
+          "Mendelian inheritance",
+          "traits",
+          "sex determination"
+        ]
+      },
+      {
+        "id": "light-reflection-and-refraction",
+        "name": "Light – Reflection and Refraction",
+        "scope": "board",
+        "topics": [
+          "mirror diagrams",
+          "mirror formula",
+          "refraction",
+          "refractive index",
+          "lens diagrams",
+          "lens formula",
+          "lens power"
+        ]
+      },
+      {
+        "id": "the-human-eye-and-the-colourful-world",
+        "name": "The Human Eye and the Colourful World",
+        "scope": "board",
+        "topics": [
+          "vision defects",
+          "corrections",
+          "prisms",
+          "dispersion",
+          "scattering"
+        ]
+      },
+      {
+        "id": "electricity",
+        "name": "Electricity",
+        "scope": "partial",
+        "topics": [
+          "current and voltage",
+          "Ohm law",
+          "resistivity",
+          "series circuits",
+          "parallel circuits",
+          "heating",
+          "power"
+        ]
+      },
+      {
+        "id": "magnetic-effects-of-electric-current",
+        "name": "Magnetic Effects of Electric Current",
+        "scope": "partial",
+        "topics": [
+          "magnetic fields",
+          "solenoids",
+          "force on conductors",
+          "Fleming left hand rule",
+          "AC and DC",
+          "domestic circuits"
+        ]
+      },
+      {
+        "id": "our-environment",
+        "name": "Our Environment",
+        "scope": "board",
+        "topics": [
+          "ecosystems",
+          "food chains",
+          "ozone",
+          "waste management"
+        ]
+      }
+    ]
+  },
+  "history": {
+    "title": "India and the Contemporary World – II",
+    "source": "jess3",
+    "chapters": [
+      {
+        "id": "the-rise-of-nationalism-in-europe",
+        "name": "The Rise of Nationalism in Europe",
+        "scope": "board",
+        "topics": [
+          "French Revolution",
+          "liberalism",
+          "unification",
+          "Balkans"
+        ]
+      },
+      {
+        "id": "nationalism-in-india",
+        "name": "Nationalism in India",
+        "scope": "board",
+        "topics": [
+          "Satyagraha",
+          "Non-Cooperation",
+          "Civil Disobedience",
+          "collective identity",
+          "map locations"
+        ]
+      },
+      {
+        "id": "the-making-of-a-global-world",
+        "name": "The Making of a Global World",
+        "scope": "partial",
+        "topics": [
+          "pre-modern trade",
+          "silk routes",
+          "food travels",
+          "conquest and disease"
+        ]
+      },
+      {
+        "id": "the-age-of-industrialisation",
+        "name": "The Age of Industrialisation",
+        "scope": "periodic",
+        "topics": [
+          "proto-industrialisation",
+          "factories",
+          "Indian industries",
+          "markets"
+        ]
+      },
+      {
+        "id": "print-culture-and-the-modern-world",
+        "name": "Print Culture and the Modern World",
+        "scope": "board",
+        "topics": [
+          "early printing",
+          "Europe",
+          "reading public",
+          "India",
+          "censorship"
+        ]
+      }
+    ]
+  },
+  "geography": {
+    "title": "Contemporary India – II",
+    "source": "jess1",
+    "chapters": [
+      {
+        "id": "resources-and-development",
+        "name": "Resources and Development",
+        "scope": "board",
+        "topics": [
+          "resource planning",
+          "land use",
+          "soil types",
+          "conservation",
+          "soil maps"
+        ]
+      },
+      {
+        "id": "forest-and-wildlife-resources",
+        "name": "Forest and Wildlife Resources",
+        "scope": "board",
+        "topics": [
+          "biodiversity",
+          "conservation",
+          "communities"
+        ]
+      },
+      {
+        "id": "water-resources",
+        "name": "Water Resources",
+        "scope": "board",
+        "topics": [
+          "water scarcity",
+          "dams",
+          "rainwater harvesting",
+          "dam maps"
+        ]
+      },
+      {
+        "id": "agriculture",
+        "name": "Agriculture",
+        "scope": "board",
+        "topics": [
+          "farming systems",
+          "cropping seasons",
+          "crops",
+          "reforms",
+          "crop maps"
+        ]
+      },
+      {
+        "id": "minerals-and-energy-resources",
+        "name": "Minerals and Energy Resources",
+        "scope": "board",
+        "topics": [
+          "mineral distribution",
+          "conventional energy",
+          "renewable energy",
+          "mines and power maps"
+        ]
+      },
+      {
+        "id": "manufacturing-industries",
+        "name": "Manufacturing Industries",
+        "scope": "board",
+        "topics": [
+          "location factors",
+          "industry types",
+          "pollution",
+          "industrial maps"
+        ]
+      },
+      {
+        "id": "lifelines-of-national-economy",
+        "name": "Lifelines of National Economy",
+        "scope": "map-only",
+        "topics": [
+          "seaport maps",
+          "international airport maps"
+        ]
+      }
+    ]
+  },
+  "civics": {
+    "title": "Democratic Politics – II",
+    "source": "jess4",
+    "chapters": [
+      {
+        "id": "power-sharing",
+        "name": "Power-sharing",
+        "scope": "board",
+        "topics": [
+          "Belgium",
+          "Sri Lanka",
+          "forms of power sharing"
+        ]
+      },
+      {
+        "id": "federalism",
+        "name": "Federalism",
+        "scope": "board",
+        "topics": [
+          "levels of government",
+          "language policy",
+          "decentralisation"
+        ]
+      },
+      {
+        "id": "gender-religion-and-caste",
+        "name": "Gender, Religion and Caste",
+        "scope": "board",
+        "topics": [
+          "gender inequality",
+          "communalism",
+          "secularism",
+          "caste and politics"
+        ]
+      },
+      {
+        "id": "political-parties",
+        "name": "Political Parties",
+        "scope": "board",
+        "topics": [
+          "functions",
+          "party systems",
+          "challenges",
+          "reforms"
+        ]
+      },
+      {
+        "id": "outcomes-of-democracy",
+        "name": "Outcomes of Democracy",
+        "scope": "board",
+        "topics": [
+          "accountability",
+          "inequality",
+          "diversity",
+          "dignity"
+        ]
+      }
+    ]
+  },
+  "economics": {
+    "title": "Understanding Economic Development",
+    "source": "jess2",
+    "chapters": [
+      {
+        "id": "development",
+        "name": "Development",
+        "scope": "board",
+        "topics": [
+          "development goals",
+          "per capita income",
+          "public facilities",
+          "sustainability"
+        ]
+      },
+      {
+        "id": "sectors-of-the-indian-economy",
+        "name": "Sectors of the Indian Economy",
+        "scope": "board",
+        "topics": [
+          "sector classification",
+          "employment",
+          "organised and unorganised sectors",
+          "ownership"
+        ]
+      },
+      {
+        "id": "money-and-credit",
+        "name": "Money and Credit",
+        "scope": "board",
+        "topics": [
+          "exchange",
+          "banks",
+          "terms of credit",
+          "formal and informal credit",
+          "self-help groups"
+        ]
+      },
+      {
+        "id": "globalisation-and-the-indian-economy",
+        "name": "Globalisation and the Indian Economy",
+        "scope": "partial",
+        "topics": [
+          "meaning of globalisation",
+          "enabling factors"
+        ]
+      },
+      {
+        "id": "consumer-rights",
+        "name": "Consumer Rights",
+        "scope": "project",
+        "topics": [
+          "consumer protection",
+          "redressal",
+          "awareness"
+        ]
+      }
+    ]
+  },
+  "flight": {
+    "title": "First Flight",
+    "source": "jeff1",
+    "chapters": [
+      {
+        "id": "a-letter-to-god",
+        "name": "A Letter to God",
+        "scope": "board",
+        "topics": [
+          "Lencho and faith",
+          "irony"
+        ]
+      },
+      {
+        "id": "nelson-mandela-long-walk-to-freedom",
+        "name": "Nelson Mandela – Long Walk to Freedom",
+        "scope": "board",
+        "topics": [
+          "apartheid",
+          "freedom and obligations"
+        ]
+      },
+      {
+        "id": "two-stories-about-flying",
+        "name": "Two Stories about Flying",
+        "scope": "board",
+        "topics": [
+          "His First Flight",
+          "The Black Aeroplane"
+        ]
+      },
+      {
+        "id": "from-the-diary-of-anne-frank",
+        "name": "From the Diary of Anne Frank",
+        "scope": "board",
+        "topics": [
+          "diary as confidante",
+          "classroom humour"
+        ]
+      },
+      {
+        "id": "glimpses-of-india",
+        "name": "Glimpses of India",
+        "scope": "board",
+        "topics": [
+          "A Baker from Goa",
+          "Coorg",
+          "Tea from Assam"
+        ]
+      },
+      {
+        "id": "mijbil-the-otter",
+        "name": "Mijbil the Otter",
+        "scope": "board",
+        "topics": [
+          "animal behaviour",
+          "companionship"
+        ]
+      },
+      {
+        "id": "madam-rides-the-bus",
+        "name": "Madam Rides the Bus",
+        "scope": "board",
+        "topics": [
+          "independence",
+          "journey and loss"
+        ]
+      },
+      {
+        "id": "the-sermon-at-benares",
+        "name": "The Sermon at Benares",
+        "scope": "board",
+        "topics": [
+          "grief",
+          "impermanence"
+        ]
+      },
+      {
+        "id": "the-proposal",
+        "name": "The Proposal",
+        "scope": "board",
+        "topics": [
+          "satire",
+          "conflict and dialogue"
+        ]
+      }
+    ]
+  },
+  "poems": {
+    "title": "First Flight • Poems",
+    "source": "jeff1",
+    "chapters": [
+      {
+        "id": "dust-of-snow",
+        "name": "Dust of Snow",
+        "scope": "board",
+        "topics": [
+          "mood shift",
+          "nature imagery"
+        ]
+      },
+      {
+        "id": "fire-and-ice",
+        "name": "Fire and Ice",
+        "scope": "board",
+        "topics": [
+          "desire and hatred",
+          "symbolism"
+        ]
+      },
+      {
+        "id": "a-tiger-in-the-zoo",
+        "name": "A Tiger in the Zoo",
+        "scope": "board",
+        "topics": [
+          "captivity",
+          "contrast"
+        ]
+      },
+      {
+        "id": "how-to-tell-wild-animals",
+        "name": "How to Tell Wild Animals",
+        "scope": "board",
+        "topics": [
+          "humour",
+          "irony"
+        ]
+      },
+      {
+        "id": "the-ball-poem",
+        "name": "The Ball Poem",
+        "scope": "board",
+        "topics": [
+          "loss",
+          "responsibility"
+        ]
+      },
+      {
+        "id": "amanda",
+        "name": "Amanda!",
+        "scope": "board",
+        "topics": [
+          "parental instructions",
+          "imagination"
+        ]
+      },
+      {
+        "id": "the-trees",
+        "name": "The Trees",
+        "scope": "board",
+        "topics": [
+          "freedom",
+          "personification"
+        ]
+      },
+      {
+        "id": "fog",
+        "name": "Fog",
+        "scope": "board",
+        "topics": [
+          "cat metaphor",
+          "movement"
+        ]
+      },
+      {
+        "id": "the-tale-of-custard-the-dragon",
+        "name": "The Tale of Custard the Dragon",
+        "scope": "board",
+        "topics": [
+          "courage",
+          "ballad and humour"
+        ]
+      },
+      {
+        "id": "for-anne-gregory",
+        "name": "For Anne Gregory",
+        "scope": "board",
+        "topics": [
+          "appearance",
+          "inner worth"
+        ]
+      }
+    ]
+  },
+  "footprints": {
+    "title": "Footprints Without Feet",
+    "source": "jefp1",
+    "chapters": [
+      {
+        "id": "a-triumph-of-surgery",
+        "name": "A Triumph of Surgery",
+        "scope": "board",
+        "topics": [
+          "overindulgence",
+          "recovery"
+        ]
+      },
+      {
+        "id": "the-thief-s-story",
+        "name": "The Thief’s Story",
+        "scope": "board",
+        "topics": [
+          "trust",
+          "education"
+        ]
+      },
+      {
+        "id": "the-midnight-visitor",
+        "name": "The Midnight Visitor",
+        "scope": "board",
+        "topics": [
+          "presence of mind",
+          "suspense"
+        ]
+      },
+      {
+        "id": "a-question-of-trust",
+        "name": "A Question of Trust",
+        "scope": "board",
+        "topics": [
+          "deception",
+          "irony"
+        ]
+      },
+      {
+        "id": "footprints-without-feet",
+        "name": "Footprints Without Feet",
+        "scope": "board",
+        "topics": [
+          "invisibility",
+          "ethics"
+        ]
+      },
+      {
+        "id": "the-making-of-a-scientist",
+        "name": "The Making of a Scientist",
+        "scope": "board",
+        "topics": [
+          "curiosity",
+          "experimentation"
+        ]
+      },
+      {
+        "id": "the-necklace",
+        "name": "The Necklace",
+        "scope": "board",
+        "topics": [
+          "appearance",
+          "irony"
+        ]
+      },
+      {
+        "id": "bholi",
+        "name": "Bholi",
+        "scope": "board",
+        "topics": [
+          "education",
+          "self-respect"
+        ]
+      },
+      {
+        "id": "the-book-that-saved-the-earth",
+        "name": "The Book That Saved the Earth",
+        "scope": "board",
+        "topics": [
+          "misinterpretation",
+          "satire"
+        ]
+      }
+    ]
+  },
+  "english-skills": {
+    "title": "English • Skills",
+    "source": "english",
+    "chapters": [
+      {
+        "id": "reading",
+        "name": "Reading",
+        "scope": "board",
+        "topics": [
+          "discursive passages",
+          "case-based factual passages",
+          "inference",
+          "vocabulary",
+          "data interpretation"
+        ]
+      },
+      {
+        "id": "grammar",
+        "name": "Grammar",
+        "scope": "board",
+        "topics": [
+          "determiners",
+          "tenses",
+          "modals",
+          "subject verb concord",
+          "reported speech"
+        ]
+      },
+      {
+        "id": "writing",
+        "name": "Writing",
+        "scope": "board",
+        "topics": [
+          "formal letter",
+          "analytical paragraph"
+        ]
+      }
+    ]
+  },
+  "sparsh": {
+    "title": "स्पर्श भाग 2",
+    "source": "jhsp1",
+    "chapters": [
+      {
+        "id": "sakhi",
+        "name": "साखी",
+        "scope": "board",
+        "topics": [
+          "कबीर",
+          "वाणी",
+          "आत्मचिंतन"
+        ]
+      },
+      {
+        "id": "pad",
+        "name": "पद",
+        "scope": "board",
+        "topics": [
+          "मीरा",
+          "भक्ति",
+          "सेवा"
+        ]
+      },
+      {
+        "id": "manushyata",
+        "name": "मनुष्यता",
+        "scope": "board",
+        "topics": [
+          "परोपकार",
+          "मानवता"
+        ]
+      },
+      {
+        "id": "parvat-pradesh",
+        "name": "पर्वत प्रदेश में पावस",
+        "scope": "board",
+        "topics": [
+          "प्रकृति चित्रण",
+          "मानवीकरण"
+        ]
+      },
+      {
+        "id": "top",
+        "name": "तोप",
+        "scope": "board",
+        "topics": [
+          "प्रतीक",
+          "सत्ता"
+        ]
+      },
+      {
+        "id": "kar-chale",
+        "name": "कर चले हम फ़िदा",
+        "scope": "board",
+        "topics": [
+          "देशप्रेम",
+          "बलिदान"
+        ]
+      },
+      {
+        "id": "atmatran",
+        "name": "आत्मत्राण",
+        "scope": "board",
+        "topics": [
+          "आत्मबल",
+          "प्रार्थना"
+        ]
+      },
+      {
+        "id": "bade-bhai",
+        "name": "बड़े भाई साहब",
+        "scope": "board",
+        "topics": [
+          "शिक्षा",
+          "भाईचारा"
+        ]
+      },
+      {
+        "id": "diary",
+        "name": "डायरी का एक पन्ना",
+        "scope": "board",
+        "topics": [
+          "स्वतंत्रता आंदोलन",
+          "जनभागीदारी"
+        ]
+      },
+      {
+        "id": "tatara-vamiro",
+        "name": "तताँरा-वामीरो कथा",
+        "scope": "board",
+        "topics": [
+          "लोककथा",
+          "रूढ़ियाँ"
+        ]
+      },
+      {
+        "id": "teesri-kasam",
+        "name": "तीसरी कसम के शिल्पकार शैलेंद्र",
+        "scope": "board",
+        "topics": [
+          "सिनेमा",
+          "संवेदनशीलता"
+        ]
+      },
+      {
+        "id": "ab-kahan",
+        "name": "अब कहाँ दूसरे के दुख से दुखी होने वाले",
+        "scope": "board",
+        "topics": [
+          "करुणा",
+          "पर्यावरण"
+        ]
+      },
+      {
+        "id": "patjhar",
+        "name": "पतझर में टूटी पत्तियाँ",
+        "scope": "board",
+        "topics": [
+          "गिन्नी का सोना",
+          "झेन की देन"
+        ]
+      },
+      {
+        "id": "kartoos",
+        "name": "कारतूस",
+        "scope": "board",
+        "topics": [
+          "वज़ीर अली",
+          "साहस"
+        ]
+      }
+    ]
+  },
+  "sanchayan": {
+    "title": "संचयन भाग 2",
+    "source": "jhsy1",
+    "chapters": [
+      {
+        "id": "harihar-kaka",
+        "name": "हरिहर काका",
+        "scope": "board",
+        "topics": [
+          "संपत्ति",
+          "शोषण"
+        ]
+      },
+      {
+        "id": "sapnon-ke-se-din",
+        "name": "सपनों के-से दिन",
+        "scope": "board",
+        "topics": [
+          "बचपन",
+          "विद्यालय"
+        ]
+      },
+      {
+        "id": "topi-shukla",
+        "name": "टोपी शुक्ला",
+        "scope": "board",
+        "topics": [
+          "मित्रता",
+          "सांप्रदायिकता"
+        ]
+      }
+    ]
+  },
+  "hindi-skills": {
+    "title": "Hindi B • Skills",
+    "source": "hindi",
+    "chapters": [
+      {
+        "id": "reading",
+        "name": "अपठित बोध",
+        "scope": "board",
+        "topics": [
+          "गद्यांश",
+          "निष्कर्ष",
+          "शब्दार्थ"
+        ]
+      },
+      {
+        "id": "grammar",
+        "name": "व्यावहारिक व्याकरण",
+        "scope": "board",
+        "topics": [
+          "पदबंध",
+          "वाक्य रूपांतरण",
+          "समास",
+          "मुहावरे"
+        ]
+      },
+      {
+        "id": "writing",
+        "name": "रचनात्मक लेखन",
+        "scope": "board",
+        "topics": [
+          "अनुच्छेद",
+          "औपचारिक पत्र",
+          "सूचना",
+          "विज्ञापन",
+          "ईमेल",
+          "लघुकथा"
+        ]
+      }
+    ]
+  },
+  "employability": {
+    "title": "Employability Skills – II",
+    "source": "employ",
+    "chapters": [
+      {
+        "id": "communication-skills",
+        "name": "Communication Skills",
+        "scope": "board",
+        "topics": [
+          "feedback",
+          "barriers",
+          "writing"
+        ]
+      },
+      {
+        "id": "self-management-skills",
+        "name": "Self-Management Skills",
+        "scope": "board",
+        "topics": [
+          "stress",
+          "self-awareness",
+          "independent work"
+        ]
+      },
+      {
+        "id": "ict-skills",
+        "name": "ICT Skills",
+        "scope": "board",
+        "topics": [
+          "operating systems",
+          "file management",
+          "maintenance",
+          "security"
+        ]
+      },
+      {
+        "id": "entrepreneurial-skills",
+        "name": "Entrepreneurial Skills",
+        "scope": "board",
+        "topics": [
+          "entrepreneurship",
+          "myths",
+          "career"
+        ]
+      },
+      {
+        "id": "green-skills",
+        "name": "Green Skills",
+        "scope": "board",
+        "topics": [
+          "sustainable development",
+          "individual action"
+        ]
+      }
+    ]
+  },
+  "it": {
+    "title": "Domestic Data Entry Operator",
+    "source": "vocational",
+    "chapters": [
+      {
+        "id": "introduction-to-styles",
+        "name": "Introduction to Styles",
+        "scope": "board",
+        "topics": [
+          "style categories",
+          "creating styles",
+          "applying styles"
+        ]
+      },
+      {
+        "id": "working-with-images",
+        "name": "Working with Images",
+        "scope": "board",
+        "topics": [
+          "inserting",
+          "cropping",
+          "anchoring",
+          "wrapping"
+        ]
+      },
+      {
+        "id": "advanced-features-of-writer",
+        "name": "Advanced Features of Writer",
+        "scope": "board",
+        "topics": [
+          "table of contents",
+          "templates",
+          "tracking changes"
+        ]
+      },
+      {
+        "id": "analyse-data-using-scenarios-and-goal-seek",
+        "name": "Analyse Data Using Scenarios and Goal Seek",
+        "scope": "board",
+        "topics": [
+          "consolidation",
+          "subtotals",
+          "scenarios",
+          "goal seek",
+          "solver"
+        ]
+      },
+      {
+        "id": "using-macros-in-spreadsheet",
+        "name": "Using Macros in Spreadsheet",
+        "scope": "board",
+        "topics": [
+          "recording",
+          "running",
+          "macro functions"
+        ]
+      },
+      {
+        "id": "linking-spreadsheet-data",
+        "name": "Linking Spreadsheet Data",
+        "scope": "board",
+        "topics": [
+          "sheet references",
+          "hyperlinks",
+          "external data"
+        ]
+      },
+      {
+        "id": "share-and-review-a-spreadsheet",
+        "name": "Share and Review a Spreadsheet",
+        "scope": "board",
+        "topics": [
+          "sharing",
+          "comments",
+          "tracking changes",
+          "merging"
+        ]
+      },
+      {
+        "id": "introduction-to-database-management-system",
+        "name": "Introduction to Database Management System",
+        "scope": "board",
+        "topics": [
+          "tables",
+          "records",
+          "keys",
+          "relational model"
+        ]
+      },
+      {
+        "id": "starting-with-libreoffice-base",
+        "name": "Starting with LibreOffice Base",
+        "scope": "board",
+        "topics": [
+          "data types",
+          "table creation",
+          "sorting"
+        ]
+      },
+      {
+        "id": "working-with-multiple-tables",
+        "name": "Working with Multiple Tables",
+        "scope": "board",
+        "topics": [
+          "relationships",
+          "referential integrity"
+        ]
+      },
+      {
+        "id": "queries-in-base",
+        "name": "Queries in Base",
+        "scope": "board",
+        "topics": [
+          "criteria",
+          "query design",
+          "calculations"
+        ]
+      },
+      {
+        "id": "forms-and-reports",
+        "name": "Forms and Reports",
+        "scope": "board",
+        "topics": [
+          "form wizard",
+          "controls",
+          "report wizard"
+        ]
+      },
+      {
+        "id": "health-safety-and-security-at-workplace",
+        "name": "Health, Safety and Security at Workplace",
+        "scope": "board",
+        "topics": [
+          "hazards",
+          "safety policies",
+          "security"
+        ]
+      },
+      {
+        "id": "workplace-quality-measures",
+        "name": "Workplace Quality Measures",
+        "scope": "board",
+        "topics": [
+          "air and water",
+          "ergonomics",
+          "computer health"
+        ]
+      },
+      {
+        "id": "prevent-accidents-and-emergencies",
+        "name": "Prevent Accidents and Emergencies",
+        "scope": "board",
+        "topics": [
+          "first aid",
+          "fire safety",
+          "evacuation"
+        ]
+      }
+    ]
+  }
+}

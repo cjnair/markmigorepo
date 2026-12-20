@@ -1,0 +1,60 @@
+{
+  "sha256": "4f11107b59b3651c9350bf11537ca7e033d43029ae04254a9a4f9ac9597dbf43",
+  "note": "Checked reading inferences against supplied summaries, vocabulary, charts and literature. Marked claims needing absent details separately from logical errors.",
+  "issues": {},
+  "previousSha256": "88df73735d880ddb1832aa8b9bbd09d9f8351f52199f91723a7f4e89309c84b2",
+  "resolved": {
+    "3": [
+      "Ambiguity",
+      "Expecting contact to resume does not rule out nervousness. Say explicitly that the team was confident and unconcerned, or ask which claims are supported."
+    ],
+    "4": [
+      "Ambiguity",
+      "Losing contact need not mean no signals were transmitted. Ask how many signals were successfully exchanged or specify that transmissions stopped."
+    ],
+    "25": [
+      "Source",
+      "A royal burial alone does not establish religious significance. Include the ritual context referenced in the explanation."
+    ],
+    "29": [
+      "Option",
+      "The prompt says demand rose, the answer says production rose. Align these terms so the inference is supported."
+    ],
+    "38": [
+      "Option",
+      "Avoiding agricultural chemicals does not prove their absence. Phrase this as a shopper belief about production methods."
+    ],
+    "43": [
+      "Source",
+      "The comparison gives no direction or numbers. Include evidence that recent damage exceeded earlier losses."
+    ],
+    "55": [
+      "Source",
+      "Only the keyed option is hedged, but the named conditions are absent from the prompt. Supply the passage or ask only about cautious wording."
+    ],
+    "63": [
+      "Source",
+      "The statements refer to an absent passage. Their logical relationship can be assessed, but the underlying claims need the relevant excerpt."
+    ],
+    "69": [
+      "Source",
+      "The statements refer to an absent passage. Their logical relationship can be assessed, but the underlying claims need the relevant excerpt."
+    ],
+    "70": [
+      "Source",
+      "The statements refer to an absent passage. Their logical relationship can be assessed, but the underlying claims need the relevant excerpt."
+    ],
+    "75": [
+      "Source",
+      "The statements refer to an absent passage. Their logical relationship can be assessed, but the underlying claims need the relevant excerpt."
+    ],
+    "84": [
+      "Option",
+      "Sustainable and exhaustible are not strict opposites. Pair sustainable with unsustainable, or supply the passage and ask about contextual contrasts."
+    ],
+    "100": [
+      "Option",
+      "Use ‘She craves a true friend’ or ‘She longs for a true friend’."
+    ]
+  }
+}

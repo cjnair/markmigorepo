@@ -1,0 +1,16 @@
+{
+  "sha256": "9ce755c32a9b8c373c8a0a7661e22d93fb6b200b810894fa9c71d794873d10da",
+  "note": "Checked Writer styles, Calc, SQL, form and relationship concepts and ergonomics. Version-specific interface details remain tied to the question’s software context.",
+  "issues": {},
+  "previousSha256": "d33657df7c1b852d1d3029b0c0345647b6215aa3fcb443c94f2665f2096f037d",
+  "resolved": {
+    "29": [
+      "Condition",
+      "Name the Calc suite and version. The direct Edit → Compare Document path can differ in layouts with a Track Changes submenu."
+    ],
+    "40": [
+      "Explanation",
+      "Distinguish currency formatting from the database column type. A numeric or decimal value can be displayed as currency without a distinct Currency SQL type."
+    ]
+  }
+}

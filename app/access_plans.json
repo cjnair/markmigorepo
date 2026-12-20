@@ -1,0 +1,5 @@
+{
+  "guest": {"quick": 3, "mixed": 0, "board": 0, "history": 0, "saved": 0, "explanations": 2},
+  "free": {"quick": 5, "mixed": 3, "board": 0, "history": 3, "saved": 10, "explanations": null},
+  "pro": {"quick": null, "mixed": null, "board": null, "history": null, "saved": null, "explanations": null}
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "7d82434c98ac300770fb182ec51bcf557f8c01ad34625bb0c598b3057b5d38be",
+  "note": "Reviewed textbook classifications, institutions, historical political comparisons and map labels. Row 100 matches the north and east of Sri Lanka.",
+  "issues": {},
+  "previousSha256": "471557bb5840ce893c732612b350d406c6c43fde73f289090615d10ce5b26d51",
+  "resolved": {
+    "27": [
+      "Explanation",
+      "The explanation says Bolivia is labelled unitary in the choices. Option B actually says Bolivia Federal. Explain why B is wrong and keep D within the stated textbook classification."
+    ],
+    "39": [
+      "Source",
+      "Sweden fits the listed countries, but the comparison table and data year are absent. Supply the reference year and figures to substantiate the ranking."
+    ],
+    "42": [
+      "Source",
+      "Nordic countries is plausible. The explanation repeats the ranking with no supporting figures. Include the relevant 2018 values or chart."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "83aac4880a4aaae23294980f352c8c3c3c59f5609f50f9a04dc44c377661e95b",
+  "note": "Checked mirror signs, refractive indices, field and force directions and metal chemistry. Reversing both velocity and charge preserves the force direction in row 54.",
+  "issues": {},
+  "previousSha256": "a6a0d102a8e0b56537de2cab5b003d8350a469a9fee5c55c9d7dcf876d06b2da",
+  "resolved": {
+    "37": [
+      "Explanation",
+      "For C explain how to distinguish the drawings. Both central sets of arrows point towards N, while the local field circulates in opposite senses around opposite segments."
+    ],
+    "38": [
+      "Diagram",
+      "Key follows for westward current below a horizontal wire. No image accompanies ‘plane shown’. Replace that reference with ‘horizontal plane’."
+    ],
+    "72": [
+      "Option",
+      "B is closest, but mentions acids without identifying the sulphur compounds that cause tarnishing. Rewrite B to match the correct explanation about silver sulphide."
+    ]
+  }
+}

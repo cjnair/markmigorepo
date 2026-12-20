@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-041-QUICK-001",
+  "registryId": 1,
+  "version": 1,
+  "title": "Quick test 01",
+  "subject": "041",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "guest",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2024-main-30-b-mathematics-q019",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-1-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-1-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-8-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-compartment-30-b-mathematics-standard-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-5-1-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-4-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-2-2-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-2-q004",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "eafa6d05075f73e60e6bb28032583ae468896cd99bd067ced94ec9ab5102b692"
+}

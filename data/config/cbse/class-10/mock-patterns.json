@@ -1,0 +1,179 @@
+{
+  "184": {
+    "board": {
+      "marks": 80,
+      "durationMinutes": 180,
+      "sections": [
+        [
+          "A",
+          "Reading skills",
+          "reading-skills",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "B",
+          "Grammar and creative writing",
+          "grammar-and-creative-writing",
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          "C",
+          "Literature",
+          "literature",
+          [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        ]
+      ]
+    },
+    "mixed": {
+      "marks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        [
+          "A",
+          "Reading skills",
+          "reading-skills",
+          [
+            1
+          ]
+        ],
+        [
+          "B",
+          "Grammar and creative writing",
+          "grammar-and-creative-writing",
+          [
+            3
+          ]
+        ],
+        [
+          "C",
+          "Literature",
+          "literature",
+          [
+            6,
+            7
+          ]
+        ]
+      ]
+    }
+  },
+  "402": {
+    "board": {
+      "marks": 50,
+      "durationMinutes": 120,
+      "sections": [
+        ["Q1", "Employability", "employability-skills", "MMMMMM", 4],
+        ["Q2", "Documentation", "digital-documentation", "MMMMMM", 5],
+        ["Q3", "Spreadsheets", "electronic-spreadsheets", "MMMMMM", 5],
+        ["Q4", "Databases", "database-management", "MMMMMM", 5],
+        ["Q5", "Safety", "workplace-safety", "MMMMMM", 5],
+        ["Q6–10", "Employability", "employability-skills", "TTTTT", 3],
+        ["Q11–16", "Subject skills", "", "TTTTTT", 4],
+        ["Q17–21", "Long answers", "", "DDDDD", 3]
+      ]
+    },
+    "mixed": {
+      "marks": 25,
+      "durationMinutes": 60,
+      "sections": [
+        ["Q1", "Employability", "employability-skills", "MMM", 2],
+        ["Q2", "Documentation", "digital-documentation", "MMMM", 3],
+        ["Q3", "Spreadsheets", "electronic-spreadsheets", "MMM", 2],
+        ["Q4", "Databases", "database-management", "MMM", 2],
+        ["Q5", "Safety", "workplace-safety", "MMM", 2],
+        ["B1", "Employability", "employability-skills", "TTT", 2],
+        ["B2", "Subject skills", "", "TTTT", 3],
+        ["B3", "Long answers", "", "DDD", 1]
+      ]
+    }
+  },
+  "session": "2026-27",
+  "mathUnits": {
+    "number-systems": 6,
+    "algebra": 20,
+    "coordinate-geometry": 6,
+    "geometry": 15,
+    "trigonometry": 12,
+    "mensuration": 10,
+    "statistics-and-probability": 11
+  },
+  "math": {
+    "board": {
+      "marks": 80,
+      "durationMinutes": 180,
+      "sections": [
+        ["A", "Objective questions", "", "MMMMMMMMMMMMMMMMMMRR"],
+        ["B", "Very short answers", "", "VvVVv"],
+        ["C", "Short answers", "", "SsSSsS"],
+        ["D", "Long answers", "", "LlLl"],
+        ["E", "Case studies", "", "CCC"]
+      ]
+    },
+    "mixed": {
+      "marks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        ["A", "Objective questions", "", "MMMMMR"],
+        ["B", "Very short answers", "", "VvV"],
+        ["C", "Short answers", "", "SsS"],
+        ["D", "Long answers", "", "l"],
+        ["E", "Case studies", "", "C"]
+      ]
+    }
+  },
+  "086": {
+    "board": {
+      "marks": 80,
+      "durationMinutes": 180,
+      "sections": [
+        ["A", "Biology", "biology", "MMMMMMMRRVvVSSCl"],
+        ["B", "Chemistry", "chemistry", "MMMMMMMRVsSCl"],
+        ["C", "Physics", "physics", "MMRVvSSSCl"]
+      ]
+    },
+    "mixed": {
+      "marks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        ["A", "Biology", "biology", "MMRSC"],
+        ["B", "Chemistry", "chemistry", "MMRVl"],
+        ["C", "Physics", "physics", "MMvSS"]
+      ]
+    }
+  },
+  "087": {
+    "board": {
+      "marks": 80,
+      "durationMinutes": 180,
+      "sections": [
+        ["A", "History", "history", "MMMMVslCH"],
+        ["B", "Geography", "geography", "MMMMMMVlCG"],
+        ["C", "Political Science", "political-science", "MMMMVVSlC"],
+        ["D", "Economics", "economics", "MMMMMMSSSl"]
+      ]
+    },
+    "mixed": {
+      "marks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        ["A", "History", "history", "MMVC"],
+        ["B", "Geography", "geography", "MML"],
+        ["C", "Political Science", "political-science", "MVL"],
+        ["D", "Economics", "economics", "MSS"]
+      ]
+    }
+  }
+}

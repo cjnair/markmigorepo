@@ -1,0 +1,28 @@
+{
+  "sha256": "fd5c2dacd00e44db24b75be2688bf73138203107df8942b85aba37aeb096d38a",
+  "note": "Recalculated averages, percentages and supplied HDI comparisons. Checked the cheque and the interest flow diagram. Missing comparison data is flagged separately.",
+  "issues": {},
+  "previousSha256": "d5e5138df19aa21a6462771ec9399eab08a0288552ac0a5141a2abd969bd4e2f",
+  "resolved": {
+    "18": [
+      "Source",
+      "The referenced historical HDI table is missing from this item. Add the dated figures or chart so the ranking can be checked."
+    ],
+    "28": [
+      "Source",
+      "The referenced HDI comparison is missing from this item. Add the dated figures or chart so the ranking can be checked."
+    ],
+    "53": [
+      "Explanation",
+      "10.5 years is approximately a decade. Avoid saying it rounds to 10 without specifying precision, as conventional whole-year rounding gives 11."
+    ],
+    "88": [
+      "Source",
+      "The referenced urban credit chart is missing from this item. Add the dated figures or chart so the ranking can be checked."
+    ],
+    "94": [
+      "Source",
+      "The referenced rural credit chart is missing from this item. Add the dated figures or chart so the ranking can be checked."
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-041-QUICK-002",
+  "registryId": 2,
+  "version": 1,
+  "title": "Quick test 02",
+  "subject": "041",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "guest",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-2-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-1-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-b-s-maths-standard-blind-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-1-3-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-5-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-3-1-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-5-1-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-b-5-maths-std-for-vi-candidates-q019",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-4-1-q001",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "0f09a496b6c5d1810b410538ccfc30e4a39b9b1652c7904da5c32166811b9d81"
+}

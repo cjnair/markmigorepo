@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-087-QUICK-009",
+  "registryId": 50,
+  "version": 1,
+  "title": "Quick test 09",
+  "subject": "087",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-087-2025-main-32-3-1-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-3-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-4-1-q031",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-5-1-q033",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-3-2-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2023-main-32-2-2-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2025-main-32-4-1-q007",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-2-1-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-second-board-exam-32-7-1-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-087-2026-main-32-3-1-q021",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "4af7d76acf2d7514dbcb1628a982b05fde3396c5eca15571c250007f4fdde6be"
+}

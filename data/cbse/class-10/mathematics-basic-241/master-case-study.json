@@ -1,0 +1,3911 @@
+[
+  {
+    "id": "cbse-10-241-2026-main-1167-430-b-mathematics-basic-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "word problems",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-1167-430-b-mathematics-basic",
+      "paperCode": "430(B)",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1167_430(B)_Mathematics (Basic).pdf",
+      "questionNumber": 36,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430(B), Q36",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "The best athlete of your school wants to participate in a 300 m. race in a state championship. Presently he can run that distance in 60 seconds but is confident that with each day of practice it will take him 3 seconds less than the previous day. So, first day he will take 60 seconds, 2nd day 57 seconds, third day 54 seconds and so on, to complete the race. He wants to do it in 30 seconds. Based on the above, answer the following questions: (i) Write the first five terms of time and show that it forms an A.P. (ii) How much time he will take on 6th day to complete the race? (iii) (a) On which day he will be able to achieve his target of 30 seconds?\nOR\n(b) If he devotes more time in practice and that may take him 3.2 seconds less than the previous day in completing the race, then on which day he will be able to complete the race in 28 seconds?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-1167-430-b-mathematics-basic-q036-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430(B), Q36, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-main-1167-430-b-mathematics-basic-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/coordinate-geometry",
+    "curriculumGroup": "coordinate-geometry",
+    "topic": "internal section formula",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-1167-430-b-mathematics-basic",
+      "paperCode": "430(B)",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1167_430(B)_Mathematics (Basic).pdf",
+      "questionNumber": 37,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430(B), Q37",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "In the school garden, Arun (A), Babu (B), Chandra (C) and Daya (D) planted flower plants of Sunflower, Rose, Champa and Jasmine respectively at point A(2, 8), B(7, 8), C(9, 3) and D(2, 3) respectively. Based on the above, answer the following questions: (i) Find the distances AB and AD. (ii) Find BC - CD. (iii) (a) If Varun wants to plant his flower plant at a point M such that DM: MC = 3: 2, find the coordinates of M.\nOR\n(b) If N divides the line segment AC in the ratio 2: 3, find the coordinates of N.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-1167-430-b-mathematics-basic-q037-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430(B), Q37, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-main-1167-430-b-mathematics-basic-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/surface-areas-and-volumes",
+    "curriculumGroup": "mensuration",
+    "topic": "volume and capacity",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-1167-430-b-mathematics-basic",
+      "paperCode": "430(B)",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1167_430(B)_Mathematics (Basic).pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430(B), Q38",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "In a coffee shop, coffee is served in two types of cups. One is cylindrical shape with each of diameter 8 cm and height 7 cm and the other hemispherical with each of diameter 14 cm. Based on the above, answer the following questions: (i) What is the outer curved surface area of the cylindrical cup? (ii) What is the inner surface area of the hemispherical cup? (iii) (a) Find the difference of the capacities of the two cups.\nOR\n(b) Find the total volume of coffee in two cylindrical and one hemispherical cup.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-1167-430-b-mathematics-basic-q038-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430(B), Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-main-430-4-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/quadratic-equations",
+    "curriculumGroup": "algebra",
+    "topic": "word problems",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-430-4-1",
+      "paperCode": "430/4/1",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-1_430-4-1 Mathematics (Basic).pdf",
+      "questionNumber": 36,
+      "pages": [
+        19,
+        21
+      ],
+      "ref": "Paper 430/4/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-4-2",
+        "paperCode": "430/4/2",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-2_430-4-2 Mathematics (Basic).pdf",
+        "questionNumber": 37,
+        "pages": [
+          21,
+          23
+        ],
+        "ref": "Paper 430/4/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-4-3",
+        "paperCode": "430/4/3",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-3_430-4-3 Mathematics (Basic).pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/4/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "- - Observe the figure given above. It shows six identical rectangular enclosures made by using fencing wire mesh. These enclosures are used to protect baby animals in a zoo. Dimensions of each enclosure is x feet x y feet. The total length of fencing required is 152 feet and area of each enclosure is 80 square feet. Based on the above, answer the following questions: (i) Write an expression for length of fencing required in terms of x and y. (ii) Write the area of each enclosure in terms of x. (111) (a) Write the above equation in quadratic equation form and thus find the dimensions of each enclosure using factorisation method.\nOR\n• Using above equation in quadratic form, solve the equation and id the dimensions of each enclosure using quadratic formula. 1l",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-430-4-1-q036-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/4/1, Q36, page 19",
+          "page": 19,
+          "role": "prompt"
+        },
+        {
+          "path": "images/written/cbse-10-241-2026-main-430-4-1-q036-02.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/4/1, Q36, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-main-430-4-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/statistics",
+    "curriculumGroup": "statistics-and-probability",
+    "topic": "mode",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-430-4-1",
+      "paperCode": "430/4/1",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-1_430-4-1 Mathematics (Basic).pdf",
+      "questionNumber": 37,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430/4/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-4-2",
+        "paperCode": "430/4/2",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-2_430-4-2 Mathematics (Basic).pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/4/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-4-3",
+        "paperCode": "430/4/3",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-3_430-4-3 Mathematics (Basic).pdf",
+        "questionNumber": 36,
+        "pages": [
+          19,
+          21
+        ],
+        "ref": "Paper 430/4/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "The Air Quality Index ranges from 0 to 500. Higher numbers indicate more pollution and greater health concerns. Mansi recorded the following daily AQI ranges and frequencies for one month. 1–100: 3 days, 101–200: 9, 201–300: 12, 301–400: 4, 401–500: 2. Use the category chart shown. (i) Convert the data to a continuous frequency distribution. (ii) What was the air quality on most days? (iii) Using the table from (i), find (a) the mode OR (b) the median.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-430-4-1-q037-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/4/1, Q37, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "visually-checked",
+    "reviewFlags": [
+      "visual"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-main-430-4-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/surface-areas-and-volumes",
+    "curriculumGroup": "mensuration",
+    "topic": "volume and capacity",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-430-4-1",
+      "paperCode": "430/4/1",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-1_430-4-1 Mathematics (Basic).pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/4/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-4-2",
+        "paperCode": "430/4/2",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-2_430-4-2 Mathematics (Basic).pdf",
+        "questionNumber": 36,
+        "pages": [
+          19,
+          21
+        ],
+        "ref": "Paper 430/4/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-4-3",
+        "paperCode": "430/4/3",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-3_430-4-3 Mathematics (Basic).pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/4/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "'Gilli Danda' is a very popular traditional game of India which is played with two wooden sticks - the larger one is called 'Danda' and smaller one 'Gilli'. 42 cm T4 cm 1.5 7 cm 'Danda' - It is cylindrical in shape with diameter 4 cm and length 42 cm. Gilli - It is cylindrical in middle with identical conical ends of same radius 1.5 cm and length 2.8 cm. The length of cylindrical part is 7 cm. Based on the above, answer the following questions: (i) Find the volume of wood used in making both the conical parts of Gilli. (ii) Find the volume of wood used in making cylindrical part of Gilli. (iii) (a) A cylindrical log of wood of radius 1.5 cm and length 14 cm is used to make Gilli. Find the volume of the wood scrapped.\nOR\nb) Find the total surface area of 'Danda'.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-430-4-1-q038-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/4/1, Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-main-430-5-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/pair-of-linear-equations-in-two-variables",
+    "curriculumGroup": "algebra",
+    "topic": "word problems",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-430-5-1",
+      "paperCode": "430/5/1",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-1_430-5-1 Mathematics (Basic).pdf",
+      "questionNumber": 36,
+      "pages": [
+        19,
+        21
+      ],
+      "ref": "Paper 430/5/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-5-2",
+        "paperCode": "430/5/2",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-2_430-5-2 Mathematics (Basic).pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/5/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-5-3",
+        "paperCode": "430/5/3",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-3_430-5-3 Mathematics (Basic).pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/5/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Seema daily goes to a park to exercise on machines available there. When Seema spent 15 minutes on exercise bicycle and 30 minutes on double cross walker, she received a message of burning 435 calories on her fitness watch. When she spent 30 minutes on exercise bicycle and 40 minutes on double cross walker, she received a message of burning 690 calories. To find the number of calories burned per minute on each machine, answer the following: (i) Represent the above situation in terms of a pair of linear equations in two variables. (ii) Show that the equations have unique solution. (iii) (a) Solve both equations to find the values of the variables using elimination method.\nOR\n(b) Solve both equations to find the values of the variables using substitution method.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-430-5-1-q036-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/5/1, Q36, page 19",
+          "page": 19,
+          "role": "prompt"
+        },
+        {
+          "path": "images/written/cbse-10-241-2026-main-430-5-1-q036-02.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/5/1, Q36, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-main-430-5-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/surface-areas-and-volumes",
+    "curriculumGroup": "mensuration",
+    "topic": "combined solids",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-430-5-1",
+      "paperCode": "430/5/1",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-1_430-5-1 Mathematics (Basic).pdf",
+      "questionNumber": 37,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430/5/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-5-2",
+        "paperCode": "430/5/2",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-2_430-5-2 Mathematics (Basic).pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/5/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-5-3",
+        "paperCode": "430/5/3",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-3_430-5-3 Mathematics (Basic).pdf",
+        "questionNumber": 36,
+        "pages": [
+          19,
+          21
+        ],
+        "ref": "Paper 430/5/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "There are many varieties of mushrooms available in the world. One such mushroom 'Amanita muscaria' has a upper part which is like red cap (hemispherical) and lower part is like white stem (cylinderical). The hemispherical cap's radius = 3 cm and cylindrical stem is 2 cm high with diameter 1.4 cm. Considering mushroom a solid object, answer the following questions: (i) What is the total height of a mushroom? (11) Find the volume of the stem. (iii) (a) Determine the volume of 7 such mushrooms.\nOR\n(b) Find the total surface area of 7 such mushrooms.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-430-5-1-q037-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/5/1, Q37, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-main-430-5-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/circles",
+    "curriculumGroup": "geometry",
+    "topic": "radius and tangent",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-main-430-5-1",
+      "paperCode": "430/5/1",
+      "session": "main",
+      "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-1_430-5-1 Mathematics (Basic).pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/5/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-5-2",
+        "paperCode": "430/5/2",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-2_430-5-2 Mathematics (Basic).pdf",
+        "questionNumber": 36,
+        "pages": [
+          19,
+          21
+        ],
+        "ref": "Paper 430/5/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-main-430-5-3",
+        "paperCode": "430/5/3",
+        "session": "main",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-3_430-5-3 Mathematics (Basic).pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/5/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A P B In a circular museum hall of radius 14 m, some statues are displayed. Statues are kept inside the inner concentric circle of radius 7 m. One such statue lying in sector OAB, is fenced along line segments OA, AP, PB and BO where P is a point on outer circle. Based on above information, answer the following questions: (i) Find mLAOP. (ii) Prove that OAP = ДОВР. (iii) (a) Find the length of fencing required to protect the statue. (Take V3 = 1.73)\nOR\n(b) Find area of quadrilateral OAPB. (Take V3 = 1.73)",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-main-430-5-1-q038-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/5/1, Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-7-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "nth term",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-7-1",
+      "paperCode": "430/7/1",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-1_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 36,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/7/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-7-2",
+        "paperCode": "430/7/2",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-2_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 37,
+        "pages": [
+          25
+        ],
+        "ref": "Paper 430/7/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-7-3",
+        "paperCode": "430/7/3",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-3_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 38,
+        "pages": [
+          27
+        ],
+        "ref": "Paper 430/7/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A foldable ladder has ten steps. In folded position (Position I), the distance between every two consecutive steps is 6 cm, whereas in extended position (Position II) this distance becomes 30 cm. The height of the first step from the ground is 40 cm. When measured, the heights of different steps from the ground, taken in order, form an AP. Based on the above information, answer the following questions: (i) Write the AP when the ladder is standing in Position I. 1 (ii) Write the AP when the ladder is standing in Position II. 1 (iii) (a) Write the total height of the ladder in both the situations. 2\nOR\n(b) What would be the height of the ladder when the ladder is opened till the seventh step only?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-7-1-q036-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/7/1, Q36, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-7-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/surface-areas-and-volumes",
+    "curriculumGroup": "mensuration",
+    "topic": "volume and capacity",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-7-1",
+      "paperCode": "430/7/1",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-1_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 37,
+      "pages": [
+        25
+      ],
+      "ref": "Paper 430/7/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-7-2",
+        "paperCode": "430/7/2",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-2_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 38,
+        "pages": [
+          27
+        ],
+        "ref": "Paper 430/7/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-7-3",
+        "paperCode": "430/7/3",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-3_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 36,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/7/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Tarini bought a glass tumbler which is cylindrical in shape with inner height 21 cm and inner diameter 7 cm. It has a straw of length 24 cm and inner diameter 1 cm. Tarini filled the tumbler with water leaving 1 cm space from the top. Based on the above information, answer the following questions: (i) Find the volume of water filled in the tumbler. 1 (ii) (a) She filled the straw completely 7 times and drank water. Find the volume of water left in the tumbler. 2\nOR\n(b) Find the inner total surface area of the tumbler which is open at the top. 2 (iii) Determine the inner curved surface area of the straw.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-7-1-q037-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/7/1, Q37, page 25",
+          "page": 25,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-7-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/circles",
+    "curriculumGroup": "geometry",
+    "topic": "radius and tangent",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-7-1",
+      "paperCode": "430/7/1",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-1_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 38,
+      "pages": [
+        27
+      ],
+      "ref": "Paper 430/7/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-7-2",
+        "paperCode": "430/7/2",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-2_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 36,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/7/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-7-2-q036-01.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/7/2, Q36, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-7-3",
+        "paperCode": "430/7/3",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-7-3_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 37,
+        "pages": [
+          25
+        ],
+        "ref": "Paper 430/7/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-7-3-q037-01.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/7/3, Q37, page 25",
+            "page": 25,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "F H B The picture given above shows a circular gate fixed in a rectangular frame HACD. Observe the diagram of the same. Four rods are placed evenly along the circumference, intersecting at centre O. The circumference of the circle is 22 feet. Based on the above information, answer the following questions: (i) Find the height of the gate. (ii) Determine m < HOC. (iii) (a) Show that OHAB is a square.\nOR\n(b) Find the area of the iron sheet, required to cover the rectangle HACD.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-7-1-q038-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/7/1, Q38, page 27",
+          "page": 27,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-8-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/polynomials",
+    "curriculumGroup": "algebra",
+    "topic": "zeroes and graphs",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-8-1",
+      "paperCode": "430/8/1",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-1_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 36,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430/8/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-8-2",
+        "paperCode": "430/8/2",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-2_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/8/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-2-q038-01.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/8/2, Q38, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-8-3",
+        "paperCode": "430/8/3",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-3_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 37,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/8/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-3-q037-01.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/8/3, Q37, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A parabolic fountain in a park is designed such that its shape follows the polynomial p(x) = -12 + 6x - 5, where p(x) is the height (in metres) above ground level at a horizontal distance x metre from the origin. Based on the above, answer the following questions: (i) What are the zeroes of p(x)? (i) What is the height of the fountain at a horizontal distance of 2 metres from origin? (iii) (a) If q(x) is a reflection of p(x), that is q(x) = -p(x), write its value as polynomial and draw its figure.\nOR\n(1) (1) (2) (b) At what horizontal distance from the origin does water hit the ground? (2)",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-1-q036-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/8/1, Q36, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-8-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/surface-areas-and-volumes",
+    "curriculumGroup": "mensuration",
+    "topic": "volume and capacity",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-8-1",
+      "paperCode": "430/8/1",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-1_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 37,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/8/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-8-2",
+        "paperCode": "430/8/2",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-2_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 36,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/8/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-2-q036-01.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/8/2, Q36, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-8-3",
+        "paperCode": "430/8/3",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-3_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/8/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-3-q038-01.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/8/3, Q38, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "stores medicine capsules shaped like cylinders with 37. A hospital hemispherical ends. Each capsule has length of the cylindrical part of 10 mm and a diameter of 5 mm. 10mm Based on the above, answer the following questions: (i) Find the total surface area of one capsule. (1) (ii) What is the capacity of the capsule? (1) (iii) (a) If the capsule is filled with medicine, which costs $ 0.05/mm?, calculate the cost of medicine per capsule. (2)\nOR\n(b) How much extra medicine (in volume) can be stored in the capsule, if the capsule length is doubled? (2)",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-1-q037-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/8/1, Q37, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-8-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/probability",
+    "curriculumGroup": "statistics-and-probability",
+    "topic": "favourable outcomes",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-8-1",
+      "paperCode": "430/8/1",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-1_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/8/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-8-2",
+        "paperCode": "430/8/2",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-2_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21,
+          23
+        ],
+        "ref": "Paper 430/8/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-2-q037-01.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/8/2, Q37, page 21",
+            "page": 21,
+            "role": "prompt"
+          },
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-2-q037-02.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/8/2, Q37, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2026,
+        "paperId": "cbse-10-241-2026-second-board-exam-430-8-3",
+        "paperCode": "430/8/3",
+        "session": "second-board-exam",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-8-3_Maths Basic_E2_10_2026.pdf",
+        "questionNumber": 36,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/8/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-3-q036-01.webp",
+            "alt": "Mathematics Basic 2026, Paper 430/8/3, Q36, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A school conducted a lucky draw during its annual function. The draw box contained 100 chits, each with a unique number from 1 to 100. The distribution of the chits is as follows: 30 chits had red markings. 20 chits were having numbers which are multiples of 5. 15 chits had both red markings and numbers which are multiples of 5. The rest were plain having no marking and no number. - One chit is drawn at random from the box. Based on the above, answer the following questions: (i) What are the total number of outcomes? (1) (ii) What is the probability that the chit drawn has a red marking only? (1) What is the probability that the chit has a multiple of 5 but no (iii) (a) red marking? (2)\nOR\n(b) What is the probability that the chit drawn is neither of red marking nor a multiple of 5? (2) - ---- -------",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-8-1-q038-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430/8/1, Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "word problems",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026",
+      "paperCode": "430(B)",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-B_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 36,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430(B), Q36",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Yogesh started saving money for his new project. He started saving 200 in the first month, 250 in the second month, 300 in the third month and so on. He continues to save in this manner for quite some time. Based on the above information, answer the following questions: (i) Show that the pattern of savings followed by him forms an AP. 1 (ii) In which month would he save 1,000? 1 (iii) (a) Determine the total amount saved in the first 20 months. 2\nOR\n(iii) (b) How many months will he take to save a total amount of 21,450?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q036-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430(B), Q36, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/coordinate-geometry",
+    "curriculumGroup": "coordinate-geometry",
+    "topic": "distance formula",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026",
+      "paperCode": "430(B)",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-B_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 37,
+      "pages": [
+        21,
+        23
+      ],
+      "ref": "Paper 430(B), Q37",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "By drawing two mutually perpendicular lines on a plane, we can mark the position of any point on the plane. The horizontal direction is commonly called the x-axis and the vertical direction is commonly called the y-axis. Read the following passage and answer the questions that follow, using the above information: In a classroom, four students Aneesh, Bijender, Chaman and Dinesh are sitting at A(1, 6), B(4, 9), C(7, 6) and D(4, 3), respectively. Then a new student Ravi joins the class. Based on the above information, answer the following questions: (i) Find the distances AC and BD. 1 (ii) Find the mid-points of AC and BD. 1 (iii) (a) Show that ABCD forms a square. 2\nOR\n(iii) (b) If Ravi wants to sit in the middle of the four students, find the position of Ravi and justify your answer.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q037-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430(B), Q37, page 21",
+          "page": 21,
+          "role": "prompt"
+        },
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q037-02.webp",
+          "alt": "Mathematics Basic 2026, Paper 430(B), Q37, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/probability",
+    "curriculumGroup": "statistics-and-probability",
+    "topic": "favourable outcomes",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2026,
+      "paperId": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026",
+      "paperCode": "430(B)",
+      "session": "second-board-exam",
+      "sourcePdf": "2026/Second Board Exam/Mathematics Basic/430-B_Maths Basic_E2_10_2026.pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430(B), Q38",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Sunil goes to a store to purchase juice cartons for his house, as some guests are expected to come. The store has 8 cartons of mango juice, 5 cartons of litchi juice, 3 cartons of apple juice and 2 cartons of banana juice. Each carton contains 5 tetrapacks of the juice. Based on the above information, answer the following questions: (i) If Sunil chooses a carton at random, what is the probability of getting a carton of mango juice? 1 (ii) What is the probability of selecting a carton which is not of apple juice? 1 (iii) (a) Sunil buys 2 cartons of mango juice and 1 carton each of litchi, apple and banana juice. He opens them and places all tetrapacks on a table after mixing the packs. Find the probability of selecting a tetrapack of litchi juice or banana juice at random, by a guest. 2\nOR\n(iii) (b) Find the probability of selecting a tetrapack of apple juice or banana juice at random, by a guest.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q038-01.webp",
+          "alt": "Mathematics Basic 2026, Paper 430(B), Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/coordinate-geometry",
+    "curriculumGroup": "coordinate-geometry",
+    "topic": "distance formula",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind",
+      "paperCode": "430(B)/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Mathematics Basic/430(B)-S Maths Basic Blind.pdf",
+      "questionNumber": 36,
+      "pages": [
+        17
+      ],
+      "ref": "Paper 430(B)/S, Q36",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A park is designed in the form of a circle with centre O. There is a fountain at the centre of the park and the entry gate is at point A on the boundary of the park. Let the coordinates of centre O be (2a - 1, 7) and the coordinates of point A be (- 3, - 1). Based on the above information, answer the following questions: (i) If a = 1, determine the radius of the circular park. (ii) If the centre of park is on y-axis, then find the value of 'a'. (iii) (a) If the radius of the circular park is 10 units, then find the possible values of'a'.\nOR\n(iii) (b) If B is another point on the boundary of the park such that OB 1 OA, and the radius of the circular park is 10 units, then determine the length of the chord AB.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430(B)/S, Q36, page 17",
+          "page": 17,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/some-applications-of-trigonometry",
+    "curriculumGroup": "trigonometry",
+    "topic": "depression",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind",
+      "paperCode": "430(B)/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Mathematics Basic/430(B)-S Maths Basic Blind.pdf",
+      "questionNumber": 37,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 430(B)/S, Q37",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "An observer from the top of a 30 m tall lighthouse observes a ship at an angle of depression 30° coming towards the base of the lighthouse along a straight line joining the ship and the base of the lighthouse. The angle of depression changes to 45° after 10 seconds. Based on the above information, answer the following questions: (i) Determine the distance of the ship from the base of the lighthouse, when the angle of depression is 30°. (ii) Determine the distance of the ship from the base, after 10 seconds from the initial position. (iii) (a) Find the distance between the two positions of the ship between 30° and 45°.\nOR\n(iii) (b) Find the speed of the ship between its two positions.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430(B)/S, Q37, page 19",
+          "page": 19,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "word problems",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-compartment-430-b-s-maths-basic-blind",
+      "paperCode": "430(B)/S",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Mathematics Basic/430(B)-S Maths Basic Blind.pdf",
+      "questionNumber": 38,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 430(B)/S, Q38",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A long passenger train has 72 passengers in the first coach, 68 passengers in the second coach, 64 passengers in the third coach and so on. Based on the above information, answer the following questions: (i) If the number of passengers in the successive coaches form an AP, then find the first term and the common difference of the AP. 1 (ii) In which coach is the number of passengers 56? 1 (iii) (a) How many passengers are there in total, in the first 10 coaches? 2\nOR\n(iii) (b) How many passengers are there in the 10th coach?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-compartment-430-b-s-maths-basic-blind-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430(B)/S, Q38, page 19",
+          "page": 19,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-compartment-430-s-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/real-numbers",
+    "curriculumGroup": "number-systems",
+    "topic": "prime factorisation",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-compartment-430-s-1",
+      "paperCode": "430/S/1",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-1Math Basic.pdf",
+      "questionNumber": 36,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 430/S/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-compartment-430-s-2",
+        "paperCode": "430/S/2",
+        "session": "compartment",
+        "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-2Math Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/S/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-compartment-430-s-3",
+        "paperCode": "430/S/3",
+        "session": "compartment",
+        "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-3Math Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/S/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A Mathematics exhibition is being conducted in your school and one of your friends is making a model of a ‘factor tree’. He has some difficulty and asks for your help in completing a quiz for the audience. Observe the following ‘factor tree’ and answer the following questions: (i) What is the value of a? 1 (ii) (a) What is the value of b? 2\nOR\n(b) What is the value of c? 2 (iii) Write the prime factorisation of 24115.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-compartment-430-s-1-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/S/1, Q36, page 19",
+          "page": 19,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-compartment-430-s-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "sum of n terms",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-compartment-430-s-1",
+      "paperCode": "430/S/1",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-1Math Basic.pdf",
+      "questionNumber": 37,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430/S/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-compartment-430-s-2",
+        "paperCode": "430/S/2",
+        "session": "compartment",
+        "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-2Math Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          19
+        ],
+        "ref": "Paper 430/S/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-compartment-430-s-3",
+        "paperCode": "430/S/3",
+        "session": "compartment",
+        "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-3Math Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/S/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "In a charming village, there is a street called ‘Maplewood Avenue’, where the houses are numbered from 1 to 49. A community group has decided to undertake a green renovation project, aiming to install solar panels on the houses. They have a few questions before they begin the project. (i) How many houses are there on ‘Maplewood Avenue’? 1 (ii) The house numbers follow an Arithmetic Progression. What is the first term of the A.P. and the common difference? 1 (iii) (a) If the group wanted to calculate the sum of all house numbers from 1 to 49, how much would that be? 2\nOR\n(b) What is the sum of the house numbers between 15 and 30?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-compartment-430-s-1-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/S/1, Q37, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-compartment-430-s-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/probability",
+    "curriculumGroup": "statistics-and-probability",
+    "topic": "favourable outcomes",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-compartment-430-s-1",
+      "paperCode": "430/S/1",
+      "session": "compartment",
+      "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-1Math Basic.pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/S/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-compartment-430-s-2",
+        "paperCode": "430/S/2",
+        "session": "compartment",
+        "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-2Math Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/S/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-compartment-430-s-3",
+        "paperCode": "430/S/3",
+        "session": "compartment",
+        "sourcePdf": "2025/Compartment/Mathematics Basic/430-S-3Math Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          19
+        ],
+        "ref": "Paper 430/S/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Aarav and Ashima are brother and sister and on Ashima’s birthday, Aarav gifts her a bag filled with 8 red toffees, 10 green toffees and 6 blue toffees. Ashima decides to randomly draw a toffee from the bag. She wants to find the chances of picking a toffee of specific colour and asks the following questions: (i) What is the probability of getting a green toffee? 1 (ii) What is the probability of getting a blue toffee? 1 (iii) (a) What is the probability of getting a non-red toffee? 2\nOR\n(b) What is the probability of getting a red or a green toffee?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-compartment-430-s-1-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/S/1, Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-1-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/some-applications-of-trigonometry",
+    "curriculumGroup": "trigonometry",
+    "topic": "heights and distances",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-1-1",
+      "paperCode": "430/1/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-1-1_Mathematics Basic.pdf",
+      "questionNumber": 36,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/1/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-1-2",
+        "paperCode": "430/1/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-1-2_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          27
+        ],
+        "ref": "Paper 430/1/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-2-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/2, Q38, page 27",
+            "page": 27,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-1-3",
+        "paperCode": "430/1/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-1-3_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          23,
+          25
+        ],
+        "ref": "Paper 430/1/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-3-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/3, Q37, page 23",
+            "page": 23,
+            "role": "prompt"
+          },
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-3-q037-02.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/3, Q37, page 25",
+            "page": 25,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "An injured bird was found on the roof of a building. The building is 15 m high. A fireman was called to rescue the bird. The fireman used an adjustable ladder to reach the roof. He placed the ladder in such a way that the ladder makes an angle of 60° with the ground in order to reach the roof. Based on the above information, answer the following questions: (i) (ii) Find the length of the ladder used by the fireman to reach the roof. Find the distance of the point on the ground at which the ladder was fixed from the bottom of the building. (iii) In order to avoid skidding, the fireman placed the ladder in such a way that the bottom of the ladder touches the base of the wall which is opposite to the building, making an angle of 30° with the ground. (a) Draw a neat diagram to represent the above situation and hence find the width of the road between the building and the wall. (b)\nOR\nFind the length of the ladder used by the fireman in this case.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-1-1-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/1/1, Q36, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-1-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "sum of n terms",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-1-1",
+      "paperCode": "430/1/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-1-1_Mathematics Basic.pdf",
+      "questionNumber": 37,
+      "pages": [
+        25
+      ],
+      "ref": "Paper 430/1/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-1-2",
+        "paperCode": "430/1/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-1-2_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/1/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-2-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/2, Q36, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-1-3",
+        "paperCode": "430/1/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-1-3_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          25,
+          27
+        ],
+        "ref": "Paper 430/1/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-3-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/3, Q38, page 25",
+            "page": 25,
+            "role": "prompt"
+          },
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-3-q038-02.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/3, Q38, page 27",
+            "page": 27,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "In a garden, saplings of rose flowers were planted at equal intervals to form a spiral pattern. The spiral is made up of successive semicircles, with centres alternatively at A and B, starting with centre at A, of radii 50 ст, 100 ст, 150 ст,..... as shown in the figure given below. Spiral 1 has 10 flowers, Spiral 2 has 20 flowers, Spiral 3 has 30 flowers and so on. A B Based on the above information, answer the following questions: (i) What is the radius of the 13th spiral? (ii) If the radius of the nth spiral is 500 cm, find the value of n. (iii) (a) Find the total number of saplings till the 11th spiral.\nOR\n(b) Till which spiral, will there be a total of 450 saplings?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-1-1-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/1/1, Q37, page 25",
+          "page": 25,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-1-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/coordinate-geometry",
+    "curriculumGroup": "coordinate-geometry",
+    "topic": "internal section formula",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-1-1",
+      "paperCode": "430/1/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-1-1_Mathematics Basic.pdf",
+      "questionNumber": 38,
+      "pages": [
+        27
+      ],
+      "ref": "Paper 430/1/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-1-2",
+        "paperCode": "430/1/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-1-2_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          25
+        ],
+        "ref": "Paper 430/1/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-2-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/2, Q37, page 25",
+            "page": 25,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-1-3",
+        "paperCode": "430/1/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-1-3_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          21,
+          23
+        ],
+        "ref": "Paper 430/1/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-3-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/3, Q36, page 21",
+            "page": 21,
+            "role": "prompt"
+          },
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-1-3-q036-02.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/1/3, Q36, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "In a society, there is a circular park having two gates. The gates are placed at points A(10, 20) and B(50, 50), as shown in the figure below. Two fountains are installed at points P and Q on AB such that AP = PQ= QB. B Q P A Based on the above information, answer the following questions: (i) (ii) (iii) Find the coordinates of the centre C. Find the radius of the circular park. (a) Find the coordinates of the point P.\nOR\n(b) Find the distance of the fountain at Q from gate A.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-1-1-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/1/1, Q38, page 27",
+          "page": 27,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-2-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/some-applications-of-trigonometry",
+    "curriculumGroup": "trigonometry",
+    "topic": "elevation",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-2-1",
+      "paperCode": "430/2/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-2-1_Mathematics Basic.pdf",
+      "questionNumber": 36,
+      "pages": [
+        19
+      ],
+      "ref": "Paper 430/2/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-2-2",
+        "paperCode": "430/2/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-2-2_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/2/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-2-2-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/2/2, Q38, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-2-3",
+        "paperCode": "430/2/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-2-3_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/2/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-2-3-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/2/3, Q37, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "On Makar Sankranti Reena flies a kite 60 m above the ground with the string inclined at 30° to the ground. Ravi flies a kite from a 10 m high rooftop, also 60 m above ground, with the same string length. The angle of elevation of Ravi’s kite from the rooftop is θ. (i) Find Reena’s string length. (ii) Find sin θ. (iii) (a) If θ changes to 60° without changing the string length, find the height of Ravi’s kite above ground. Use √3 = 1.7. OR (b) What would the height above ground be if the string made an angle of 30° with the ground and the length did not change?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-2-1-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/2/1, Q36, page 19",
+          "page": 19,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "visually-checked",
+    "reviewFlags": [],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-2-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "word problems",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-2-1",
+      "paperCode": "430/2/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-2-1_Mathematics Basic.pdf",
+      "questionNumber": 37,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430/2/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-2-2",
+        "paperCode": "430/2/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-2-2_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          19
+        ],
+        "ref": "Paper 430/2/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-2-3",
+        "paperCode": "430/2/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-2-3_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/2/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A woman borrowed 10,00,000 from her friend and promised to return the borrowed money in monthly instalments beginning from the next month. After one month, she returned 10,000, the next month she returned 15,000, the third month she returned 20,000 and so on, thereby increasing the monthly instalment uniformly. Based on the above information, answer the following questions: (i) Find the amount of instalment paid in the tenth month. 1 (ii) In which instalment did she pay 40,000? 1 (iii) (a) If she returned 11,50,000 in all, how many instalments did she pay? 2\nOR\n(b) By which instalment has she returned a total amount of 3,25,000?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-2-1-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/2/1, Q37, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation",
+      "symbols"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-2-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/coordinate-geometry",
+    "curriculumGroup": "coordinate-geometry",
+    "topic": "midpoint",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-2-1",
+      "paperCode": "430/2/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-2-1_Mathematics Basic.pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/2/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-2-2",
+        "paperCode": "430/2/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-2-2_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/2/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-2-3",
+        "paperCode": "430/2/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-2-3_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          19
+        ],
+        "ref": "Paper 430/2/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A field is in the form of a rectangle. The coordinates of the rectangular field ABCD are A(10, 10), B(40, 10), C(40, 50) and D(x, y). Anil and Anita, two friends decided to have a race. Anita started from point A and moved to point E along the diagonal AC, where E is the point of intersection of both the diagonals of ABCD. From point E, she moved to point B along the other diagonal DB and then moved back to point A along BA. While Anil started from point C and ran to point A via D along the boundary of the field. D (X, Y) C (40,50) E A (10, 10) В (40,10) Based on the above information, answer the following questions: (i) Find the coordinates of point E. (ii) Find the distance between the points B and C. (іїї) (a) Find the coordinates of point D and the distance BD.\nOR\n(b) Find the total distance travelled by Anita.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-2-1-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/2/1, Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-3-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "word problems",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-3-1",
+      "paperCode": "430/3/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-3-1_Mathematics Basic.pdf",
+      "questionNumber": 36,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/3/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-3-2",
+        "paperCode": "430/3/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-3-2_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          27
+        ],
+        "ref": "Paper 430/3/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-3-3",
+        "paperCode": "430/3/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-3-3_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          25
+        ],
+        "ref": "Paper 430/3/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question"
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "In a society, a yoga instructor was hired to train the people of the society to live a healthy lifestyle. Yoga sessions were held daily from 5 p.m. to 7 p.m. in the society park. On day one, 5 people joined the yoga session, on day two, 3 more people joined, on day three, another 3 people joined and in this manner every next day, 3 more people kept on joining. Based on the given information, answer the following questions: (i) On which day did 59 people join the yoga session? 1 (ii) How many people joined the yoga session on the 31st day? 1 (iii) (a) The yoga instructor was paid 100 for each person attending the yoga session. On which day would he earn 5,000? 2\nOR\n(b) What was the total amount earned by the yoga instructor in 16 days?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-3-1-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/3/1, Q36, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-3-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/some-applications-of-trigonometry",
+    "curriculumGroup": "trigonometry",
+    "topic": "depression",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-3-1",
+      "paperCode": "430/3/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-3-1_Mathematics Basic.pdf",
+      "questionNumber": 37,
+      "pages": [
+        25
+      ],
+      "ref": "Paper 430/3/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-3-2",
+        "paperCode": "430/3/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-3-2_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/3/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-3-2-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/3/2, Q36, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-3-3",
+        "paperCode": "430/3/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-3-3_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          27
+        ],
+        "ref": "Paper 430/3/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-3-3-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/3/3, Q38, page 27",
+            "page": 27,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Two motorboats A and B are waiting at the opposite banks of a river in order to reach the opposite side. From a point P on the bridge, 20 m above the river, the angles of depression of the boats are 30° and 45° respectively, as shown in the figure given below. Both the boats leave at the same time at the speed of 10m/s and 5 m/s, respectively P 30°k 20 ml 159 A D B Based on the above information, answer the following questions: (i) (ii) (iiii) Find the distance travelled by boat A to reach point D in the river, vertically below the point P. (Use V3 =1-73) What is the width of the river? (a) Which boat will reach point D first, and how much earlier, than the other boat?\nOR\n(b) What is the distance between the two boats after 3 seconds?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-3-1-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/3/1, Q37, page 25",
+          "page": 25,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-3-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/coordinate-geometry",
+    "curriculumGroup": "coordinate-geometry",
+    "topic": "internal section formula",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-3-1",
+      "paperCode": "430/3/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-3-1_Mathematics Basic.pdf",
+      "questionNumber": 38,
+      "pages": [
+        27
+      ],
+      "ref": "Paper 430/3/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-3-2",
+        "paperCode": "430/3/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-3-2_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          25
+        ],
+        "ref": "Paper 430/3/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-3-2-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/3/2, Q37, page 25",
+            "page": 25,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-3-3",
+        "paperCode": "430/3/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-3-3_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/3/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-3-3-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/3/3, Q36, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Aman wishes to plant saplings along the boundary of a semicircular park. There is a borewell at centre O on diameter AB, with A(2, 3) and B(22, 3) as shown. (i) Find the coordinates of O. (ii) Find the radius. (iii) (a) One sapling is at C(12, y) as shown. Find the coordinates of C. OR (b) One sapling is at P on AB such that PA = PB/3. Find the coordinates of P.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-3-1-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/3/1, Q38, page 27",
+          "page": 27,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "visually-checked",
+    "reviewFlags": [],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-4-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/pair-of-linear-equations-in-two-variables",
+    "curriculumGroup": "algebra",
+    "topic": "word problems",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-4-1",
+      "paperCode": "430/4/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-4-1_Mathematics Basic.pdf",
+      "questionNumber": 36,
+      "pages": [
+        13
+      ],
+      "ref": "Paper 430/4/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-4-2",
+        "paperCode": "430/4/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-4-2_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          15
+        ],
+        "ref": "Paper 430/4/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-4-2-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/4/2, Q38, page 15",
+            "page": 15,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-4-3",
+        "paperCode": "430/4/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-4-3_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          15
+        ],
+        "ref": "Paper 430/4/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-4-3-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/4/3, Q38, page 15",
+            "page": 15,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A telecommunication company came up with two plans- plan A and plan B for its customers. The plans are represented by linear equations where 't' represents the time (in minutes) bought and 'C' represents the cost. The equations are: Plan A: 3C = 20t Plan B: 3C = 10t + 300 Based on above information, answer the following questions: (i) If you purchase plan B, how much initial amount you have to pay? (ii) Charu purchased plan A. How many minutes she bought for & 250? (iii) (a) At how many minutes, do both the plans charge the same amount? What is that amount?\nOR\n(iii) (b) Which plan is better if you want to buy 60 minutes? Give reason for your answer.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-4-1-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/4/1, Q36, page 13",
+          "page": 13,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-4-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/surface-areas-and-volumes",
+    "curriculumGroup": "mensuration",
+    "topic": "exposed area",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-4-1",
+      "paperCode": "430/4/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-4-1_Mathematics Basic.pdf",
+      "questionNumber": 37,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 430/4/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-4-2",
+        "paperCode": "430/4/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-4-2_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          15
+        ],
+        "ref": "Paper 430/4/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-4-2-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/4/2, Q37, page 15",
+            "page": 15,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-4-3",
+        "paperCode": "430/4/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-4-3_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          13
+        ],
+        "ref": "Paper 430/4/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-4-3-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/4/3, Q36, page 13",
+            "page": 13,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Playing in a ball pool is good entertainment for kids. Suhana bought 600 new balls of diameter 7 cm to fill in the pool for her kids. The cuboidal box containing 600 balls has dimensions 42 cm x 91 cm × 50 cm (1x b xh). Based on above information, answer the following questions: (i) Find the volume of one ball. (ii) 10 balls are painted with neon colours. Determine the area of painted surface. 1 (iii) (a) Find the volume of empty space in the box. 2\nOR\n(iii) (b) The lowermost layer of the balls covers the base of the box edge to edge when balls are placed evenly adjacent to each other. (A) How much area is covered by one ball? (B) How many balls 2 are there in lowermost layer?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-4-1-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/4/1, Q37, page 15",
+          "page": 15,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-4-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/introduction-to-trigonometry",
+    "curriculumGroup": "trigonometry",
+    "topic": "ratios",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-4-1",
+      "paperCode": "430/4/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-4-1_Mathematics Basic.pdf",
+      "questionNumber": 38,
+      "pages": [
+        15
+      ],
+      "ref": "Paper 430/4/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-4-2",
+        "paperCode": "430/4/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-4-2_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          13
+        ],
+        "ref": "Paper 430/4/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-4-2-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/4/2, Q36, page 13",
+            "page": 13,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-4-3",
+        "paperCode": "430/4/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-4-3_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          15
+        ],
+        "ref": "Paper 430/4/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-4-3-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/4/3, Q37, page 15",
+            "page": 15,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Rahim and Nadeem are two friends whose plots are adjacent to each other. Rahim's son made a drawing of the plots with necessary details. It is decided that Rahim will fence the triangular plot ABC and Nadeem will fence along the sides AF, FE and BE. Observe the diagram carefully and answer the following questions: (Use V2 = 1.41 and V3 = 1.73) (1) Find length BC. (ii) Find length AG. (iii) (a) Calculate perimeter of AABC. 45° 53.58m\nOR\n(iii) (b) Calculate length of (AF + FE + EB). 38m F 60° - 40m— 53m DH H 40m 459 B 30°% BH = 40m E HD = 10m DG = 40m GF = 38m FE = 53m AF = 53.58m",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-4-1-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/4/1, Q38, page 15",
+          "page": 15,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-5-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/circles",
+    "curriculumGroup": "geometry",
+    "topic": "radius and tangent",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-5-1",
+      "paperCode": "430/5/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-5-1_Mathematics Basic.pdf",
+      "questionNumber": 36,
+      "pages": [
+        19,
+        21
+      ],
+      "ref": "Paper 430/5/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-5-2",
+        "paperCode": "430/5/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-5-2_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/5/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-5-2-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/5/2, Q37, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-5-3",
+        "paperCode": "430/5/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-5-3_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/5/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-5-3-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/5/3, Q38, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "E B 30' In a Fine Arts class, students were asked to design triangular tiles in geometric pattern. Neelima made a circular design inside an equilateral triangle ABC. The radius of the circle is 4 cm. Observe the diagram and answer the following questions: (1) Determine the length OB. (ii) Is DE || CA? Give reason for your answer. (iii) (a) Write all angles of quadrilateral OEBD and show that it is a cyclic quadrilateral.\nOR\n(iii) (b) Find the perimeter of AABC. (Use V3 = 1.73)",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-5-1-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/5/1, Q36, page 19",
+          "page": 19,
+          "role": "prompt"
+        },
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-5-1-q036-02.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/5/1, Q36, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-5-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/areas-related-to-circles",
+    "curriculumGroup": "mensuration",
+    "topic": "sectors",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-5-1",
+      "paperCode": "430/5/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-5-1_Mathematics Basic.pdf",
+      "questionNumber": 37,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430/5/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-5-2",
+        "paperCode": "430/5/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-5-2_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/5/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-5-2-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/5/2, Q38, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-5-3",
+        "paperCode": "430/5/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-5-3_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          19,
+          21
+        ],
+        "ref": "Paper 430/5/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-5-3-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/5/3, Q36, page 19",
+            "page": 19,
+            "role": "prompt"
+          },
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-5-3-q036-02.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/5/3, Q36, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "C 30° 30° D R Q P B A A farmer has put up a decorative windmill in his farm in which there are eight blades of equal width and equally placed in a circular arrangement. A circular wire goes through them. The diagram shows two blades OAB and OPQ in a quarter circle with centre O. LAOB = <POQ = 30°, OA = 28 cm, OC = 21 cm. O is the centre of both the circles. (i) Determine the measure of ZBOP. (ii) Find length of arc CD. (iii) (a) Find the area of region CABD.\nOR\n(iii) (b) Find perimeter of region CABD.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-5-1-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/5/1, Q37, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-5-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/arithmetic-progressions",
+    "curriculumGroup": "algebra",
+    "topic": "nth term",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-5-1",
+      "paperCode": "430/5/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-5-1_Mathematics Basic.pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/5/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-5-2",
+        "paperCode": "430/5/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-5-2_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          19,
+          21
+        ],
+        "ref": "Paper 430/5/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-5-2-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/5/2, Q36, page 19",
+            "page": 19,
+            "role": "prompt"
+          },
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-5-2-q036-02.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/5/2, Q36, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-5-3",
+        "paperCode": "430/5/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-5-3_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/5/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-5-3-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/5/3, Q37, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A tent house owner provides furniture on rent. He stacks chairs in his shop to save space. {10 cm h4 44 cm h3 xxxxx h1 h2 In the diagram, the height of seat of chair from ground is represented by hy, hz, bz,..... The height of first seat is 11 cm from ground level and gap between every two seats is 10 cm. 1 (i) Write the values of hy, h2, hz, hy and hy in this order only. (ii) Show that the above values form an A.P. Write its first term and common difference. 1 (iii) (a) If chairs can be stacked up to the maximum height of 160 cm, then find the maximum number of chairs in a stack. 2\nOR\n(iii) (b) Is it possible to stack 15 chairs if maximum height of the stack can not be more than 180 cm? Justify your answer.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-5-1-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/5/1, Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-6-1-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/triangles",
+    "curriculumGroup": "geometry",
+    "topic": "basic proportionality theorem",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-6-1",
+      "paperCode": "430/6/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-6-1_Mathematics Basic.pdf",
+      "questionNumber": 36,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430/6/1, Q36",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-6-2",
+        "paperCode": "430/6/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-6-2_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21,
+          23
+        ],
+        "ref": "Paper 430/6/2, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-6-2-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/6/2, Q37, page 21",
+            "page": 21,
+            "role": "prompt"
+          },
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-6-2-q037-02.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/6/2, Q37, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-6-3",
+        "paperCode": "430/6/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-6-3_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          19,
+          21
+        ],
+        "ref": "Paper 430/6/3, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-6-3-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/6/3, Q36, page 19",
+            "page": 19,
+            "role": "prompt"
+          },
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-6-3-q036-02.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/6/3, Q36, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "S R P B A triangular window of a building is shown above. Its diagram represents a AABC with ZA = 90° and AB = AC. Points P and R trisect AB and PQ|I RS || AC. Based on the above, answer the following questions: (i) Show that ABPQ ~ ABAC. (i) Prove that PR= 3AC (iii) (a) If AB = 3 m, find length BQ and BS. Verify that BQ = 2 BS.\nOR\n(i) (b) Provethal BRE+RS= +RS=11 - BC2",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-6-1-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/6/1, Q36, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-6-1-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/surface-areas-and-volumes",
+    "curriculumGroup": "mensuration",
+    "topic": "exposed area",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-6-1",
+      "paperCode": "430/6/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-6-1_Mathematics Basic.pdf",
+      "questionNumber": 37,
+      "pages": [
+        21,
+        23
+      ],
+      "ref": "Paper 430/6/1, Q37",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-6-2",
+        "paperCode": "430/6/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-6-2_Mathematics Basic.pdf",
+        "questionNumber": 36,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/6/2, Q36",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-6-2-q036-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/6/2, Q36, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-6-3",
+        "paperCode": "430/6/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-6-3_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/6/3, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-6-3-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/6/3, Q38, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A hemispherical bowl is packed in a cuboidal box. The bowl just fits in the box. Inner radius of the bowl is 10 cm. Outer radius of the bowl is 10.5 cm. Based on the above, answer the following questions: (1) Find the dimensions of the cuboidal box. (ii) Find the total outer surface area of the box. (iii) (a) Find the difference between the capacity of the bowl and the volume of the box. (use a = 3.14)\nOR\n(iii) (b) The inner surface of the bowl and the thickness is to be painted. Find the area to be painted.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-6-1-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/6/1, Q37, page 21",
+          "page": 21,
+          "role": "prompt"
+        },
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-6-1-q037-02.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/6/1, Q37, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-6-1-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/coordinate-geometry",
+    "curriculumGroup": "coordinate-geometry",
+    "topic": "distance formula",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-6-1",
+      "paperCode": "430/6/1",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430-6-1_Mathematics Basic.pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430/6/1, Q38",
+      "adapted": false
+    },
+    "additionalSources": [
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-6-2",
+        "paperCode": "430/6/2",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-6-2_Mathematics Basic.pdf",
+        "questionNumber": 38,
+        "pages": [
+          23
+        ],
+        "ref": "Paper 430/6/2, Q38",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-6-2-q038-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/6/2, Q38, page 23",
+            "page": 23,
+            "role": "prompt"
+          }
+        ]
+      },
+      {
+        "kind": "cbse-past-paper",
+        "year": 2025,
+        "paperId": "cbse-10-241-2025-main-430-6-3",
+        "paperCode": "430/6/3",
+        "session": "main",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-6-3_Mathematics Basic.pdf",
+        "questionNumber": 37,
+        "pages": [
+          21
+        ],
+        "ref": "Paper 430/6/3, Q37",
+        "adapted": false,
+        "appliesTo": "whole-question",
+        "sourceImages": [
+          {
+            "path": "images/written/cbse-10-241-2025-main-430-6-3-q037-01.webp",
+            "alt": "Mathematics Basic 2025, Paper 430/6/3, Q37, page 21",
+            "page": 21,
+            "role": "prompt"
+          }
+        ]
+      }
+    ],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Gurveer and Arushi built a robot that can paint a path as it moves on a graph paper. Some co-ordinate of points are marked on it. It starts from (0, 0), moves to the points listed in order (in straight lines) and ends at (0, 0). S (-6,6) P (8, 6) R Q (12,2) + x' y' Arushi entered the points P(8, 6), Q(12, 2) and S(- 6, 6) in order. The path drawn by robot is shown in the figure. Based on the above, answer the following questions: (1) Determine the distance OP. (ii) QS is represented by equation 2x + 9y = 42. Find the co-ordinates of the point where it intersects y - axis. (iii) (a) Point R(4.8, y) divides the line segment OP in a certain ratio, find the ratio. Hence, find the value of y.\nOR\n(i) (b) Using distance formula, show that of +2 -",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-6-1-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430/6/1, Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "visual",
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q036",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/some-applications-of-trigonometry",
+    "curriculumGroup": "trigonometry",
+    "topic": "heights and distances",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates",
+      "paperCode": "430(B)",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430 B_Maths Basic for Visually Impaired candiddates.pdf",
+      "questionNumber": 36,
+      "pages": [
+        21
+      ],
+      "ref": "Paper 430(B), Q36",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Raghu is trying to find the height of a tower near his house, using the properties of similar triangles. The height of Raghu's house is 12 m. When Raghu's house casts a shadow 6 m long on the ground, the tower casts a shadow 40 m long on the ground. At the same time, the house of his friend Ramesh casts 12 m long shadow on the ground. Based on the above information, answer the following: (i) What is the height of the tower? (ii) What is the height of Ramesh's house? (iii) (a) When the tower casts a shadow of 60 m long, what will be the length of shadow of Ramesh's house?\nOR\n(iii) (b) When the tower casts a shadow of 48 m long, what will be the length of shadow of Raghu's house?",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q036-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430(B), Q36, page 21",
+          "page": 21,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q037",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/introduction-to-trigonometry",
+    "curriculumGroup": "trigonometry",
+    "topic": "ratios",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates",
+      "paperCode": "430(B)",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430 B_Maths Basic for Visually Impaired candiddates.pdf",
+      "questionNumber": 37,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430(B), Q37",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "A teacher asked his students to draw a right triangle ABC with AB = 8 cm, <B = 90° and BC = 15 cm. Based on the above, answer the following: (i) Evaluate (sin? A - cos2 A) (ii) Evaluate |- 2 tan A (iii) (a) Evaluate I+ tan A and prove that it is equal to 2 sin A cos A.\nOR\n(ii) (b) Evaluate: tan? A - sec? A cot' A - cosec? A",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q037-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430(B), Q37, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  },
+  {
+    "id": "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q038",
+    "board": "CBSE",
+    "subject": "241",
+    "language": "en",
+    "chapter": "math/areas-related-to-circles",
+    "curriculumGroup": "mensuration",
+    "topic": "sectors",
+    "difficulty": "medium",
+    "marks": 4,
+    "source": {
+      "kind": "cbse-past-paper",
+      "year": 2025,
+      "paperId": "cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates",
+      "paperCode": "430(B)",
+      "session": "main",
+      "sourcePdf": "2025/Main/Mathematics Basic/430 B_Maths Basic for Visually Impaired candiddates.pdf",
+      "questionNumber": 38,
+      "pages": [
+        23
+      ],
+      "ref": "Paper 430(B), Q38",
+      "adapted": false
+    },
+    "additionalSources": [],
+    "responseMode": "mixed",
+    "answerStatus": "pending",
+    "promptFormat": "source-images",
+    "textRole": "transcript",
+    "status": "extracted",
+    "active": false,
+    "syllabusStatus": "needs-review",
+    "syllabusSession": "2026-27",
+    "classificationStatus": "editorial",
+    "class": 10,
+    "containerType": "CASE_STUDY",
+    "context": {
+      "text": "Deepak has to cut the circular pizza into 8 equal slices such that all 8 of them get a slice. The pizza is 35 cm in diameter. Using the information, answer the following: (1) How many times will he have to make cut along the diameter to make 8 slices? (ii) What is the radius of each sector type slice? (iii) (a) Find the area of each slice of pizza.\nOR\n(iii) (b) Find the area of a slice, if only four equal pieces are cut.",
+      "images": [
+        {
+          "path": "images/written/cbse-10-241-2025-main-430-b-maths-basic-for-visually-impaired-candiddates-q038-01.webp",
+          "alt": "Mathematics Basic 2025, Paper 430(B), Q38, page 23",
+          "page": 23,
+          "role": "prompt"
+        }
+      ],
+      "tables": []
+    },
+    "partMarksProvisional": true,
+    "transcriptStatus": "machine-compared",
+    "reviewFlags": [
+      "math-notation"
+    ],
+    "difficultyBasis": "linked case questions"
+  }
+]

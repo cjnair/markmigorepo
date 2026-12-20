@@ -1,0 +1,16 @@
+{
+  "sha256": "09fee56c8a4e0121ba526da5e34538c3038e1e923f83bfce7664e32ec4106e44",
+  "note": "Reviewed European nationalism, allegories and chronology. The oak crown and eagle support the Germania identification.",
+  "issues": {},
+  "previousSha256": "9f2936c2798c971d7831a99e59c6b58508ea53cfe9ad778633a028d5aba03a05",
+  "resolved": {
+    "2": [
+      "Condition",
+      "Name the Balkan Wars of 1912–13 or a specific later conflict. ‘Balkan conflict’ could also refer to earlier events."
+    ],
+    "6": [
+      "Option",
+      "Metternich is the intended host. Use ‘Austrian foreign minister’ for 1815 as in the next question, since he became state chancellor later."
+    ]
+  }
+}

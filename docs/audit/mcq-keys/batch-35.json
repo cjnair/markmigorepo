@@ -1,0 +1,24 @@
+{
+  "sha256": "f1664cbe77ee26688836b1fd57b1b5d6852f498b07f6db58d4d73ff55058d7e7",
+  "note": "Checked communication, employability, accessibility, Writer, Calc, safety and database concepts. Shortcut answers depend on the application named.",
+  "issues": {},
+  "previousSha256": "99679c60cabd52795e567a60491abfb23330badbf826946836983429503ce307",
+  "resolved": {
+    "8": [
+      "Explanation",
+      "No Seema is named in the question. Refer to ‘the baker’ and use the noun ‘patience’ for the quality."
+    ],
+    "47": [
+      "Condition",
+      "Specify Apache OpenOffice Writer for F4. LibreOffice Writer commonly uses Ctrl+Shift+F4 for Data Sources. Generic ‘Writer’ is ambiguous across the two suites."
+    ],
+    "92": [
+      "Option",
+      "Use ‘It is free and open-source software’. Software is uncountable here."
+    ],
+    "96": [
+      "Explanation",
+      "Consistency is the intended property. It does not automatically propagate edits across every table. Explain how constraints or explicitly configured cascading updates maintain related data."
+    ]
+  }
+}

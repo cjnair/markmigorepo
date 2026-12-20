@@ -1,0 +1,203 @@
+{
+  "paperId": "CBSE-10-041-FULL-001",
+  "registryId": 21,
+  "version": 1,
+  "title": "Full mock 01",
+  "subject": "041",
+  "paperType": "full",
+  "durationMinutes": 180,
+  "totalQuestions": 38,
+  "totalMarks": 80,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-3-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-3-1-q019",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-1-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-3-2-q009",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-6-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-8-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-6-1-q012",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-b-5-maths-std-for-vi-candidates-q003",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-8-2-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-3-2-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-1164-30-b-mathematics-standard-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-5-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-1-q014",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-2-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-1-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-compartment-30-c-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-2-q004",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-4-3-q016",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-3-1-q012",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "type": "VSA",
+      "marksEach": 2,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q023",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q023",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-4-1-q025",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-8-3-q024",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q024",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "type": "SA",
+      "marksEach": 3,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-main-1164-30-b-mathematics-standard-q031",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q029",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-2-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-compartment-30-s-2-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-1164-30-b-mathematics-standard-q027",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-7-1-q031",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "type": "LA",
+      "marksEach": 5,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2026-second-board-exam-30-8-1-q034",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q034",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-1-q035",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-5-1-q033",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "section": "E",
+      "type": "CASE_STUDY",
+      "marksEach": 4,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-1-q038",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-2-1-q036",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q036",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "457b258c869fff757e2df8c5534d08c9dc9b8570dfa9aa6abb3d044d2989f8c0"
+}

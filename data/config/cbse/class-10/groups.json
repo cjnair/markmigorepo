@@ -1,0 +1,108 @@
+[
+  {
+    "name": "AP + Probability + Real Numbers",
+    "chapters": [
+      "math/arithmetic-progressions",
+      "math/probability",
+      "math/real-numbers"
+    ],
+    "id": "ap-probability-real-numbers",
+    "subjects": [
+      "041",
+      "241"
+    ]
+  },
+  {
+    "name": "Algebra",
+    "chapters": [
+      "math/polynomials",
+      "math/pair-of-linear-equations-in-two-variables",
+      "math/quadratic-equations",
+      "math/arithmetic-progressions"
+    ],
+    "id": "algebra",
+    "subjects": [
+      "041",
+      "241"
+    ]
+  },
+  {
+    "name": "Chemistry",
+    "chapters": [
+      "science/chemical-reactions-and-equations",
+      "science/acids-bases-and-salts",
+      "science/metals-and-non-metals",
+      "science/carbon-and-its-compounds"
+    ],
+    "id": "chemistry",
+    "subjects": [
+      "086"
+    ]
+  },
+  {
+    "name": "Optics",
+    "chapters": [
+      "science/light-reflection-and-refraction",
+      "science/the-human-eye-and-the-colourful-world"
+    ],
+    "id": "optics",
+    "subjects": [
+      "086"
+    ]
+  },
+  {
+    "name": "Democracy",
+    "chapters": [
+      "civics/power-sharing",
+      "civics/federalism",
+      "civics/political-parties",
+      "civics/outcomes-of-democracy"
+    ],
+    "id": "democracy",
+    "subjects": [
+      "087"
+    ]
+  },
+  {
+    "name": "Nature poetry",
+    "chapters": [
+      "poems/dust-of-snow",
+      "poems/a-tiger-in-the-zoo",
+      "poems/the-trees",
+      "poems/fog"
+    ],
+    "id": "nature-poetry",
+    "subjects": [
+      "184"
+    ]
+  },
+  {
+    "name": "Spreadsheets",
+    "chapters": [
+      "it/analyse-data-using-scenarios-and-goal-seek",
+      "it/using-macros-in-spreadsheet",
+      "it/linking-spreadsheet-data",
+      "it/share-and-review-a-spreadsheet"
+    ],
+    "id": "spreadsheets",
+    "subjects": [
+      "402"
+    ]
+  },
+  {
+    "name": "Hindi prose",
+    "chapters": [
+      "sparsh/bade-bhai",
+      "sparsh/diary",
+      "sparsh/tatara-vamiro",
+      "sparsh/teesri-kasam",
+      "sparsh/ab-kahan",
+      "sparsh/patjhar",
+      "sparsh/kartoos"
+    ],
+    "id": "hindi-prose",
+    "subjects": [
+      "085"
+    ]
+  }
+]

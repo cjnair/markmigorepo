@@ -1,0 +1,28 @@
+{
+  "sha256": "91d6a9afc85e96d14e4edc73b7b6369ca32b5fbc50ae01d19cf79ae9bf189cad",
+  "note": "Checked labour categories, crops, parks, power stations and minerals. Registered employees total 210 and other workers 320 under the stated survey convention.",
+  "issues": {},
+  "previousSha256": "e21e245e85747e01cc04eaa0ba1bf8a17b11af90f749845ae9d8795252e9ac94",
+  "resolved": {
+    "10": [
+      "Source",
+      "The referenced employment comparison is missing from this item. Add the dated figures or chart so the ranking can be checked."
+    ],
+    "31": [
+      "Source",
+      "The referenced GDP comparison is missing from this item. Add the dated figures or chart so the ranking can be checked."
+    ],
+    "95": [
+      "Source",
+      "The referenced manganese production comparison is missing from this item. Add the dated figures or chart so the ranking can be checked."
+    ],
+    "96": [
+      "Source",
+      "The referenced bauxite production comparison is missing from this item. Add the dated figures or chart so the ranking can be checked."
+    ],
+    "98": [
+      "Explanation",
+      "The explanation repeats the pairs without geographical support. Identify the state for each area and check the spelling of Singrauli."
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "session": "2026-27",
+  "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/402-IT-X.pdf",
+  "chapters": {
+    "employability/communication-skills": {
+      "group": "employability-skills",
+      "topics": [
+        "feedback",
+        "barriers",
+        "writing",
+        "communication methods"
+      ]
+    },
+    "employability/self-management-skills": {
+      "group": "employability-skills",
+      "topics": [
+        "stress",
+        "self-awareness",
+        "independent work"
+      ]
+    },
+    "employability/ict-skills": {
+      "group": "employability-skills",
+      "topics": [
+        "operating systems",
+        "file management",
+        "maintenance",
+        "security",
+        "accessibility settings",
+        "networks and internet connections",
+        "web applications and browser data"
+      ]
+    },
+    "employability/entrepreneurial-skills": {
+      "group": "employability-skills",
+      "topics": [
+        "entrepreneurship",
+        "myths",
+        "career"
+      ]
+    },
+    "employability/green-skills": {
+      "group": "employability-skills",
+      "topics": [
+        "sustainable development",
+        "individual action"
+      ]
+    },
+    "it/introduction-to-styles": {
+      "group": "digital-documentation",
+      "topics": [
+        "style categories",
+        "creating styles",
+        "applying styles"
+      ]
+    },
+    "it/working-with-images": {
+      "group": "digital-documentation",
+      "topics": [
+        "inserting",
+        "cropping",
+        "anchoring",
+        "wrapping",
+        "editing and positioning images"
+      ]
+    },
+    "it/advanced-features-of-writer": {
+      "group": "digital-documentation",
+      "topics": [
+        "table of contents",
+        "templates",
+        "tracking changes",
+        "mail merge"
+      ]
+    },
+    "it/analyse-data-using-scenarios-and-goal-seek": {
+      "group": "electronic-spreadsheets",
+      "topics": [
+        "consolidation",
+        "subtotals",
+        "scenarios",
+        "goal seek",
+        "solver",
+        "spreadsheet basics"
+      ]
+    },
+    "it/using-macros-in-spreadsheet": {
+      "group": "electronic-spreadsheets",
+      "topics": [
+        "recording",
+        "running",
+        "macro functions"
+      ]
+    },
+    "it/linking-spreadsheet-data": {
+      "group": "electronic-spreadsheets",
+      "topics": [
+        "sheet references",
+        "hyperlinks",
+        "external data"
+      ]
+    },
+    "it/share-and-review-a-spreadsheet": {
+      "group": "electronic-spreadsheets",
+      "topics": [
+        "sharing",
+        "comments",
+        "tracking changes",
+        "merging"
+      ]
+    },
+    "it/introduction-to-database-management-system": {
+      "group": "database-management",
+      "topics": [
+        "tables",
+        "records",
+        "keys",
+        "relational model"
+      ]
+    },
+    "it/starting-with-libreoffice-base": {
+      "group": "database-management",
+      "topics": [
+        "data types",
+        "table creation",
+        "sorting"
+      ]
+    },
+    "it/working-with-multiple-tables": {
+      "group": "database-management",
+      "topics": [
+        "relationships",
+        "referential integrity"
+      ]
+    },
+    "it/queries-in-base": {
+      "group": "database-management",
+      "topics": [
+        "criteria",
+        "query design",
+        "calculations",
+        "SQL syntax"
+      ]
+    },
+    "it/forms-and-reports": {
+      "group": "database-management",
+      "topics": [
+        "form wizard",
+        "controls",
+        "report wizard"
+      ]
+    },
+    "it/health-safety-and-security-at-workplace": {
+      "group": "workplace-safety",
+      "topics": [
+        "hazards",
+        "safety policies",
+        "security"
+      ]
+    },
+    "it/workplace-quality-measures": {
+      "group": "workplace-safety",
+      "topics": [
+        "air and water",
+        "ergonomics",
+        "computer health"
+      ]
+    },
+    "it/prevent-accidents-and-emergencies": {
+      "group": "workplace-safety",
+      "topics": [
+        "first aid",
+        "fire safety",
+        "evacuation",
+        "accidents and emergencies"
+      ]
+    }
+  },
+  "employabilitySource": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/EmployabilitySkills-X.pdf"
+}

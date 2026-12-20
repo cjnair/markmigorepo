@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-041-QUICK-003",
+  "registryId": 3,
+  "version": 1,
+  "title": "Quick test 03",
+  "subject": "041",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "guest",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-041-2025-main-30-4-1-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-main-30-2-2-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-3-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-1-2-q015",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-1-1-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2024-main-30-1-1-q019",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-1164-30-b-mathematics-standard-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2023-compartment-30-c-1-q008",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-041-2026-main-30-2-1-q018",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "79b1740bec6b0d538c9d4ec476d6c44585dbf6ee007f00a6934d0a408884c940"
+}

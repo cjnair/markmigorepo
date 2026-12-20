@@ -1,0 +1,11 @@
+**
+!app/
+!app/**
+!data/
+!data/**
+!migrations/
+!migrations/**
+!requirements.txt
+**/__pycache__
+**/*.pyc
+**/.DS_Store

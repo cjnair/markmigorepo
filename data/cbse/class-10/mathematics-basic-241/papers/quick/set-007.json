@@ -1,0 +1,63 @@
+{
+  "paperId": "CBSE-10-241-QUICK-007",
+  "registryId": 28,
+  "version": 1,
+  "title": "Quick test 07",
+  "subject": "241",
+  "paperType": "quick",
+  "durationMinutes": 15,
+  "totalQuestions": 10,
+  "totalMarks": 10,
+  "syllabusSession": "2026-27",
+  "access": "registered",
+  "sections": [
+    {
+      "section": "A",
+      "type": "MCQ",
+      "marksEach": 1,
+      "questions": [
+        {
+          "questionId": "cbse-10-241-2023-main-430-5-3-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-1167-430-b-mathematics-basic-q011",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-5-3-q001",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-compartment-430-b-s-mathematics-basic-q006",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-3-2-q020",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2025-main-430-4-1-q005",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2023-main-430-1-2-q002",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2024-main-430-1-1-q017",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-main-430-5-1-q018",
+          "version": 1
+        },
+        {
+          "questionId": "cbse-10-241-2026-second-board-exam-430-b-maths-basic-e2-10-2026-q006",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "contentHash": "aa104c571f0c9393639c0ee151fa5497e8bb9a2e0c905e1f8bc4185be887fcad"
+}

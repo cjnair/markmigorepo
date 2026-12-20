@@ -1,0 +1,212 @@
+{
+  "session": "2026-27",
+  "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+  "chapters": {
+    "history/the-rise-of-nationalism-in-europe": {
+      "group": "history",
+      "topics": [
+        "French Revolution",
+        "liberalism",
+        "unification",
+        "Balkans",
+        "national allegories",
+        "conservatism and the Congress of Vienna",
+        "romantic nationalism",
+        "European nationalism timeline"
+      ]
+    },
+    "history/nationalism-in-india": {
+      "group": "history",
+      "topics": [
+        "Satyagraha",
+        "Non-Cooperation",
+        "Civil Disobedience",
+        "collective identity",
+        "map locations"
+      ]
+    },
+    "history/the-making-of-a-global-world": {
+      "group": "history",
+      "topics": [
+        "pre-modern trade",
+        "silk routes",
+        "food travels",
+        "conquest and disease",
+        "nineteenth and twentieth century world economy"
+      ]
+    },
+    "history/the-age-of-industrialisation": {
+      "group": "history",
+      "topics": [
+        "proto-industrialisation",
+        "factories",
+        "Indian industries",
+        "markets"
+      ]
+    },
+    "history/print-culture-and-the-modern-world": {
+      "group": "history",
+      "topics": [
+        "early printing",
+        "Europe",
+        "reading public",
+        "India",
+        "censorship"
+      ]
+    },
+    "geography/resources-and-development": {
+      "group": "geography",
+      "topics": [
+        "resource planning",
+        "land use",
+        "soil types",
+        "conservation",
+        "soil maps"
+      ]
+    },
+    "geography/forest-and-wildlife-resources": {
+      "group": "geography",
+      "topics": [
+        "biodiversity",
+        "conservation",
+        "communities"
+      ]
+    },
+    "geography/water-resources": {
+      "group": "geography",
+      "topics": [
+        "water scarcity",
+        "dams",
+        "rainwater harvesting",
+        "dam maps"
+      ]
+    },
+    "geography/agriculture": {
+      "group": "geography",
+      "topics": [
+        "farming systems",
+        "cropping seasons",
+        "crops",
+        "reforms",
+        "crop maps"
+      ]
+    },
+    "geography/minerals-and-energy-resources": {
+      "group": "geography",
+      "topics": [
+        "mineral distribution",
+        "conventional energy",
+        "renewable energy",
+        "mines and power maps"
+      ]
+    },
+    "geography/manufacturing-industries": {
+      "group": "geography",
+      "topics": [
+        "location factors",
+        "industry types",
+        "pollution",
+        "industrial maps"
+      ]
+    },
+    "geography/lifelines-of-national-economy": {
+      "group": "geography",
+      "topics": [
+        "seaport maps",
+        "international airport maps",
+        "ports and transport"
+      ]
+    },
+    "civics/power-sharing": {
+      "group": "political-science",
+      "topics": [
+        "Belgium",
+        "Sri Lanka",
+        "forms of power sharing"
+      ]
+    },
+    "civics/federalism": {
+      "group": "political-science",
+      "topics": [
+        "levels of government",
+        "language policy",
+        "decentralisation",
+        "national institutions"
+      ]
+    },
+    "civics/gender-religion-and-caste": {
+      "group": "political-science",
+      "topics": [
+        "gender inequality",
+        "communalism",
+        "secularism",
+        "caste and politics",
+        "family laws"
+      ]
+    },
+    "civics/political-parties": {
+      "group": "political-science",
+      "topics": [
+        "functions",
+        "party systems",
+        "challenges",
+        "reforms"
+      ]
+    },
+    "civics/outcomes-of-democracy": {
+      "group": "political-science",
+      "topics": [
+        "accountability",
+        "inequality",
+        "diversity",
+        "dignity"
+      ]
+    },
+    "economics/development": {
+      "group": "economics",
+      "topics": [
+        "development goals",
+        "per capita income",
+        "public facilities",
+        "sustainability",
+        "human development indicators"
+      ]
+    },
+    "economics/sectors-of-the-indian-economy": {
+      "group": "economics",
+      "topics": [
+        "sector classification",
+        "employment",
+        "organised and unorganised sectors",
+        "ownership"
+      ]
+    },
+    "economics/money-and-credit": {
+      "group": "economics",
+      "topics": [
+        "exchange",
+        "banks",
+        "terms of credit",
+        "formal and informal credit",
+        "self-help groups"
+      ]
+    },
+    "economics/globalisation-and-the-indian-economy": {
+      "group": "economics",
+      "topics": [
+        "meaning of globalisation",
+        "enabling factors",
+        "multinational production",
+        "unequal effects of globalisation"
+      ]
+    },
+    "economics/consumer-rights": {
+      "group": "economics",
+      "topics": [
+        "consumer protection",
+        "redressal",
+        "awareness"
+      ]
+    }
+  }
+}

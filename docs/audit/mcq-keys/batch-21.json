@@ -1,0 +1,16 @@
+{
+  "sha256": "319ff16316ea0f49c76aaa479d05ec01a53551edceb1165701dd10a6a17e4367",
+  "note": "Checked genotype and phenotype ratios, reproductive structures and filtration. The seed generation in row 12 affects which answer is valid.",
+  "issues": {},
+  "previousSha256": "c62d0249ac9528626f3e28553628ae3a6b7c00fca7fef355b81d399dceed2c23",
+  "resolved": {
+    "12": [
+      "Ambiguity",
+      "C describes the F₁ seeds from the parental cross. Seeds produced by F₁ plants are F₂ and after selfing only 9/16 are expected to be round yellow. Ask about F₁ seeds from the original cross."
+    ],
+    "76": [
+      "Condition",
+      "Pollen lands on the stigma, then its tube grows. Reword the question to match this distinction already made in the explanation."
+    ]
+  }
+}

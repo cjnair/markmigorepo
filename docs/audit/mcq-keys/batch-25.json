@@ -1,0 +1,16 @@
+{
+  "sha256": "5d4f75e7cd6cb81b2c9fada48ef6f44e1854c02324fbf14f04fd6a628623123d",
+  "note": "Checked accommodation, vision defects, scattering and prism labels. Row 11 marks incidence at 1 and deviation at 6.",
+  "issues": {},
+  "previousSha256": "c6c9543852134279012e968e7e536b290c2d4fbe6be49e94000fc24ebb082df8",
+  "resolved": {
+    "3": [
+      "Condition",
+      "The iris controls the pupil’s size. Ask which structure regulates light and which opening it regulates, in that order. The pupil itself is passive."
+    ],
+    "9": [
+      "Condition",
+      "The iris controls the pupil’s size. Ask which structure regulates light and which opening it regulates, in that order. The pupil itself is passive."
+    ]
+  }
+}

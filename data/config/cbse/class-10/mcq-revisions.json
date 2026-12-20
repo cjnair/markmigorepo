@@ -1,0 +1,5555 @@
+{
+  "originals": {
+    "cbse-10-041-2026-main-30-3-1-q014": {
+      "id": "cbse-10-041-2026-main-30-3-1-q014",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/polynomials",
+      "topic": "forming a quadratic polynomial",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which quadratic polynomial has zeroes with sum −1/3 and product 2?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3x² − x + 6"
+        },
+        {
+          "key": "B",
+          "text": "x² + x/3 − 2"
+        },
+        {
+          "key": "C",
+          "text": "3x² − x + 2"
+        },
+        {
+          "key": "D",
+          "text": "−3x² − x − 6"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Start with x² − (sum)x + product = x² + x/3 + 2. Multiplying by −3 preserves the zeroes and yields −3x² − x − 6.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-041-2026-main-30-3-2-q010"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2026-main-30-3-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "30/3/1",
+        "pageReference": "question-paper",
+        "questionNumber": 14,
+        "pages": [
+          9
+        ],
+        "ref": "Paper 30/3/1, Q14",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/30_3_1_Mathematics Std._cl.10.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2026-main-30-3-3-q006": {
+      "id": "cbse-10-041-2026-main-30-3-3-q006",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/polynomials",
+      "topic": "zeroes and coefficients",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "For which polynomial is the sum of the zeroes equal to their product?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3x² + 2x + 2"
+        },
+        {
+          "key": "B",
+          "text": "3x² − 2x − 3"
+        },
+        {
+          "key": "C",
+          "text": "3x² − 2x + 2"
+        },
+        {
+          "key": "D",
+          "text": "x² − 3x + 2"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For ax² + bx + c, equality requires −b/a = c/a, or −b = c. The coefficients −2 and 2 satisfy this in the third option.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2026-main-30-3-3",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "30/3/3",
+        "pageReference": "question-paper",
+        "questionNumber": 6,
+        "pages": [
+          7
+        ],
+        "ref": "Paper 30/3/3, Q6",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/30_3_3_Mathematics Std._cl.10.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q019": {
+      "id": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026-q019",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/polynomials",
+      "topic": "zeroes and coefficients",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Assertion (A). If the zeroes of x² − (3/2)kx + 7 are negatives of each other, then k = 2/3.\n\nReason (R). The sum of the zeroes of ax² + bx + c is −b/a.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both A and R are true, and R correctly explains A."
+        },
+        {
+          "key": "B",
+          "text": "Both A and R are true, and R does not explain A."
+        },
+        {
+          "key": "C",
+          "text": "A is true, and R is false."
+        },
+        {
+          "key": "D",
+          "text": "A is false, and R is true."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Opposite zeroes must add to zero. Applying the sum formula gives 3k/2 = 0, so the necessary value is k = 0.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2026-second-board-exam-30-b-maths-std-e2-10-2026",
+        "year": 2026,
+        "session": "second-board-exam",
+        "paperCode": "30(B)",
+        "pageReference": "question-paper",
+        "questionNumber": 19,
+        "pages": [
+          13
+        ],
+        "ref": "Paper 30(B), Q19",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Standard/30-B_Maths Std_E2_10_2026.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/Second_Board_X/Mathematics_Standard.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2026-main-30-4-1-q019": {
+      "id": "cbse-10-041-2026-main-30-4-1-q019",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/probability",
+      "topic": "probability bounds",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Assertion (A). If P(E) = 0.2p and p > 0, then p cannot exceed 5.\n\nReason (R). The probability of the complement of E is 1 − P(E).",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both A and R are true, and R correctly explains A."
+        },
+        {
+          "key": "B",
+          "text": "Both A and R are true, and R does not explain A."
+        },
+        {
+          "key": "C",
+          "text": "A is true, and R is false."
+        },
+        {
+          "key": "D",
+          "text": "A is false, and R is true."
+        }
+      ],
+      "answer": "B",
+      "explanation": "The upper bound P(E) ≤ 1 gives 0.2p ≤ 1, so p ≤ 5. The complement rule is true. The bound comes directly from the permitted range of a probability.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-041-2026-main-30-4-2-q020",
+        "cbse-10-041-2026-main-30-4-3-q019"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "statistics-and-probability",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2026-main-30-4-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "30/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": 19,
+        "pages": [
+          11
+        ],
+        "ref": "Paper 30/4/1, Q19",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1171-1_30-4-1  (Mathematics Standard).pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2026-main-30-1-1-q017": {
+      "id": "cbse-10-041-2026-main-30-1-1-q017",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/statistics",
+      "topic": "empirical mean-median-mode relation",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The mean and mode of a data set are 12 and 21 respectively. What is its median?",
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "13.5"
+        },
+        {
+          "key": "C",
+          "text": "15"
+        },
+        {
+          "key": "D",
+          "text": "14"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Use the empirical relation mode ≈ 3 × median − 2 × mean. Substituting gives 21 ≈ 3 × median − 24, so 3 × median ≈ 45 and the median is about 15.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-041-2026-main-30-1-2-q018",
+        "cbse-10-041-2026-main-30-1-3-q015"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "statistics-and-probability",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2026-main-30-1-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "30/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 17,
+        "pages": [
+          7
+        ],
+        "ref": "Paper 30/1/1, Q17",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/30-1-1P-Maths (Std)_X.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2025-main-30-3-1-q011": {
+      "id": "cbse-10-041-2025-main-30-3-1-q011",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/triangles",
+      "topic": "AAA similarity",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Find AC from the measurements in the diagram.",
+      "options": [
+        {
+          "key": "A",
+          "text": "16 cm"
+        },
+        {
+          "key": "B",
+          "text": "7 cm"
+        },
+        {
+          "key": "C",
+          "text": "8 cm"
+        },
+        {
+          "key": "D",
+          "text": "4 cm"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Angles L and A are both 22° and angles M and B are 130°. The triangles are similar. AB/LM is 5/45 = 1/9, so AC = LN/9 = 72/9 = 8 cm.",
+      "images": [
+        {
+          "path": "images/cbse-10-041-2025-main-30-3-1-q011-01.webp",
+          "alt": "Triangle LMN has LM 45 cm, MN 63 cm and LN 72 cm, with M 130 degrees and N 28 degrees. Triangle ABC has AB 5 cm, angle A 22 degrees and angle B 130 degrees."
+        }
+      ],
+      "duplicateDraftIds": [
+        "cbse-10-041-2025-main-30-3-3-q014"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "geometry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2025-main-30-3-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "30/3/1",
+        "pageReference": "question-paper",
+        "questionNumber": 11,
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 30/3/1, Q11",
+        "sourcePdf": "2025/Main/Mathematics Standard/30-3-1_Mathematics Standard.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2025-main-30-3-2-q017": {
+      "id": "cbse-10-041-2025-main-30-3-2-q017",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/triangles",
+      "topic": "AAA similarity",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Use the angles and side lengths in the diagrams to find AC.",
+      "options": [
+        {
+          "key": "A",
+          "text": "16 cm"
+        },
+        {
+          "key": "B",
+          "text": "7 cm"
+        },
+        {
+          "key": "C",
+          "text": "8 cm"
+        },
+        {
+          "key": "D",
+          "text": "4 cm"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Angle L is 180° − 130° − 28° = 22°, so the corresponding vertices are L ↔ A, M ↔ B and N ↔ C. The scale factor from the larger triangle to the smaller is 5/45, giving AC = 72 × 5/45 = 8 cm.",
+      "images": [
+        {
+          "path": "images/cbse-10-041-2025-main-30-3-2-q017-01.webp",
+          "alt": "In triangle LMN, LM is 45 cm, LN is 72 cm, MN is 63 cm, angle M is 130 degrees and angle N is 28 degrees. In triangle ABC, AB is 5 cm, angle A is 22 degrees and angle B is 130 degrees."
+        }
+      ],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "geometry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2025-main-30-3-2",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "30/3/2",
+        "pageReference": "question-paper",
+        "questionNumber": 17,
+        "pages": [
+          9
+        ],
+        "ref": "Paper 30/3/2, Q17",
+        "sourcePdf": "2025/Main/Mathematics Standard/30-3-2_Mathematics Standard.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2025-main-30-4-1-q007": {
+      "id": "cbse-10-041-2025-main-30-4-1-q007",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/triangles",
+      "topic": "SSS similarity",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In triangle ABC, AB = 3.8 cm, BC = 6 cm and AC = 3√3 cm. In triangle PQR, QR = 7.6 cm, PQ = 12 cm and PR = 6√3 cm. If ∠Q = 60° and ∠R = 80°, what is ∠C?",
+      "options": [
+        {
+          "key": "A",
+          "text": "140°"
+        },
+        {
+          "key": "B",
+          "text": "80°"
+        },
+        {
+          "key": "C",
+          "text": "60°"
+        },
+        {
+          "key": "D",
+          "text": "40°"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The three sides of the larger triangle are twice the matching sides of the smaller one. C corresponds to P, and ∠P = 180° − 60° − 80° = 40°.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-041-2025-main-30-4-2-q009",
+        "cbse-10-041-2025-main-30-4-3-q016"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "geometry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2025-main-30-4-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "30/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": 7,
+        "pages": [
+          5
+        ],
+        "adapted": true,
+        "ref": "Paper 30/4/1, Q7",
+        "sourcePdf": "2025/Main/Mathematics Standard/30-4-1_Mathematics Standard.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-241-2025-main-430-1-1-q004": {
+      "id": "cbse-10-241-2025-main-430-1-1-q004",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "241",
+      "language": "en",
+      "chapter": "math/quadratic-equations",
+      "topic": "standard form",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Write x + 1/x = 3, where x ≠ 0, as ax² + bx + c = 0. What is a − b + c?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "1"
+        },
+        {
+          "key": "D",
+          "text": "−1"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Multiply x + 1/x = 3 by x to get x² + 1 = 3x. After rearranging, a = 1, b = −3 and c = 1, so a − b + c = 1 − (−3) + 1 = 5.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-241-2025-main-430-1-2-q016",
+        "cbse-10-241-2025-main-430-1-3-q009"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-241-2025-main-430-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "430/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 4,
+        "pages": [
+          5
+        ],
+        "ref": "Paper 430/1/1, Q4",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-1-1_Mathematics Basic.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-241-2026-main-430-4-1-q020": {
+      "id": "cbse-10-241-2026-main-430-4-1-q020",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "241",
+      "language": "en",
+      "chapter": "math/real-numbers",
+      "topic": "units digits and powers",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Assertion (A). For a positive integer n, 4ⁿ cannot end in zero.\n\nReason (R). The prime factorisation of 4ⁿ is unique.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both A and R are true, and R correctly explains A."
+        },
+        {
+          "key": "B",
+          "text": "Both A and R are true, and R does not explain A."
+        },
+        {
+          "key": "C",
+          "text": "A is true, and R is false."
+        },
+        {
+          "key": "D",
+          "text": "A is false, and R is true."
+        }
+      ],
+      "answer": "B",
+      "explanation": "A number ending in zero must have both 2 and 5 as factors. The power 4ⁿ = 2^(2n) has only the prime factor 2. Uniqueness of factorisation is true for all integers greater than 1 and by itself does not tell us which factors occur.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-241-2026-main-430-4-2-q019",
+        "cbse-10-241-2026-main-430-4-3-q019"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "number-systems",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-241-2026-main-430-4-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "430/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": 20,
+        "pages": [
+          13
+        ],
+        "ref": "Paper 430/4/1, Q20",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1158-1_430-4-1 Mathematics (Basic).pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/241_MATHEMATICS_BASIC.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2025-main-31-1-1-q003": {
+      "id": "cbse-10-086-2025-main-31-1-1-q003",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/acids-bases-and-salts",
+      "topic": "pH",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The scale shows pH values for solutions A, B, C, and D. In that order, how are the solutions classified?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Strong acid, weak acid, neutral, strong base"
+        },
+        {
+          "key": "B",
+          "text": "Weak acid, neutral, weak base, strong base"
+        },
+        {
+          "key": "C",
+          "text": "Weak acid, neutral, strong base, weak base"
+        },
+        {
+          "key": "D",
+          "text": "Weak acid, neutral, strong base, strong acid"
+        }
+      ],
+      "answer": "D",
+      "explanation": "On the given scale, A at pH 5 is acidic, B at pH 7 is neutral, C at pH 13 is strongly basic, and D at pH 3 is more acidic than A. The order shown in option D best matches the scale.",
+      "images": [
+        {
+          "path": "images/cbse-10-086-2025-main-31-1-1-q003-01.webp",
+          "alt": "A pH scale with arrows marking A at 5, B at 7, C at 13, and D at 3."
+        }
+      ],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "chemistry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2025-main-31-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "31/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 3,
+        "pages": [
+          5
+        ],
+        "ref": "Paper 31/1/1, Q3",
+        "sourcePdf": "2025/Main/Science/31-1-1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip",
+        "answerKey": "CBSE 31/1/1 marking scheme, page 3"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2026-main-31-2-1-q023": {
+      "id": "cbse-10-086-2026-main-31-2-1-q023",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/metals-and-non-metals",
+      "topic": "corrosion",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A student notices that her silver jewellery turned dull and had a grey-black coating over it after wearing for a few months. What results in the change in colour of the silver metal ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The polish over the jewellery was removed after wearing for a few months."
+        },
+        {
+          "key": "B",
+          "text": "The jewellery comes in contact with air, moisture and acids and corrodes."
+        },
+        {
+          "key": "C",
+          "text": "Dust particles over the jewellery change its colour."
+        },
+        {
+          "key": "D",
+          "text": "Its colour changes due to rusting."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Silver reacts with sulphur compounds in the surrounding air to form a dark layer of silver sulphide. This surface change is called tarnishing.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "chemistry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2026-main-31-2-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "31/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": 23,
+        "pages": [
+          17
+        ],
+        "ref": "Paper 31/2/1, Q23",
+        "sourcePdf": "2026/Main/Science/31-2-1.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/086_SCIENCE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2025-main-31-1-1-q015": {
+      "id": "cbse-10-086-2025-main-31-1-1-q015",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/our-environment",
+      "topic": "food chains",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which of the following groups do not constitute a food chain ?\n(i) Wolf, rabbit, grass, lion\n(ii) Plankton, man, grasshopper, fish\n(iii) Hawk, grass, snake, grasshopper, frog\n(iv) Grass, snake, wolf, tiger",
+      "options": [
+        {
+          "key": "A",
+          "text": "(i) and (iv)"
+        },
+        {
+          "key": "B",
+          "text": "(i) and (iii)"
+        },
+        {
+          "key": "C",
+          "text": "(ii) and (iii)"
+        },
+        {
+          "key": "D",
+          "text": "(ii) and (iv)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A food chain connects organisms through a sequence of feeding relationships. Group (ii) mixes aquatic organisms with a grasshopper without a complete feeding sequence. Group (iv) also lacks a link from grass to a plant eater. These are the two groups selected in the key.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2025-main-31-1-2-q016",
+        "cbse-10-086-2025-main-31-1-3-q014"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "environment",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2025-main-31-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "31/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 15,
+        "pages": [
+          11
+        ],
+        "ref": "Paper 31/1/1, Q15",
+        "sourcePdf": "2025/Main/Science/31-1-1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip",
+        "answerKey": "CBSE 31/1/1 marking scheme, page 3"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2026-main-31-2-1-q006": {
+      "id": "cbse-10-086-2026-main-31-2-1-q006",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/our-environment",
+      "topic": "food chains",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A food chain runs from producers at T1 up to the top consumer at T5. At which level would a persistent pollutant reach its highest concentration?",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1"
+        },
+        {
+          "key": "B",
+          "text": "T5"
+        },
+        {
+          "key": "C",
+          "text": "T4"
+        },
+        {
+          "key": "D",
+          "text": "T3"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Some persistent chemicals build up in organisms and reach higher concentrations as predators eat many organisms at lower trophic levels. The highest level in this chain, T5, has the greatest concentration.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2026-main-31-2-2-q007",
+        "cbse-10-086-2026-main-31-2-3-q007"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "environment",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2026-main-31-2-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "31/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": 6,
+        "pages": [
+          7
+        ],
+        "ref": "Paper 31/2/1, Q6",
+        "sourcePdf": "2026/Main/Science/31-2-1.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/086_SCIENCE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2026-main-32-3-1-q006": {
+      "id": "cbse-10-087-2026-main-32-3-1-q006",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "history/print-culture-and-the-modern-world",
+      "topic": "early printing",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which early printed Buddhist text is pictured here?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Korean Jikji"
+        },
+        {
+          "key": "B",
+          "text": "Diamond Sutra"
+        },
+        {
+          "key": "C",
+          "text": "Tripitaka Koreana"
+        },
+        {
+          "key": "D",
+          "text": "Ramcharitmanas"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The image is the Diamond Sutra illustration used in the textbook’s account of early printing in East Asia. The dated scroll is an early example of woodblock printing.",
+      "images": [
+        {
+          "path": "images/cbse-10-087-2026-main-32-3-1-q006-01.webp",
+          "alt": "A historical printed page showing tightly spaced vertical columns of characters."
+        }
+      ],
+      "duplicateDraftIds": [
+        "cbse-10-087-2026-main-32-3-3-q002"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "history",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2026-main-32-3-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "32/3/1",
+        "pageReference": "question-paper",
+        "questionNumber": 6,
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 32/3/1, Q6",
+        "sourcePdf": "2026/Main/Social Science/32_3_1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/087_SOCIAL_SCIENCE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2024-main-32-2-1-q003": {
+      "id": "cbse-10-087-2024-main-32-2-1-q003",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "history/the-rise-of-nationalism-in-europe",
+      "topic": "European nationalism timeline",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Put these events in chronological order.\nI. Treaty of Constantinople\nII. The Habsburg rulers grant autonomy to Hungary\nIII. Balkan conflict\nIV. Napoleonic Civil Code",
+      "options": [
+        {
+          "key": "A",
+          "text": "IV, II, I, III"
+        },
+        {
+          "key": "B",
+          "text": "III, II, IV, I"
+        },
+        {
+          "key": "C",
+          "text": "IV, I, II, III"
+        },
+        {
+          "key": "D",
+          "text": "I, IV, III, II"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Napoleonic Code came in 1804, the Treaty of Constantinople in 1832 and Hungarian autonomy in 1867. The later tensions in the Balkans came after these events.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-087-2024-main-32-2-2-q009"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "history",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2024-main-32-2-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "32/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": 3,
+        "pages": [
+          5,
+          7
+        ],
+        "ref": "Paper 32/2/1, Q3",
+        "sourcePdf": "2024/Main/Social Science/32_2_1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Social_Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-2-1-q001-i": {
+      "id": "cbse-10-184-2023-main-2-2-1-q001-i",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "inference",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A reading passage says organic farms avoid agricultural chemicals and some shoppers pay extra for food they believe is healthier. What feature of organic food helps explain why those shoppers pay more?",
+      "options": [
+        {
+          "key": "A",
+          "text": "it is not easily available."
+        },
+        {
+          "key": "B",
+          "text": "it helps in weight loss."
+        },
+        {
+          "key": "C",
+          "text": "it is produced by small companies."
+        },
+        {
+          "key": "D",
+          "text": "it does not contain agricultural chemicals."
+        }
+      ],
+      "answer": "D",
+      "explanation": "The passage attributes the higher price people will pay to the belief that organic produce is grown without agricultural chemicals.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-2-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": "1-i",
+        "pages": [
+          3
+        ],
+        "passagePage": 2,
+        "ref": "Paper 2/2/1, Q1-i",
+        "sourcePdf": "2023/Main/English Language and Literature/2-2-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-6-1-q006-b-i": {
+      "id": "cbse-10-184-2023-main-2-6-1-q006-b-i",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "footprints/footprints-without-feet",
+      "topic": "invisibility",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In Footprints Without Feet, why did the boys find the barefoot tracks in London so surprising?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Everybody always wore shoes."
+        },
+        {
+          "key": "B",
+          "text": "It was very cold for anyone to be barefoot."
+        },
+        {
+          "key": "C",
+          "text": "The footprints were fresh."
+        },
+        {
+          "key": "D",
+          "text": "Only homeless people walked barefoot."
+        }
+      ],
+      "answer": "B",
+      "explanation": "The cold weather made bare feet unusual. This first draws attention to the mysterious tracks.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2023-main-2-6-2-q006-i",
+        "cbse-10-184-2023-main-2-6-3-q006-i"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "footprints-without-feet",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-6-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/6/1",
+        "pageReference": "question-paper",
+        "questionNumber": "6-b-i",
+        "pages": [
+          13
+        ],
+        "adapted": true,
+        "draftId": "cbse-10-184-2023-main-2-6-1-q006-i",
+        "ref": "Paper 2/6/1, Q6-b-i",
+        "sourcePdf": "2023/Main/English Language and Literature/2-6-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2024-main-32-4-1-q013": {
+      "id": "cbse-10-087-2024-main-32-4-1-q013",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "civics/gender-religion-and-caste",
+      "topic": "gender inequality",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the textbook’s 2018 comparison of women in national parliaments, which of these regions had the highest representation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nordic countries"
+        },
+        {
+          "key": "B",
+          "text": "Asia"
+        },
+        {
+          "key": "C",
+          "text": "Sub-Saharan Africa"
+        },
+        {
+          "key": "D",
+          "text": "Pacific countries"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The textbook’s regional comparison for 2018 shows the highest share of women among the listed regions in the Nordic countries. This is a comparison of the figures for that year.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "political-science",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2024-main-32-4-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "32/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": 13,
+        "pages": [
+          11
+        ],
+        "adapted": true,
+        "ref": "Paper 32/4/1, Q13",
+        "sourcePdf": "2024/Main/Social Science/32_4_1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Social_Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2023-main-32-4-2-q004": {
+      "id": "cbse-10-087-2023-main-32-4-2-q004",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "economics/development",
+      "topic": "human development indicators",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the historical Human Development Index comparison used for the 2023 exam, which listed country ranked highest?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Afghanistan"
+        },
+        {
+          "key": "B",
+          "text": "Myanmar"
+        },
+        {
+          "key": "C",
+          "text": "India"
+        },
+        {
+          "key": "D",
+          "text": "Nepal"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A smaller rank number means a higher position. India ranked ahead of Nepal, Myanmar and Afghanistan in that comparison.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "economics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2023-main-32-4-2",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "32/4/2",
+        "pageReference": "question-paper",
+        "questionNumber": "4",
+        "pages": [
+          5
+        ],
+        "adapted": true,
+        "ref": "Paper 32/4/2, Q4",
+        "sourcePdf": "2023/Main/Social Science/32_4_2 Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Social_Science_English_Medium.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2023-main-32-2-2-q013": {
+      "id": "cbse-10-087-2023-main-32-2-2-q013",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "economics/money-and-credit",
+      "topic": "formal and informal credit",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the textbook chart on borrowing by urban households, which group receives the highest share of its loans from formal lenders?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Poor households"
+        },
+        {
+          "key": "B",
+          "text": "Households with few assets"
+        },
+        {
+          "key": "C",
+          "text": "Well-off households"
+        },
+        {
+          "key": "D",
+          "text": "Rich households"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The chart places rich households highest. Assets that can serve as collateral make formal credit more accessible.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "economics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2023-main-32-2-2",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "32/2/2",
+        "pageReference": "question-paper",
+        "questionNumber": "13",
+        "pages": [
+          11
+        ],
+        "adapted": true,
+        "ref": "Paper 32/2/2, Q13",
+        "sourcePdf": "2023/Main/Social Science/32_2_2 Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Social_Science_English_Medium.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2025-main-32-2-1-q019": {
+      "id": "cbse-10-087-2025-main-32-2-1-q019",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "economics/money-and-credit",
+      "topic": "formal and informal credit",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the textbook’s rural credit data, rank these sources by share, largest first. I Government, II cooperative banks and societies, III moneylenders, IV relatives and friends.",
+      "options": [
+        {
+          "key": "A",
+          "text": "III, II, I, IV"
+        },
+        {
+          "key": "B",
+          "text": "III, II, IV, I"
+        },
+        {
+          "key": "C",
+          "text": "I, III, II, IV"
+        },
+        {
+          "key": "D",
+          "text": "I, III, IV, II"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Among these four sources the chart places moneylenders first, followed by cooperatives. Relatives and friends supply a larger share than government loans.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "economics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2025-main-32-2-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "32/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": 19,
+        "pages": [
+          15
+        ],
+        "adapted": true,
+        "ref": "Paper 32/2/1, Q19",
+        "sourcePdf": "2025/Main/Social Science/32-2-1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Social_Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2023-main-32-4-1-q009": {
+      "id": "cbse-10-087-2023-main-32-4-1-q009",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "economics/sectors-of-the-indian-economy",
+      "topic": "sector classification",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the three-sector comparison used for the 2023 exam, which sector contributed the largest share of India’s GDP?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Primary"
+        },
+        {
+          "key": "B",
+          "text": "Secondary"
+        },
+        {
+          "key": "C",
+          "text": "Tertiary"
+        },
+        {
+          "key": "D",
+          "text": "Quaternary"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The tertiary sector combines services such as transport, banking and communication. Together they accounted for the largest output share in the comparison.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "economics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2023-main-32-4-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "32/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": "9",
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 32/4/1, Q9",
+        "sourcePdf": "2023/Main/Social Science/32_4_1 Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Social_Science_English_Medium.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2024-main-32-4-1-q007": {
+      "id": "cbse-10-087-2024-main-32-4-1-q007",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "geography/minerals-and-energy-resources",
+      "topic": "mineral distribution",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Using the manganese production shares in the textbook data used for the 2024 paper, which order runs from highest to lowest?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Madhya Pradesh, Maharashtra, Karnataka, Odisha"
+        },
+        {
+          "key": "B",
+          "text": "Madhya Pradesh, Maharashtra, Odisha, Karnataka"
+        },
+        {
+          "key": "C",
+          "text": "Maharashtra, Madhya Pradesh, Karnataka, Odisha"
+        },
+        {
+          "key": "D",
+          "text": "Maharashtra, Odisha, Madhya Pradesh, Karnataka"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In this comparison Madhya Pradesh leads Maharashtra. Odisha’s share is larger than Karnataka’s, placing them third and fourth respectively.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-087-2024-main-32-4-3-q013"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "geography",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2024-main-32-4-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "32/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": "7",
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 32/4/1, Q7",
+        "sourcePdf": "2024/Main/Social Science/32_4_1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Social_Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2023-main-32-2-1-q004": {
+      "id": "cbse-10-087-2023-main-32-2-1-q004",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "history/print-culture-and-the-modern-world",
+      "topic": "India",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which Assamese literary figure is shown in this portrait?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Raja Rammohan Roy"
+        },
+        {
+          "key": "B",
+          "text": "Raja Ravi Varma"
+        },
+        {
+          "key": "C",
+          "text": "Lakshminath Bezbaroa"
+        },
+        {
+          "key": "D",
+          "text": "Gangadhar Bhattacharya"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The portrait is of Lakshminath Bezbaroa, a major figure in modern Assamese literature.",
+      "images": [
+        {
+          "path": "images/cbse-10-087-2023-main-32-2-1-q004-01.webp",
+          "alt": "A textbook portrait of the Assamese author in an orange wrap."
+        }
+      ],
+      "duplicateDraftIds": [
+        "cbse-10-087-2023-main-32-2-2-q008",
+        "cbse-10-087-2023-main-32-2-3-q007"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "history",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2023-main-32-2-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "32/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": 4,
+        "pages": [
+          5
+        ],
+        "adapted": true,
+        "ref": "Paper 32/2/1, Q4",
+        "sourcePdf": "2023/Main/Social Science/32_2_1 Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Social_Science_English_Medium.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2026-second-board-exam-2-8-1-q002-v": {
+      "id": "cbse-10-184-2026-second-board-exam-2-8-1-q002-v",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "inference",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Assertion: In the study, the blue-scaled trout population declined. Reason: In the same period, one of the bird populations recovered.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both statements are true, and the reason explains the assertion."
+        },
+        {
+          "key": "B",
+          "text": "Both statements are true, but the reason does not explain the assertion."
+        },
+        {
+          "key": "C",
+          "text": "The assertion is true, and the reason is false."
+        },
+        {
+          "key": "D",
+          "text": "The assertion is false, and the reason is true."
+        }
+      ],
+      "answer": "B",
+      "explanation": "The passage can report a fish decline and a bird recovery at the same time. The change in the bird population does not explain the trout decline.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2026-second-board-exam-2-8-1",
+        "year": 2026,
+        "session": "second-board-exam",
+        "paperCode": "2/8/1",
+        "pageReference": "question-paper",
+        "questionNumber": "2-v",
+        "pages": [
+          6
+        ],
+        "adapted": true,
+        "ref": "Paper 2/8/1, Q2-v",
+        "sourcePdf": "2026/Second Board Exam/English Language and Literature/2_8_1_English(L & L)_E2_X_2026.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/Second_Board_X/English_Language_Literature.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2025-main-30-6-1-q010": {
+      "id": "cbse-10-041-2025-main-30-6-1-q010",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/circles",
+      "topic": "radius and tangent",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "How far apart are any two distinct parallel tangents to a circle of radius 5 cm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 cm"
+        },
+        {
+          "key": "B",
+          "text": "10 cm"
+        },
+        {
+          "key": "C",
+          "text": "A distance that varies between 5 cm and 10 cm"
+        },
+        {
+          "key": "D",
+          "text": "A distance that cannot be determined"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The perpendicular segment between the tangents passes through the centre. It has one radius on either side, so it is a diameter of 10 cm.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "geometry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2025-main-30-6-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "30/6/1",
+        "pageReference": "question-paper",
+        "questionNumber": 10,
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 30/6/1, Q10",
+        "sourcePdf": "2025/Main/Mathematics Standard/30-6-1_Mathematics Standard.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2025-main-30-5-3-q013": {
+      "id": "cbse-10-041-2025-main-30-5-3-q013",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/quadratic-equations",
+      "topic": "standard form",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which equation simplifies to a quadratic by expanding its brackets?",
+      "options": [
+        {
+          "key": "A",
+          "text": "(x + 1/x)² = 2"
+        },
+        {
+          "key": "B",
+          "text": "(x − √x)² + 2x√x = 0"
+        },
+        {
+          "key": "C",
+          "text": "(x + 1)³ = (1 − x)³"
+        },
+        {
+          "key": "D",
+          "text": "(√x + 1)² = x²"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The second expression expands to x² − 2x√x + x + 2x√x. The radical terms cancel, leaving x² + x = 0.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2025-main-30-5-3",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "30/5/3",
+        "pageReference": "question-paper",
+        "questionNumber": 13,
+        "pages": [
+          9
+        ],
+        "ref": "Paper 30/5/3, Q13",
+        "sourcePdf": "2025/Main/Mathematics Standard/30-5-3_Mathematics Standard.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2025-main-31-4-2-q017": {
+      "id": "cbse-10-086-2025-main-31-4-2-q017",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/chemical-reactions-and-equations",
+      "topic": "heat exchange",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Assertion: Every exothermic reaction produces visible light. Reason: Combining substances to form a single product can either release or absorb heat.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both statements are true, and the reason explains the assertion."
+        },
+        {
+          "key": "B",
+          "text": "Both statements are true, but the reason does not explain the assertion."
+        },
+        {
+          "key": "C",
+          "text": "The assertion is true, and the reason is false."
+        },
+        {
+          "key": "D",
+          "text": "The assertion is false, and the reason is true."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Exothermic reactions release heat. An example can release heat without producing visible light. A combination reaction is classified by how many products form, independently of its heat change.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "chemistry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2025-main-31-4-2",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "31/4/2",
+        "pageReference": "question-paper",
+        "questionNumber": 17,
+        "pages": [
+          11
+        ],
+        "adapted": true,
+        "ref": "Paper 31/4/2, Q17",
+        "sourcePdf": "2025/Main/Science/31-4-2_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2023-main-31-4-1-q014": {
+      "id": "cbse-10-086-2023-main-31-4-1-q014",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/magnetic-effects-of-electric-current",
+      "topic": "magnetic fields",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which diagram shows the current-carrying loop’s magnetic field in the correct direction for the marked terminals?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diagram A"
+        },
+        {
+          "key": "B",
+          "text": "Diagram B"
+        },
+        {
+          "key": "C",
+          "text": "Diagram C"
+        },
+        {
+          "key": "D",
+          "text": "Diagram D"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The right-hand rule gives the direction of the field for the current around the loop. The field lines combine through the centre and curve round the outside. Diagram C follows this direction for the marked terminals.",
+      "images": [
+        {
+          "path": "images/cbse-10-086-2023-main-31-4-1-q014-01.webp",
+          "alt": "Four current-loop field patterns show a north end to the left. A and C both show small field loops near the top and bottom of the conductor, but in A the upper field arrows point up and right and in C they point up and left. B lacks those small loops, and D shows only local loops without the wider field pattern."
+        }
+      ],
+      "duplicateDraftIds": [
+        "cbse-10-086-2023-main-31-4-2-q015",
+        "cbse-10-086-2023-main-31-4-3-q013"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "physics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2023-main-31-4-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "31/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": 14,
+        "pages": [
+          7
+        ],
+        "ref": "Paper 31/4/1, Q14",
+        "sourcePdf": "2023/Main/Science/31_4_1_ Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Science_English_Medium.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2025-main-32-5-1-q005": {
+      "id": "cbse-10-087-2025-main-32-5-1-q005",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "economics/development",
+      "topic": "sustainability",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A 2017 table estimated how long oil reserves would last at unchanged extraction rates. World 50.2 years, Middle East 70 years, US 10.5 years. Which statements follow directly? I World about 50 years. II Middle East longer than the world average. III The table recommends recycling crude oil. IV US about 10 years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "I, III and IV"
+        },
+        {
+          "key": "B",
+          "text": "I, II and III"
+        },
+        {
+          "key": "C",
+          "text": "II, III and IV"
+        },
+        {
+          "key": "D",
+          "text": "I, II and IV"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The world and US figures round to about 50 and 10 years, and 70 exceeds 50.2. The figures describe reserves and give no policy recommendation.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-087-2025-main-32-5-2-q005",
+        "cbse-10-087-2025-main-32-5-3-q016"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "economics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2025-main-32-5-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "32/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": 5,
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 32/5/1, Q5",
+        "sourcePdf": "2025/Main/Social Science/32-5-1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Social%20Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2025-main-32-1-1-q011": {
+      "id": "cbse-10-087-2025-main-32-1-1-q011",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "geography/minerals-and-energy-resources",
+      "topic": "mineral distribution",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Match each mineral with the mining area given in the paper.\n\na. Iron ore · b. Mica · c. Bauxite · d. Coal\n\ni. Gaya · ii. Singarauli · iii. Chandrapur · iv. Maikala",
+      "options": [
+        {
+          "key": "A",
+          "text": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "key": "B",
+          "text": "a-iii, b-i, c-ii, d-iv"
+        },
+        {
+          "key": "C",
+          "text": "a-ii, b-iii, c-i, d-iv"
+        },
+        {
+          "key": "D",
+          "text": "a-ii, b-iii, c-iv, d-i"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The pairs in this question are iron ore with Chandrapur, mica with Gaya, bauxite with Maikala, and coal with Singarauli.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "geography",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2025-main-32-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "32/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 11,
+        "pages": [
+          11
+        ],
+        "ref": "Paper 32/1/1, Q11",
+        "sourcePdf": "2025/Main/Social Science/32-1-1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Social%20Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2026-second-board-exam-2-8-1-q003-v": {
+      "id": "cbse-10-184-2026-second-board-exam-2-8-1-q003-v",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/grammar",
+      "topic": "determiners",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which article belongs before “university” in “She is ___ university professor”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a"
+        },
+        {
+          "key": "B",
+          "text": "an"
+        },
+        {
+          "key": "C",
+          "text": "the, when introducing her profession for the first time"
+        },
+        {
+          "key": "D",
+          "text": "no article"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“University” begins with the consonant sound /y/ even though it is written with the letter u. Use “a” before that sound.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "grammar",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2026-second-board-exam-2-8-1",
+        "year": 2026,
+        "session": "second-board-exam",
+        "paperCode": "2/8/1",
+        "pageReference": "question-paper",
+        "questionNumber": "3-v",
+        "pages": [
+          8
+        ],
+        "adapted": true,
+        "ref": "Paper 2/8/1, Q3-v",
+        "sourcePdf": "2026/Second Board Exam/English Language and Literature/2_8_1_English(L & L)_E2_X_2026.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/Second_Board_X/English_Language_Literature.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-402-2026-second-board-exam-information-technology-q001-v": {
+      "id": "cbse-10-402-2026-second-board-exam-information-technology-q001-v",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "402",
+      "language": "en",
+      "chapter": "employability/entrepreneurial-skills",
+      "topic": "entrepreneurship",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A baker listens calmly to a customer who is upset about a late cake delivery. Which quality is she demonstrating?",
+      "options": [
+        {
+          "key": "A",
+          "text": "hard-working"
+        },
+        {
+          "key": "B",
+          "text": "confident"
+        },
+        {
+          "key": "C",
+          "text": "fearful"
+        },
+        {
+          "key": "D",
+          "text": "patient"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Seema remains calm while listening to an upset customer. That ability to stay calm under frustration shows patience.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "employability-skills",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-402-2026-second-board-exam-information-technology",
+        "year": 2026,
+        "session": "second-board-exam",
+        "paperCode": "89",
+        "pageReference": "question-paper",
+        "questionNumber": "1-v",
+        "pages": [
+          5
+        ],
+        "ref": "Paper 89, Q1-v",
+        "sourcePdf": "2026/Second Board Exam/Information Technology/Information_Technology.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/Second_Board_X/Information_Technology.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-402-2026-main-information-technology-q004-iv": {
+      "id": "cbse-10-402-2026-main-information-technology-q004-iv",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "402",
+      "language": "en",
+      "chapter": "it/introduction-to-database-management-system",
+      "topic": "relational model",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which of the following advantages of DBMS ensures that changes in data are reflected across all tables ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Data Sharing"
+        },
+        {
+          "key": "B",
+          "text": "Organised Storage"
+        },
+        {
+          "key": "C",
+          "text": "Data Consistency"
+        },
+        {
+          "key": "D",
+          "text": "Minimal Data Redundancy"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Data consistency means related records agree with one another after a change. This helps different parts of the database reflect the same information.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "database-management",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-402-2026-main-information-technology",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "89",
+        "pageReference": "question-paper",
+        "questionNumber": "4-iv",
+        "pages": [
+          13
+        ],
+        "ref": "Paper 89, Q4-iv",
+        "sourcePdf": "2026/Main/Information Technology/Information_Technology.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/402_INFORMATION_TECHNOLOGY.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-402-2025-main-information-technology-q004-iii": {
+      "id": "cbse-10-402-2025-main-information-technology-q004-iii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "402",
+      "language": "en",
+      "chapter": "it/starting-with-libreoffice-base",
+      "topic": "data types",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which option represents monetary values in LibreOffice Base?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Money"
+        },
+        {
+          "key": "B",
+          "text": "Currency"
+        },
+        {
+          "key": "C",
+          "text": "Rupee"
+        },
+        {
+          "key": "D",
+          "text": "Dollar"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The paper uses Currency for monetary values in LibreOffice Base. Rupee and dollar are examples of currencies rather than the name of the field type in the options.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "database-management",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-402-2025-main-information-technology",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "89",
+        "pageReference": "question-paper",
+        "questionNumber": "4-iii",
+        "pages": [
+          11
+        ],
+        "ref": "Paper 89, Q4-iii",
+        "sourcePdf": "2025/Main/Information Technology.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/X_402_MS_Information_Technology.pdf"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2025-main-31-2-3-q009": {
+      "id": "cbse-10-086-2025-main-31-2-3-q009",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/how-do-organisms-reproduce",
+      "topic": "flowering plants",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which sequence describes the pollen tube’s route after landing on the receptive surface of a flower?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stigma → ovule → ovary → style"
+        },
+        {
+          "key": "B",
+          "text": "Ovule → stigma → ovary → style"
+        },
+        {
+          "key": "C",
+          "text": "Style → stigma → ovule → ovary"
+        },
+        {
+          "key": "D",
+          "text": "Stigma → style → ovary → ovule"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pollen first lands on the stigma. Its tube then grows through the style into the ovary to reach an ovule.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "biology",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2025-main-31-2-3",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "31/2/3",
+        "pageReference": "question-paper",
+        "questionNumber": 9,
+        "pages": [
+          9
+        ],
+        "adapted": true,
+        "ref": "Paper 31/2/3, Q9",
+        "sourcePdf": "2025/Main/Science/31-2-3_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2026-main-31-4-1-q030": {
+      "id": "cbse-10-086-2026-main-31-4-1-q030",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/the-human-eye-and-the-colourful-world",
+      "topic": "eye structure and accommodation",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which pair determines the size of the opening through which light enters the eye?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Iris and pupil"
+        },
+        {
+          "key": "B",
+          "text": "Ciliary muscles and pupil"
+        },
+        {
+          "key": "C",
+          "text": "Retina and iris"
+        },
+        {
+          "key": "D",
+          "text": "Ciliary muscles and cornea"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The pupil is the opening. Muscles in the iris change its diameter and regulate how much light reaches the inside of the eye.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2026-main-31-4-2-q031",
+        "cbse-10-086-2026-main-31-4-3-q030"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "physics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2026-main-31-4-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "31/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": 30,
+        "pages": [
+          25
+        ],
+        "adapted": true,
+        "ref": "Paper 31/4/1, Q30",
+        "sourcePdf": "2026/Main/Science/1190-1_31-4-1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/086_SCIENCE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-1-1-q006-ii": {
+      "id": "cbse-10-184-2023-main-2-1-1-q006-ii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "flight/from-the-diary-of-anne-frank",
+      "topic": "diary as confidante",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In From the Diary of Anne Frank, what shows that Anne feels alone despite knowing many people?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She had a family of many people."
+        },
+        {
+          "key": "B",
+          "text": "She had loving parents."
+        },
+        {
+          "key": "C",
+          "text": "She had thirty friends."
+        },
+        {
+          "key": "D",
+          "text": "She craves for a true friend."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Anne explains that having family and acquaintances does not meet her need for a close friend in whom she can confide.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2023-main-2-1-2-q006-ii",
+        "cbse-10-184-2023-main-2-1-3-q006-ii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "first-flight-prose",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-1-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": "6-ii",
+        "pages": [
+          11
+        ],
+        "ref": "Paper 2/1/1, Q6-ii",
+        "sourcePdf": "2023/Main/English Language and Literature/2-1-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-1-1-q006-i": {
+      "id": "cbse-10-184-2023-main-2-1-1-q006-i",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "footprints/footprints-without-feet",
+      "topic": "invisibility",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In Footprints Without Feet, why does Mrs. Hall trip when the furniture appears to move by itself?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the floor was oily."
+        },
+        {
+          "key": "B",
+          "text": "she was standing on a chair."
+        },
+        {
+          "key": "C",
+          "text": "she was in a state of panic."
+        },
+        {
+          "key": "D",
+          "text": "the door was slammed."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mrs. Hall is frightened when the furniture seems to move by itself. Her panic explains why she trips in the scene.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2023-main-2-1-2-q006-i",
+        "cbse-10-184-2023-main-2-1-3-q006-i"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "footprints-without-feet",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-1-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": "6-i",
+        "pages": [
+          12
+        ],
+        "variant": "B",
+        "ref": "Paper 2/1/1, Q6-i",
+        "sourcePdf": "2023/Main/English Language and Literature/2-1-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2025-main-2-1-1-q006-ii": {
+      "id": "cbse-10-184-2025-main-2-1-1-q006-ii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "footprints/the-thief-s-story",
+      "topic": "education",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In ‘The Thief’s Story’, what did Hari Singh realise while working for Anil?",
+      "options": [
+        {
+          "key": "A",
+          "text": "that he would become a rich person one day"
+        },
+        {
+          "key": "B",
+          "text": "that Anil was a very intelligent master but a miser"
+        },
+        {
+          "key": "C",
+          "text": "that he would be able to accomplish a lot if he gets educated"
+        },
+        {
+          "key": "D",
+          "text": "that Anil made a lot of money from his job"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Anil was teaching Hari Singh to read, write and add numbers. Hari realises that learning these skills could give him opportunities far beyond the small amounts he could make by stealing.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2025-main-2-1-2-q006-ii",
+        "cbse-10-184-2025-main-2-1-3-q006-ii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "footprints-without-feet",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2025-main-2-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "2/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": "6-ii",
+        "pages": [
+          14
+        ],
+        "ref": "Paper 2/1/1, Q6-ii",
+        "sourcePdf": "2025/Main/English Language and Literature/2-1-1_English Language and Literature.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/English.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2026-main-2-2-1-q007-b-iii": {
+      "id": "cbse-10-184-2026-main-2-2-1-q007-b-iii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "poems/amanda",
+      "topic": "imagination",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Amanda imagines herself as an orphan free to roam without instructions. What feeling is strongest in that imagined situation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Excitement about freedom"
+        },
+        {
+          "key": "B",
+          "text": "Shame about her schoolwork"
+        },
+        {
+          "key": "C",
+          "text": "Fear of an approaching storm"
+        },
+        {
+          "key": "D",
+          "text": "Anger at another child"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Amanda imagines moving through the streets on her own terms. The fantasy makes solitude feel freeing rather than frightening.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2026-main-2-2-2-q007-iii",
+        "cbse-10-184-2026-main-2-2-3-q007-iii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "first-flight-poetry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2026-main-2-2-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "2/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": "7-b-iii",
+        "pages": [
+          17
+        ],
+        "adapted": true,
+        "draftId": "cbse-10-184-2026-main-2-2-1-q007-iii",
+        "ref": "Paper 2/2/1, Q7-b-iii",
+        "sourcePdf": "2026/Main/English Language and Literature/2-2-1 (1).pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/184_ENGLISH_LANGUAGE_AND_LITERATURE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-402-2025-compartment-information-technology-q004-iv": {
+      "id": "cbse-10-402-2025-compartment-information-technology-q004-iv",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "402",
+      "language": "en",
+      "chapter": "it/introduction-to-database-management-system",
+      "topic": "relational model",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which statement about LibreOffice Base is true?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is a spreadsheet software."
+        },
+        {
+          "key": "B",
+          "text": "It is a free and open source software."
+        },
+        {
+          "key": "C",
+          "text": "It can store only character data."
+        },
+        {
+          "key": "D",
+          "text": "It is a designing software."
+        }
+      ],
+      "answer": "B",
+      "explanation": "LibreOffice Base is a free, open-source database front end. It works with tables, relationships, queries, forms and reports.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "database-management",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-402-2025-compartment-information-technology",
+        "year": 2025,
+        "session": "compartment",
+        "paperCode": "89/S",
+        "pageReference": "question-paper",
+        "questionNumber": "4-iv",
+        "pages": [
+          11
+        ],
+        "ref": "Paper 89/S, Q4-iv",
+        "sourcePdf": "2025/Compartment/Information Technology/Information_Technology.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/X/INFORMATION_TECHNOLOGY.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2026-main-30-1-1-q009": {
+      "id": "cbse-10-041-2026-main-30-1-1-q009",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/introduction-to-trigonometry",
+      "topic": "relations between ratios",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Given sin θ = a/b, which expression equals cos θ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "b/√(b² − a²)"
+        },
+        {
+          "key": "B",
+          "text": "b/a"
+        },
+        {
+          "key": "C",
+          "text": "√(b² − a²)/b"
+        },
+        {
+          "key": "D",
+          "text": "a/√(b² − a²)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "For an acute angle θ, sin θ = a/b means the opposite side is a and the hypotenuse is b. Pythagoras gives the adjacent side as √(b² − a²). Cosine is adjacent divided by hypotenuse, so cos θ = √(b² − a²)/b.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "trigonometry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2026-main-30-1-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "30/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 9,
+        "pages": [
+          5
+        ],
+        "ref": "Paper 30/1/1, Q9",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/30-1-1P-Maths (Std)_X.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2025-main-30-1-1-q001": {
+      "id": "cbse-10-041-2025-main-30-1-1-q001",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/polynomials",
+      "topic": "zeroes and coefficients",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The zeroes α and β of 3x² + 6x + k satisfy α + β + αβ = −2/3. What is k?",
+      "options": [
+        {
+          "key": "A",
+          "text": "−8"
+        },
+        {
+          "key": "B",
+          "text": "8"
+        },
+        {
+          "key": "C",
+          "text": "−4"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The zeroes have sum −6/3 = −2 and product k/3. Substituting gives −2 + k/3 = −2/3, which yields k = 4.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-041-2025-main-30-1-2-q009"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2025-main-30-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "30/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 1,
+        "pages": [
+          3
+        ],
+        "ref": "Paper 30/1/1, Q1",
+        "sourcePdf": "2025/Main/Mathematics Standard/30-1-1_Mathematics Standard.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2026-main-30-2-1-q005": {
+      "id": "cbse-10-041-2026-main-30-2-1-q005",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/polynomials",
+      "topic": "zeroes and coefficients",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The zeroes α and β of px² − 2x + 3p satisfy α + β = αβ. Find p.",
+      "options": [
+        {
+          "key": "A",
+          "text": "−2/3"
+        },
+        {
+          "key": "B",
+          "text": "2/3"
+        },
+        {
+          "key": "C",
+          "text": "1/3"
+        },
+        {
+          "key": "D",
+          "text": "−1/3"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The sum of the zeroes is 2/p and the product is 3p/p = 3. Solving 2/p = 3 gives p = 2/3.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2026-main-30-2-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "30/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": 5,
+        "pages": [
+          5
+        ],
+        "ref": "Paper 30/2/1, Q5",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/30_2_1_Mathematics Std._cl.10.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2026-second-board-exam-30-7-1-q005": {
+      "id": "cbse-10-041-2026-second-board-exam-30-7-1-q005",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/polynomials",
+      "topic": "zeroes and coefficients",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The zeroes α and β of px² − 2x + 3p satisfy α + β − αβ = 0. Find p.",
+      "options": [
+        {
+          "key": "A",
+          "text": "−2/3"
+        },
+        {
+          "key": "B",
+          "text": "2/3"
+        },
+        {
+          "key": "C",
+          "text": "1/3"
+        },
+        {
+          "key": "D",
+          "text": "−1/3"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The sum is 2/p and the product is 3. Equating them gives p = 2/3.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-041-2026-second-board-exam-30-7-3-q011"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2026-second-board-exam-30-7-1",
+        "year": 2026,
+        "session": "second-board-exam",
+        "paperCode": "30/7/1",
+        "pageReference": "question-paper",
+        "questionNumber": 5,
+        "pages": [
+          5
+        ],
+        "ref": "Paper 30/7/1, Q5",
+        "sourcePdf": "2026/Second Board Exam/Mathematics Standard/30-7-1_Maths Std_E2_10_2026.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/Second_Board_X/Mathematics_Standard.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-241-2025-main-430-4-1-q011": {
+      "id": "cbse-10-241-2025-main-430-4-1-q011",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "241",
+      "language": "en",
+      "chapter": "math/introduction-to-trigonometry",
+      "topic": "identities",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "If sec θ − tan θ = 2, what is sec θ + tan θ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/2"
+        },
+        {
+          "key": "B",
+          "text": "√2"
+        },
+        {
+          "key": "C",
+          "text": "1/√2"
+        },
+        {
+          "key": "D",
+          "text": "2"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The product (sec θ + tan θ)(sec θ − tan θ) equals sec²θ − tan²θ = 1. As the second factor is 2, the first is 1/2.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-241-2025-main-430-4-2-q002",
+        "cbse-10-241-2025-main-430-4-3-q008"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "trigonometry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-241-2025-main-430-4-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "430/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": 11,
+        "pages": [
+          5
+        ],
+        "adapted": true,
+        "ref": "Paper 430/4/1, Q11",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-4-1_Mathematics Basic.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-241-2024-main-430-1-1-q001": {
+      "id": "cbse-10-241-2024-main-430-1-1-q001",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "241",
+      "language": "en",
+      "chapter": "math/polynomials",
+      "topic": "zeroes and coefficients",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The product of the zeroes of kx² − 4x − 7 is 2. Find k.",
+      "options": [
+        {
+          "key": "A",
+          "text": "−1/14"
+        },
+        {
+          "key": "B",
+          "text": "−7/2"
+        },
+        {
+          "key": "C",
+          "text": "7/2"
+        },
+        {
+          "key": "D",
+          "text": "−2/7"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The product is the constant divided by the leading coefficient. Solving −7/k = 2 gives −7/2.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-241-2024-main-430-1-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "430/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 1,
+        "pages": [
+          3
+        ],
+        "ref": "Paper 430/1/1, Q1",
+        "sourcePdf": "2024/Main/Mathematics Basic/430-1-1MATHEMATICS (BASIC).pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Mathematics.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-241-2026-main-430-5-1-q012": {
+      "id": "cbse-10-241-2026-main-430-5-1-q012",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "241",
+      "language": "en",
+      "chapter": "math/polynomials",
+      "topic": "zeroes and coefficients",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The sum of the zeroes of 3x² − kx + 6 is 2. Find k.",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "−6"
+        },
+        {
+          "key": "C",
+          "text": "−2"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For ax² + bx + c the sum of the zeroes is −b/a. Here k/3 = 2, so k = 6.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-241-2026-main-430-5-3-q017"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "algebra",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-241-2026-main-430-5-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "430/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": 12,
+        "pages": [
+          9
+        ],
+        "ref": "Paper 430/5/1, Q12",
+        "sourcePdf": "2026/Main/Mathematics Basic and Standard/1159-1_430-5-1 Mathematics (Basic).pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/241_MATHEMATICS_BASIC.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-241-2025-main-430-1-1-q008": {
+      "id": "cbse-10-241-2025-main-430-1-1-q008",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "241",
+      "language": "en",
+      "chapter": "math/triangles",
+      "topic": "SSS similarity",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Find ∠P in the diagram.\n\nIn triangle ABC, AB = 3.8 cm, AC = 3√3 cm, BC = 6 cm, ∠A = 80°, and ∠B = 60°.\nIn triangle PQR, QR = 7.6 cm, PR = 6√3 cm, and PQ = 12 cm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "60°"
+        },
+        {
+          "key": "B",
+          "text": "80°"
+        },
+        {
+          "key": "C",
+          "text": "40°"
+        },
+        {
+          "key": "D",
+          "text": "Cannot be determined"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The three sides of the second triangle are twice the matching sides of the first, so the triangles are similar by SSS. Angle P matches angle C, which is 180° − 80° − 60° = 40°.",
+      "images": [
+        {
+          "path": "images/cbse-10-241-2025-main-430-1-1-q008-01.webp",
+          "alt": "Triangle ABC has sides AB = 3.8 cm, AC = 3√3 cm and BC = 6 cm. Angles A and B are 80° and 60°. Triangle PQR has sides QR = 7.6 cm, PR = 6√3 cm and PQ = 12 cm."
+        }
+      ],
+      "duplicateDraftIds": [
+        "cbse-10-241-2025-main-430-1-2-q002",
+        "cbse-10-241-2025-main-430-1-3-q013"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "geometry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-241-2025-main-430-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "430/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 8,
+        "pages": [
+          5
+        ],
+        "ref": "Paper 430/1/1, Q8",
+        "sourcePdf": "2025/Main/Mathematics Basic/430-1-1_Mathematics Basic.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2024-main-31-2-1-q007": {
+      "id": "cbse-10-086-2024-main-31-2-1-q007",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/carbon-and-its-compounds",
+      "topic": "homologous series",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which statements describe a homologous series?\n\n(a) Successive members differ by CH₂.\n(b) Melting and boiling points increase with molecular mass.\n(c) The mass difference is 16 u.\n(d) C₂H₂ and C₃H₄ are not successive alkynes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "(a) and (b)"
+        },
+        {
+          "key": "B",
+          "text": "(b) and (c)"
+        },
+        {
+          "key": "C",
+          "text": "(a) and (c)"
+        },
+        {
+          "key": "D",
+          "text": "(c) and (d)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Successive members differ by CH₂, which has a mass of 14 u. In a homologous series, boiling and melting points generally increase with molecular mass.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2024-main-31-2-2-q001",
+        "cbse-10-086-2024-main-31-2-3-q006"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "chemistry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2024-main-31-2-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "31/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": 7,
+        "pages": [
+          7
+        ],
+        "ref": "Paper 31/2/1, Q7",
+        "sourcePdf": "2024/Main/Science/31_2_1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2025-main-31-1-1-q011": {
+      "id": "cbse-10-086-2025-main-31-1-1-q011",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/heredity",
+      "topic": "Mendelian inheritance",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "If pea plants with round and green seeds (RRyy) are crossed with pea plants having wrinkled and yellow seeds (rrYY), the seeds developed by the plants of F₁ generation will be :",
+      "options": [
+        {
+          "key": "A",
+          "text": "50% round and green"
+        },
+        {
+          "key": "B",
+          "text": "75% wrinkled and green"
+        },
+        {
+          "key": "C",
+          "text": "100% round and yellow"
+        },
+        {
+          "key": "D",
+          "text": "75% wrinkled and yellow"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The RRyy parent contributes Ry, and the rrYY parent contributes rY. All offspring are RrYy. Round (R) and yellow (Y) are dominant, so all the offspring have round, yellow seeds.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2025-main-31-1-2-q010",
+        "cbse-10-086-2025-main-31-1-3-q009"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "biology",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2025-main-31-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "31/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 11,
+        "pages": [
+          9
+        ],
+        "ref": "Paper 31/1/1, Q11",
+        "sourcePdf": "2025/Main/Science/31-1-1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip",
+        "answerKey": "CBSE 31/1/1 marking scheme, page 3"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2024-main-31-1-1-q011": {
+      "id": "cbse-10-086-2024-main-31-1-1-q011",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/life-processes",
+      "topic": "nutrition",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which statements help explain why a stoma closes?\nI. The leaf needs carbon dioxide for photosynthesis.\nII. The leaf does not need carbon dioxide for photosynthesis.\nIII. Water flows out of the guard cells.\nIV. Water flows into the guard cells.",
+      "options": [
+        {
+          "key": "A",
+          "text": "I only"
+        },
+        {
+          "key": "B",
+          "text": "I and III"
+        },
+        {
+          "key": "C",
+          "text": "II and III"
+        },
+        {
+          "key": "D",
+          "text": "II and IV"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Water leaving guard cells makes them less firm and closes the pore. Closing it when carbon dioxide is not needed also limits water loss.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2024-main-31-1-2-q011"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "biology",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2024-main-31-1-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "31/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 11,
+        "pages": [
+          9
+        ],
+        "ref": "Paper 31/1/1, Q11",
+        "sourcePdf": "2024/Main/Science/31_1_1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2023-compartment-31-c-1-q008": {
+      "id": "cbse-10-086-2023-compartment-31-c-1-q008",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/life-processes",
+      "topic": "respiration",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which molecule is initially formed when glucose is split in the cytoplasm during glycolysis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lactic acid"
+        },
+        {
+          "key": "B",
+          "text": "Ethanol"
+        },
+        {
+          "key": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "key": "D",
+          "text": "Pyruvate"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Glycolysis splits glucose into two three-carbon pyruvate molecules. The next steps depend on conditions and can include respiration or fermentation.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2023-compartment-31-c-2-q013"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "biology",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2023-compartment-31-c-1",
+        "year": 2023,
+        "session": "compartment",
+        "paperCode": "31/c/1",
+        "pageReference": "question-paper",
+        "questionNumber": 8,
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 31/c/1, Q8",
+        "sourcePdf": "2023/Compartment/Science/31_C_1 SCIENCE.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/X/Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2023-main-31-5-1-q014": {
+      "id": "cbse-10-086-2023-main-31-5-1-q014",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/magnetic-effects-of-electric-current",
+      "topic": "magnetic fields",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A horizontal wire carries current from east to west. Where does its magnetic field point from north to south? Above and below refer to the space perpendicular to the plane shown.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Directly above the wire"
+        },
+        {
+          "key": "B",
+          "text": "Directly below the wire"
+        },
+        {
+          "key": "C",
+          "text": "North of the wire in its horizontal plane"
+        },
+        {
+          "key": "D",
+          "text": "South of the wire in its horizontal plane"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Point your right thumb west along the current. Your fingers curl around the wire. At the point directly below it, they point south.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2023-main-31-5-2-q015",
+        "cbse-10-086-2023-main-31-5-3-q013"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "physics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2023-main-31-5-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "31/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": 14,
+        "pages": [
+          9
+        ],
+        "adapted": true,
+        "ref": "Paper 31/5/1, Q14",
+        "sourcePdf": "2023/Main/Science/31_5_1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Science_English_Medium.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2026-main-32-1-1-q001": {
+      "id": "cbse-10-087-2026-main-32-1-1-q001",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "history/nationalism-in-india",
+      "topic": "Non-Cooperation",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Put these in chronological order: I. Gandhi–Irwin Pact. II. Rowlatt Act. III. Poona Pact. IV. Khilafat Movement begins.",
+      "options": [
+        {
+          "key": "A",
+          "text": "I, III, IV, II"
+        },
+        {
+          "key": "B",
+          "text": "II, IV, III, I"
+        },
+        {
+          "key": "C",
+          "text": "II, IV, I, III"
+        },
+        {
+          "key": "D",
+          "text": "I, III, II, IV"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Rowlatt Act came in 1919, before the organised Khilafat mobilisation. The Gandhi–Irwin Pact followed in 1931, and the Poona Pact in 1932.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-087-2026-main-32-1-2-q004",
+        "cbse-10-087-2026-main-32-1-3-q004"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "history",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2026-main-32-1-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "32/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 1,
+        "pages": [
+          3
+        ],
+        "adapted": true,
+        "ref": "Paper 32/1/1, Q1",
+        "sourcePdf": "2026/Main/Social Science/32_1_1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/087_SOCIAL_SCIENCE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-2-1-q003-i": {
+      "id": "cbse-10-184-2023-main-2-2-1-q003-i",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/grammar",
+      "topic": "reported speech",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The teacher told the students that if they _____ submit their assignments by the end of the day, they might get an opportunity to watch the match.",
+      "options": [
+        {
+          "key": "A",
+          "text": "did not"
+        },
+        {
+          "key": "B",
+          "text": "must"
+        },
+        {
+          "key": "C",
+          "text": "would"
+        },
+        {
+          "key": "D",
+          "text": "were"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In this past-tense account, “would submit” expresses what the students might agree to do. It fits the conditional recovery of the teacher’s message.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "grammar",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-2-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": "3-i",
+        "pages": [
+          8
+        ],
+        "ref": "Paper 2/2/1, Q3-i",
+        "sourcePdf": "2023/Main/English Language and Literature/2-2-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-6-1-q002-viii": {
+      "id": "cbse-10-184-2023-main-2-6-1-q002-viii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "case-based factual passages",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The Mars mission team tested for a predicted blackout and expected to re-establish contact. Which of these claims are true?\nA. The blackout came as a surprise.\nB. The team was very nervous about recovering contact.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both claims are true."
+        },
+        {
+          "key": "B",
+          "text": "Both claims are false."
+        },
+        {
+          "key": "C",
+          "text": "Only claim A is true."
+        },
+        {
+          "key": "D",
+          "text": "Only claim B is true."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Testing ahead of time shows the blackout was anticipated. The expectation of restoring contact indicates confidence, so neither assertion fits the passage.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-6-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/6/1",
+        "pageReference": "question-paper",
+        "questionNumber": "2-viii",
+        "pages": [
+          6,
+          7
+        ],
+        "ref": "Paper 2/6/1, Q2-viii",
+        "sourcePdf": "2023/Main/English Language and Literature/2-6-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-6-2-q002-v": {
+      "id": "cbse-10-184-2023-main-2-6-2-q002-v",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "case-based factual passages",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the Mars mission passage, the Sun interrupts radio contact until 8 July. How many signals are sent daily during this blackout?",
+      "options": [
+        {
+          "key": "A",
+          "text": "None"
+        },
+        {
+          "key": "B",
+          "text": "A considerable number"
+        },
+        {
+          "key": "C",
+          "text": "An indefinite number"
+        },
+        {
+          "key": "D",
+          "text": "Only a few"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The passage describes a complete break in communication, so no signals are sent during that interval.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2023-main-2-6-3-q005-v"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-6-2",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/6/2",
+        "pageReference": "question-paper",
+        "questionNumber": "2-v",
+        "pages": [
+          6
+        ],
+        "adapted": true,
+        "draftId": "cbse-10-184-2023-main-2-6-2-q005-v",
+        "ref": "Paper 2/6/2, Q2-v",
+        "sourcePdf": "2023/Main/English Language and Literature/2-6-2 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2024-main-2-4-3-q001-i": {
+      "id": "cbse-10-184-2024-main-2-4-3-q001-i",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "discursive passages",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A passage describes plastic pollution as a growing crisis because demand for disposable products has surged beyond what collection systems can handle. Which development does it identify as the primary driver?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An increase in the collection of reusable products"
+        },
+        {
+          "key": "B",
+          "text": "Rapidly increasing production of disposable plastic products"
+        },
+        {
+          "key": "C",
+          "text": "A shift from disposable to long-lasting products"
+        },
+        {
+          "key": "D",
+          "text": "A worldwide increase in recycling capacity"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The passage links the severity of plastic pollution to the rapidly rising supply of disposable products. Existing waste management systems struggle to keep up with that growth.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2024-main-2-4-1-q001-i",
+        "cbse-10-184-2024-main-2-4-2-q001-i"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2024-main-2-4-3",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "2/4/3",
+        "pageReference": "question-paper",
+        "questionNumber": "1-i",
+        "pages": [
+          3
+        ],
+        "adapted": true,
+        "ref": "Paper 2/4/3, Q1-i",
+        "sourcePdf": "2024/Main/English Language and Literature/2_4_3_English L & L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2024-main-2-2-2-q001-iv": {
+      "id": "cbse-10-184-2024-main-2-2-2-q001-iv",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "vocabulary",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which option gives two pairs of opposites in a passage about energy resources?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Generate and produce, power and energy"
+        },
+        {
+          "key": "B",
+          "text": "Exhaustible and inexhaustible, sustainable and exhaustible"
+        },
+        {
+          "key": "C",
+          "text": "Subtle and versatile, power and energy"
+        },
+        {
+          "key": "D",
+          "text": "Generate and produce, subtle and versatile"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The prefix “in-” reverses “exhaustible”. In this passage, resources that can be sustained are contrasted with those that can be used up.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2024-main-2-2-3-q001-iv",
+        "cbse-10-184-2024-main-2-3-2-q001-iv"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2024-main-2-2-2",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "2/2/2",
+        "pageReference": "question-paper",
+        "questionNumber": "1-iv",
+        "pages": [
+          4
+        ],
+        "adapted": true,
+        "ref": "Paper 2/2/2, Q1-iv",
+        "sourcePdf": "2024/Main/English Language and Literature/2_2_2_English L & L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2025-main-2-3-1-q007-b-iv": {
+      "id": "cbse-10-184-2025-main-2-3-1-q007-b-iv",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "poems/amanda",
+      "topic": "rhyme scheme",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In Amanda!, the extract ends its lines with Amanda, Amanda, straight, Amanda, sea, me and blissfully. Which sequence best matches this rhyme pattern?",
+      "options": [
+        {
+          "key": "A",
+          "text": "pond / wand / dearest / beyond / love / dove / heart"
+        },
+        {
+          "key": "B",
+          "text": "pond / bond / beyond / love / sound / heart"
+        },
+        {
+          "key": "C",
+          "text": "her / come / beyond / love / back / heart"
+        },
+        {
+          "key": "D",
+          "text": "pond / love / beyond / around / sound / heart"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In the first choice, pond, wand and beyond occupy positions one, two and four. Love and dove form the next pair, leaving the third and last endings separate.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2025-main-2-3-2-q005-iv",
+        "cbse-10-184-2025-main-2-3-3-q005-iv"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "first-flight-poetry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2025-main-2-3-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "2/3/1",
+        "pageReference": "question-paper",
+        "questionNumber": "7-b-iv",
+        "pages": [
+          16,
+          17
+        ],
+        "draftId": "cbse-10-184-2025-main-2-3-1-q005-iv",
+        "ref": "Paper 2/3/1, Q7-b-iv",
+        "sourcePdf": "2025/Main/English Language and Literature/2-3-1_English Language and Literature.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/English.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-402-2024-main-89-information-technology-q002-vi": {
+      "id": "cbse-10-402-2024-main-89-information-technology-q002-vi",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "402",
+      "language": "en",
+      "chapter": "it/advanced-features-of-writer",
+      "topic": "mail merge",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In Writer, _________ function key is used to see the databases while implementing mail merge.",
+      "options": [
+        {
+          "key": "A",
+          "text": "F1"
+        },
+        {
+          "key": "B",
+          "text": "F2"
+        },
+        {
+          "key": "C",
+          "text": "F3"
+        },
+        {
+          "key": "D",
+          "text": "F4"
+        }
+      ],
+      "answer": "D",
+      "explanation": "In the Writer interface referenced in this paper, F4 shows the data sources used for features such as mail merge.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "practice-only",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "digital-documentation",
+      "syllabusSession": "2026-27",
+      "syllabusReason": "Mail merge is outside the current Writer chapters.",
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-402-2024-main-89-information-technology",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "89",
+        "pageReference": "question-paper",
+        "questionNumber": "2-vi",
+        "pages": [
+          7
+        ],
+        "ref": "Paper 89, Q2-vi",
+        "sourcePdf": "2024/Main/Information Technology/89_Information_Technology.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Information_Technology.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-402-2024-main-89-information-technology-q003-v": {
+      "id": "cbse-10-402-2024-main-89-information-technology-q003-v",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "402",
+      "language": "en",
+      "chapter": "it/share-and-review-a-spreadsheet",
+      "topic": "merging",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the paper’s Calc interface, which command shows differences between an original worksheet and an edited copy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Edit → Revise Document"
+        },
+        {
+          "key": "B",
+          "text": "Edit → Consolidate"
+        },
+        {
+          "key": "C",
+          "text": "Edit → Compare Document"
+        },
+        {
+          "key": "D",
+          "text": "Edit → Collaborate Document"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Compare Document compares an original and a modified copy so users can see where changes were made.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "electronic-spreadsheets",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-402-2024-main-89-information-technology",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "89",
+        "pageReference": "question-paper",
+        "questionNumber": "3-v",
+        "pages": [
+          9
+        ],
+        "ref": "Paper 89, Q3-v",
+        "sourcePdf": "2024/Main/Information Technology/89_Information_Technology.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Information_Technology.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2023-main-32-6-1-q020": {
+      "id": "cbse-10-087-2023-main-32-6-1-q020",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "civics/gender-religion-and-caste",
+      "topic": "gender inequality",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the comparison used in the 2023 civics paper, which country had the highest share of women in its national parliament among the four listed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Russia"
+        },
+        {
+          "key": "B",
+          "text": "Australia"
+        },
+        {
+          "key": "C",
+          "text": "Sweden"
+        },
+        {
+          "key": "D",
+          "text": "India"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Sweden had the largest share in this comparison. The textbook uses Nordic countries to illustrate high female political participation.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-087-2023-main-32-6-3-q010"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "political-science",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2023-main-32-6-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "32/6/1",
+        "pageReference": "question-paper",
+        "questionNumber": "20",
+        "pages": [
+          19
+        ],
+        "adapted": true,
+        "ref": "Paper 32/6/1, Q20",
+        "sourcePdf": "2023/Main/Social Science/32_6_1 Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Social_Science_English_Medium.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2025-main-32-5-1-q015": {
+      "id": "cbse-10-087-2025-main-32-5-1-q015",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "economics/development",
+      "topic": "human development indicators",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the human development comparison used in this paper, which country had the highest HDI score among those listed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pakistan"
+        },
+        {
+          "key": "B",
+          "text": "Myanmar"
+        },
+        {
+          "key": "C",
+          "text": "India"
+        },
+        {
+          "key": "D",
+          "text": "Nepal"
+        }
+      ],
+      "answer": "C",
+      "explanation": "India ranked ahead of Myanmar, Nepal and Pakistan in the comparison used for the exam. A better rank corresponds to a higher index score.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "economics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2025-main-32-5-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "32/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": 15,
+        "pages": [
+          13
+        ],
+        "adapted": true,
+        "ref": "Paper 32/5/1, Q15",
+        "sourcePdf": "2025/Main/Social Science/32-5-1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Social%20Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2024-main-32-5-1-q019": {
+      "id": "cbse-10-087-2024-main-32-5-1-q019",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "economics/sectors-of-the-indian-economy",
+      "topic": "employment",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In the textbook employment figures used for this exam, which sector accounted for the largest share of jobs in India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Primary"
+        },
+        {
+          "key": "B",
+          "text": "Secondary"
+        },
+        {
+          "key": "C",
+          "text": "Tertiary"
+        },
+        {
+          "key": "D",
+          "text": "Quaternary"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Agriculture and related primary activities employed the largest share of workers in the comparison. Employment share and share of GDP measure different things.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-087-2024-main-32-5-2-q008"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "economics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2024-main-32-5-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "32/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": "19",
+        "pages": [
+          15
+        ],
+        "adapted": true,
+        "ref": "Paper 32/5/1, Q19",
+        "sourcePdf": "2024/Main/Social Science/32_5_1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Social_Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2024-main-32-5-1-q007": {
+      "id": "cbse-10-087-2024-main-32-5-1-q007",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "geography/minerals-and-energy-resources",
+      "topic": "mineral distribution",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "According to the geography textbook data used for the 2024 exam, which state led India in bauxite production?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Maharashtra"
+        },
+        {
+          "key": "B",
+          "text": "Jharkhand"
+        },
+        {
+          "key": "C",
+          "text": "Gujarat"
+        },
+        {
+          "key": "D",
+          "text": "Odisha"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Odisha led the listed states in the data used for this question. Its Panchpatmali deposits are a major source of bauxite.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-087-2024-main-32-5-2-q020"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "geography",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2024-main-32-5-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "32/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": "7",
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 32/5/1, Q7",
+        "sourcePdf": "2024/Main/Social Science/32_5_1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Social_Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2025-main-32-5-1-q004": {
+      "id": "cbse-10-087-2025-main-32-5-1-q004",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "history/print-culture-and-the-modern-world",
+      "topic": "India",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which market change does the paper identify as a reason for the slow growth of the English-language press in eighteenth-century India?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Restrictions on regional publications"
+        },
+        {
+          "key": "B",
+          "text": "A commercial focus in English publishing"
+        },
+        {
+          "key": "C",
+          "text": "Rising demand for regional-language publications"
+        },
+        {
+          "key": "D",
+          "text": "An absence of rational thought in the press"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Readers who preferred publications in their own languages created demand for the regional press. English publications competed for a narrower readership.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "history",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2025-main-32-5-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "32/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": 4,
+        "pages": [
+          7
+        ],
+        "adapted": true,
+        "ref": "Paper 32/5/1, Q4",
+        "sourcePdf": "2025/Main/Social Science/32-5-1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Social%20Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-6-1-q001-ii": {
+      "id": "cbse-10-184-2023-main-2-6-1-q001-ii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "discursive passages",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The passage describes the ancient Egyptians using gold in a royal burial. What explains their esteem for gold in this example?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Its electrical conductivity"
+        },
+        {
+          "key": "B",
+          "text": "Its religious significance"
+        },
+        {
+          "key": "C",
+          "text": "Its use in fashionable jewellery"
+        },
+        {
+          "key": "D",
+          "text": "Its use as paper money"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The passage presents the solid gold coffin as evidence of gold’s place in ancient Egyptian religious practices. The feature being tested is that cultural significance.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2023-main-2-6-2-q001-ii",
+        "cbse-10-184-2023-main-2-6-3-q001-ii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-6-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/6/1",
+        "pageReference": "question-paper",
+        "questionNumber": "1-ii",
+        "pages": [
+          2,
+          4
+        ],
+        "ref": "Paper 2/6/1, Q1-ii",
+        "sourcePdf": "2023/Main/English Language and Literature/2-6-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-5-1-q001-i": {
+      "id": "cbse-10-184-2023-main-2-5-1-q001-i",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "inference",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A passage compares recent flood damage with losses in the past. Why has the problem gained urgency according to the writer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Floods now cause much greater damage."
+        },
+        {
+          "key": "B",
+          "text": "Relocation alone has increased."
+        },
+        {
+          "key": "C",
+          "text": "Floods happen only in the monsoon."
+        },
+        {
+          "key": "D",
+          "text": "Tornadoes are the only reason."
+        }
+      ],
+      "answer": "A",
+      "explanation": "The writer points to the growing scale of destruction over time as the reason for increased concern.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2023-main-2-5-2-q001-i",
+        "cbse-10-184-2023-main-2-5-3-q001-i"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-5-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": "1-i",
+        "pages": [
+          4
+        ],
+        "adapted": true,
+        "ref": "Paper 2/5/1, Q1-i",
+        "sourcePdf": "2023/Main/English Language and Literature/2-5-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2025-main-2-2-1-q001-vii": {
+      "id": "cbse-10-184-2025-main-2-2-1-q001-vii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "inference",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A passage describes ongoing research into cinnamon’s anti-inflammatory effects and mentions its antimicrobial properties and antioxidants. Which claim accurately reflects its cautious wording?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cinnamon gives complete protection against cancer and heart disease."
+        },
+        {
+          "key": "B",
+          "text": "Cinnamon lacks antimicrobial and antifungal properties."
+        },
+        {
+          "key": "C",
+          "text": "Its antioxidants have no effect on free radicals."
+        },
+        {
+          "key": "D",
+          "text": "Researchers are investigating possible benefits for Alzheimer’s disease, irritable bowel syndrome and colon cancer."
+        }
+      ],
+      "answer": "D",
+      "explanation": "The writer describes possible benefits under investigation. The last choice preserves that uncertainty, while the other options make absolute claims the passage does not support.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2025-main-2-2-2-q005-vii",
+        "cbse-10-184-2025-main-2-2-3-q005-vii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2025-main-2-2-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "2/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": "1-vii",
+        "pages": [
+          4
+        ],
+        "draftId": "cbse-10-184-2025-main-2-2-1-q005-vii",
+        "ref": "Paper 2/2/1, Q1-vii",
+        "sourcePdf": "2025/Main/English Language and Literature/2-2-1_English Language and Literature.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/English.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2026-main-2-1-1-q002-ii": {
+      "id": "cbse-10-184-2026-main-2-1-1-q002-ii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "inference",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Assertion: The passage describes India as having a large internet user base. Reason: It also cites unequal access to digital services as a barrier to internet use.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both statements are true, and the reason explains the assertion."
+        },
+        {
+          "key": "B",
+          "text": "Both statements are true, but the reason does not explain the assertion."
+        },
+        {
+          "key": "C",
+          "text": "The assertion is true, and the reason is false."
+        },
+        {
+          "key": "D",
+          "text": "The assertion is false, and the reason is true."
+        }
+      ],
+      "answer": "B",
+      "explanation": "The passage gives a large overall user base and also describes barriers. Those barriers explain unequal access within the population, rather than the overall size of the user base.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2026-main-2-1-2-q001-ii",
+        "cbse-10-184-2026-main-2-1-3-q002-ii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2026-main-2-1-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "2/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": "2-ii",
+        "pages": [
+          6
+        ],
+        "adapted": true,
+        "draftId": "cbse-10-184-2026-main-2-1-1-q001-ii",
+        "ref": "Paper 2/1/1, Q2-ii",
+        "sourcePdf": "2026/Main/English Language and Literature/2-1-1_English (Lang. & Lit.).pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/184_ENGLISH_LANGUAGE_AND_LITERATURE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2026-main-2-4-1-q002-ii": {
+      "id": "cbse-10-184-2026-main-2-4-1-q002-ii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "inference",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Assertion: The passage describes organisations using AI to help address public problems. Reason: Its examples include using AI in disaster prediction and agricultural support.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both statements are true, and the reason explains the assertion."
+        },
+        {
+          "key": "B",
+          "text": "Both statements are true, but the reason does not explain the assertion."
+        },
+        {
+          "key": "C",
+          "text": "The assertion is true, and the reason is false."
+        },
+        {
+          "key": "D",
+          "text": "The assertion is false, and the reason is true."
+        }
+      ],
+      "answer": "A",
+      "explanation": "These are examples of AI being applied to public needs. They support the broader statement about organisations’ use of AI for social welfare.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2026-main-2-2-4-q002-ii",
+        "cbse-10-184-2026-main-2-4-3-q002-ii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2026-main-2-4-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "2/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": "2-ii",
+        "pages": [
+          6
+        ],
+        "adapted": true,
+        "ref": "Paper 2/4/1, Q2-ii",
+        "sourcePdf": "2026/Main/English Language and Literature/1160-1_2-4-1 English (Lang. & Lit.) (1).pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/184_ENGLISH_LANGUAGE_AND_LITERATURE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2026-main-2-5-1-q002-ii": {
+      "id": "cbse-10-184-2026-main-2-5-1-q002-ii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "inference",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Assertion: A passage describes growing interest in electric vehicles. Reason: It identifies government incentives for electric vehicles as one factor encouraging adoption.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both statements are true, and the reason explains the assertion."
+        },
+        {
+          "key": "B",
+          "text": "Both statements are true, but the reason does not explain the assertion."
+        },
+        {
+          "key": "C",
+          "text": "The assertion is true, and the reason is false."
+        },
+        {
+          "key": "D",
+          "text": "The assertion is false, and the reason is true."
+        }
+      ],
+      "answer": "A",
+      "explanation": "The passage gives incentives as one reason more consumers consider electric vehicles. It does not claim that policies are the only factor.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2026-main-2-2-5-q002-ii",
+        "cbse-10-184-2026-main-2-5-3-q002-ii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2026-main-2-5-1",
+        "year": 2026,
+        "session": "main",
+        "paperCode": "2/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": "2-ii",
+        "pages": [
+          6
+        ],
+        "adapted": true,
+        "ref": "Paper 2/5/1, Q2-ii",
+        "sourcePdf": "2026/Main/English Language and Literature/1161-1_2-5-1 English (Lang. & Lit.) (1).pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/184_ENGLISH_LANGUAGE_AND_LITERATURE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q006": {
+      "id": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired-q006",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "041",
+      "language": "en",
+      "chapter": "math/coordinate-geometry",
+      "topic": "distance formula",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Find the distance between (4 cos θ + 3 sin θ, 0) and (0, 4 sin θ − 3 cos θ).",
+      "options": [
+        {
+          "key": "A",
+          "text": "25"
+        },
+        {
+          "key": "B",
+          "text": "7"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "√7"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Squaring and adding the two nonzero coordinates cancels the cross terms. The result is 25(sin² θ + cos² θ) = 25, so the distance is 5.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "coordinate-geometry",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-041-2025-main-30-b-maths-std-for-visually-impaired",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "30(B)",
+        "pageReference": "question-paper",
+        "questionNumber": 6,
+        "pages": [
+          5
+        ],
+        "ref": "Paper 30(B), Q6",
+        "sourcePdf": "2025/Main/Mathematics Standard/30 B_Maths Std for Visually Impaired.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2025-main-31-1-1-q012": {
+      "id": "cbse-10-086-2025-main-31-1-1-q012",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/life-processes",
+      "topic": "respiration",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Glucose breaks down to pyruvate and energy at site (a). The pyruvate then breaks down to lactic acid and energy at site (b). What are sites (a) and (b), in that order?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mitochondria and Oxygen deficient muscle cells"
+        },
+        {
+          "key": "B",
+          "text": "Cytoplasm and Oxygen rich muscle cells"
+        },
+        {
+          "key": "C",
+          "text": "Cytoplasm and Yeast cells"
+        },
+        {
+          "key": "D",
+          "text": "Cytoplasm and Oxygen deficient muscle cells"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Glycolysis takes place in the cytoplasm, where glucose is broken down to pyruvate. When oxygen is limited in muscle cells, pyruvate is converted to lactic acid. That makes the two sites the cytoplasm and oxygen-deficient muscle cells.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2025-main-31-1-2-q012",
+        "cbse-10-086-2025-main-31-1-3-q008"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "biology",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2025-main-31-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "31/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 12,
+        "pages": [
+          9
+        ],
+        "ref": "Paper 31/1/1, Q12",
+        "sourcePdf": "2025/Main/Science/31-1-1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip",
+        "answerKey": "CBSE 31/1/1 marking scheme, page 3"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2025-main-32-1-1-q013": {
+      "id": "cbse-10-087-2025-main-32-1-1-q013",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "civics/federalism",
+      "topic": "levels of government",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which country–system pair matches the classification used in the CBSE textbook?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Canada Unitary"
+        },
+        {
+          "key": "B",
+          "text": "Bolivia Federal"
+        },
+        {
+          "key": "C",
+          "text": "Australia Unitary"
+        },
+        {
+          "key": "D",
+          "text": "Spain Federal"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The textbook uses Spain as an example of a country that shares authority between the centre and regional governments. Canada and Australia also share power federally, while Bolivia is classified as unitary in the question’s options.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "political-science",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2025-main-32-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "32/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 13,
+        "pages": [
+          11
+        ],
+        "ref": "Paper 32/1/1, Q13",
+        "sourcePdf": "2025/Main/Social Science/32-1-1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Social%20Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2024-main-2-5-2-q003-viii": {
+      "id": "cbse-10-184-2024-main-2-5-2-q003-viii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/grammar",
+      "topic": "modals",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A privacy notice intends a definite commitment about future action. Which change best expresses that in “Your email address can only be recorded if you choose to send a message. It will not be used for any other purpose”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "can → will"
+        },
+        {
+          "key": "B",
+          "text": "choose → chooses"
+        },
+        {
+          "key": "C",
+          "text": "purpose → purposes"
+        },
+        {
+          "key": "D",
+          "text": "for → of"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“Will” states what the service commits to doing when the condition is met. “Can” describes possibility.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "grammar",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2024-main-2-5-2",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "2/5/2",
+        "pageReference": "question-paper",
+        "questionNumber": "3-viii",
+        "pages": [
+          10
+        ],
+        "adapted": true,
+        "ref": "Paper 2/5/2, Q3-viii",
+        "sourcePdf": "2024/Main/English Language and Literature/2_5_2_English L & L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-4-1-q003-xi": {
+      "id": "cbse-10-184-2023-main-2-4-1-q003-xi",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/grammar",
+      "topic": "reported speech",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A farmer said to a passerby, “Drive four kilometres and then turn right.” Which option reports that advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The farmer said he may drive four kilometres and turn right."
+        },
+        {
+          "key": "B",
+          "text": "The farmer said he should drive four kilometres and then turn right."
+        },
+        {
+          "key": "C",
+          "text": "The farmer said he might have driven four kilometres and turned right."
+        },
+        {
+          "key": "D",
+          "text": "The farmer said he had already driven four kilometres."
+        }
+      ],
+      "answer": "B",
+      "explanation": "“Should” reports the directions as advice. The reported sentence also changes “you” to “he”.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2023-main-2-4-3-q003-xi"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "grammar",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-4-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": "3-xi",
+        "pages": [
+          8
+        ],
+        "ref": "Paper 2/4/1, Q3-xi",
+        "sourcePdf": "2023/Main/English Language and Literature/2-4-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2024-main-2-1-1-q003-iv": {
+      "id": "cbse-10-184-2024-main-2-1-1-q003-iv",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/grammar",
+      "topic": "reported speech",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "A student said, “I was overloaded with assignments.” Later the librarian reported the conversation. Which backshifted clause follows “The student explained that …”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "he had been overloaded with assignments"
+        },
+        {
+          "key": "B",
+          "text": "he has been overloaded with assignments"
+        },
+        {
+          "key": "C",
+          "text": "he is overloaded with assignments"
+        },
+        {
+          "key": "D",
+          "text": "he will be overloaded with assignments"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In conventional reported speech after a past-tense reporting verb, the original past state is backshifted to the past perfect. It was already true before the student explained the absence.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "grammar",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2024-main-2-1-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "2/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": "3-iv",
+        "pages": [
+          8
+        ],
+        "adapted": true,
+        "ref": "Paper 2/1/1, Q3-iv",
+        "sourcePdf": "2024/Main/English Language and Literature/2_1_1_English L & L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2025-main-2-2-1-q003-viii": {
+      "id": "cbse-10-184-2025-main-2-2-1-q003-viii",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/grammar",
+      "topic": "tenses",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "In a diary entry about a past day, complete the sentence: “I felt excited as I _____ on a new project.”",
+      "options": [
+        {
+          "key": "A",
+          "text": "embarking"
+        },
+        {
+          "key": "B",
+          "text": "embark"
+        },
+        {
+          "key": "C",
+          "text": "embarked"
+        },
+        {
+          "key": "D",
+          "text": "have embarked"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The sentence narrates a completed event in the past. “Embarked” agrees with the past tense already established by “started”.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2025-main-2-2-2-q003-viii",
+        "cbse-10-184-2025-main-2-2-3-q003-viii"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "grammar",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2025-main-2-2-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "2/2/1",
+        "pageReference": "question-paper",
+        "questionNumber": "3-viii",
+        "pages": [
+          10
+        ],
+        "ref": "Paper 2/2/1, Q3-viii",
+        "sourcePdf": "2025/Main/English Language and Literature/2-2-1_English Language and Literature.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/English.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2023-main-2-4-1-q002-vi": {
+      "id": "cbse-10-184-2023-main-2-4-1-q002-vi",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/reading",
+      "topic": "case-based factual passages",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "The Ladakh passage describes meltwater from masses of ice as the traditional local water supply. Which source does it name?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Glaciers"
+        },
+        {
+          "key": "B",
+          "text": "Rivers"
+        },
+        {
+          "key": "C",
+          "text": "Streams"
+        },
+        {
+          "key": "D",
+          "text": "Water springs"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Glaciers store frozen water and release it as they melt. The passage discusses creating artificial glaciers to supplement that supply.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-184-2023-main-2-4-2-q004-vi",
+        "cbse-10-184-2023-main-2-4-3-q004-vi"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "reading",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2023-main-2-4-1",
+        "year": 2023,
+        "session": "main",
+        "paperCode": "2/4/1",
+        "pageReference": "question-paper",
+        "questionNumber": "2-vi",
+        "pages": [
+          6
+        ],
+        "adapted": true,
+        "draftId": "cbse-10-184-2023-main-2-4-1-q004-v",
+        "ref": "Paper 2/4/1, Q2-vi",
+        "sourcePdf": "2023/Main/English Language and Literature/2-4-1 ENGLISH L_L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2025-main-31-1-1-q008": {
+      "id": "cbse-10-086-2025-main-31-1-1-q008",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/life-processes",
+      "topic": "nutrition",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Secretion of less saliva in mouth will effect the conversion of :",
+      "options": [
+        {
+          "key": "A",
+          "text": "proteins into amino acids"
+        },
+        {
+          "key": "B",
+          "text": "fats into fatty acids and glycerol"
+        },
+        {
+          "key": "C",
+          "text": "starch into simple sugars"
+        },
+        {
+          "key": "D",
+          "text": "sugars into alcohol"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Saliva contains salivary amylase, an enzyme that starts breaking starch into simpler sugars. With less saliva, less of this breakdown takes place in the mouth.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-086-2025-main-31-1-2-q009",
+        "cbse-10-086-2025-main-31-1-3-q012"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "biology",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2025-main-31-1-1",
+        "year": 2025,
+        "session": "main",
+        "paperCode": "31/1/1",
+        "pageReference": "question-paper",
+        "questionNumber": 8,
+        "pages": [
+          7
+        ],
+        "ref": "Paper 31/1/1, Q8",
+        "sourcePdf": "2025/Main/Science/31-1-1_Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip",
+        "answerKey": "CBSE 31/1/1 marking scheme, page 3"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-086-2025-compartment-31-b-s-science-blind-q014": {
+      "id": "cbse-10-086-2025-compartment-31-b-s-science-blind-q014",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "086",
+      "language": "en",
+      "chapter": "science/the-human-eye-and-the-colourful-world",
+      "topic": "eye structure and accommodation",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Which two eye structures work together to change the size of the opening that admits light?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cornea and retina"
+        },
+        {
+          "key": "B",
+          "text": "Iris and pupil"
+        },
+        {
+          "key": "C",
+          "text": "Ciliary muscles and optic nerve"
+        },
+        {
+          "key": "D",
+          "text": "Lens and retina"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The pupil is the opening, and muscles in the iris change its diameter. The retina detects light after it is focused inside the eye.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "physics",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-086-2025-compartment-31-b-s-science-blind",
+        "year": 2025,
+        "session": "compartment",
+        "paperCode": "31/b/s/science/blind",
+        "pageReference": "question-paper",
+        "questionNumber": 14,
+        "pages": [
+          11
+        ],
+        "adapted": true,
+        "ref": "Paper 31/b/s/science/blind, Q14",
+        "sourcePdf": "2025/Compartment/Science/31(B)-S Science Blind.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/X/SCIENCE.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-087-2024-main-32-5-1-q001": {
+      "id": "cbse-10-087-2024-main-32-5-1-q001",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "087",
+      "language": "en",
+      "chapter": "history/the-rise-of-nationalism-in-europe",
+      "topic": "conservatism and the Congress of Vienna",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Who hosted the Congress of Vienna in 1815?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Austrian Chancellor Duke Metternich"
+        },
+        {
+          "key": "B",
+          "text": "Ernst Renan"
+        },
+        {
+          "key": "C",
+          "text": "William I"
+        },
+        {
+          "key": "D",
+          "text": "Otto von Bismarck"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Austria’s Metternich hosted the meeting where European powers sought to restore order after the Napoleonic wars.",
+      "images": [],
+      "duplicateDraftIds": [
+        "cbse-10-087-2024-main-32-5-2-q006"
+      ],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "history",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-087-2024-main-32-5-1",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "32/5/1",
+        "pageReference": "question-paper",
+        "questionNumber": "1",
+        "pages": [
+          3
+        ],
+        "adapted": true,
+        "ref": "Paper 32/5/1, Q1",
+        "sourcePdf": "2024/Main/Social Science/32_5_1_Social Science.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Social_Science.zip"
+      },
+      "marksBasis": "practice"
+    },
+    "cbse-10-184-2024-main-2-1-3-q003-xi": {
+      "id": "cbse-10-184-2024-main-2-1-3-q003-xi",
+      "board": "CBSE",
+      "class": 10,
+      "subject": "184",
+      "language": "en",
+      "chapter": "english-skills/grammar",
+      "topic": "tenses",
+      "difficulty": null,
+      "type": "MCQ",
+      "formats": [],
+      "marks": 1,
+      "question": "Complete the song line in the simple present. “In the night, the stars ___ your dreams.”",
+      "options": [
+        {
+          "key": "A",
+          "text": "shines"
+        },
+        {
+          "key": "B",
+          "text": "shine"
+        },
+        {
+          "key": "C",
+          "text": "shone"
+        },
+        {
+          "key": "D",
+          "text": "shining"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The plural subject “stars” takes the base form “shine” in the simple present.",
+      "images": [],
+      "duplicateDraftIds": [],
+      "status": "reviewed",
+      "classificationStatus": "classified",
+      "syllabusStatus": "eligible",
+      "active": true,
+      "version": 1,
+      "curriculumGroup": "grammar",
+      "syllabusSession": "2026-27",
+      "syllabusReason": null,
+      "source": {
+        "kind": "cbse-past-paper",
+        "paperId": "cbse-10-184-2024-main-2-1-3",
+        "year": 2024,
+        "session": "main",
+        "paperCode": "2/1/3",
+        "pageReference": "question-paper",
+        "questionNumber": "3-xi",
+        "pages": [
+          9
+        ],
+        "adapted": true,
+        "ref": "Paper 2/1/3, Q3-xi",
+        "sourcePdf": "2024/Main/English Language and Literature/2_1_3_English L & L.pdf",
+        "answerKeyUrl": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/English_Language_Lit.zip"
+      },
+      "marksBasis": "practice"
+    }
+  },
+  "papers": {
+    "CBSE-10-041-FULL-002": 1,
+    "CBSE-10-041-FULL-003": 1,
+    "CBSE-10-041-FULL-008": 1,
+    "CBSE-10-041-FULL-010": 1,
+    "CBSE-10-041-PRACTICE-005": 1,
+    "CBSE-10-041-PRACTICE-014": 1,
+    "CBSE-10-041-PRACTICE-016": 1,
+    "CBSE-10-041-QUICK-009": 1,
+    "CBSE-10-041-QUICK-010": 1,
+    "CBSE-10-241-FULL-007": 1,
+    "CBSE-10-241-PRACTICE-017": 1,
+    "CBSE-10-086-FULL-001": 1,
+    "CBSE-10-086-FULL-010": 1,
+    "CBSE-10-086-PRACTICE-012": 1,
+    "CBSE-10-086-QUICK-003": 1,
+    "CBSE-10-086-QUICK-006": 1,
+    "CBSE-10-086-QUICK-009": 1,
+    "CBSE-10-087-FULL-001": 1,
+    "CBSE-10-087-FULL-002": 2,
+    "CBSE-10-087-FULL-004": 1,
+    "CBSE-10-087-FULL-005": 1,
+    "CBSE-10-087-PRACTICE-008": 1,
+    "CBSE-10-087-QUICK-005": 1,
+    "CBSE-10-087-QUICK-007": 1,
+    "CBSE-10-087-QUICK-008": 1,
+    "CBSE-10-184-QUICK-001": 1,
+    "CBSE-10-184-QUICK-005": 1,
+    "CBSE-10-184-QUICK-006": 1,
+    "CBSE-10-184-QUICK-007": 2,
+    "CBSE-10-184-QUICK-008": 1,
+    "CBSE-10-402-FULL-003": 2,
+    "CBSE-10-402-FULL-004": 2,
+    "CBSE-10-402-PRACTICE-003": 2,
+    "CBSE-10-402-PRACTICE-005": 2,
+    "CBSE-10-402-PRACTICE-007": 2,
+    "CBSE-10-402-QUICK-002": 1,
+    "CBSE-10-402-QUICK-003": 2,
+    "CBSE-10-402-QUICK-006": 1
+  }
+}

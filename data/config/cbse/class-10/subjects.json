@@ -1,0 +1,94 @@
+[
+  {
+    "code": "041",
+    "name": "Mathematics Standard",
+    "syllabus": "maths",
+    "books": [
+      "math"
+    ],
+    "board": "CBSE",
+    "enabled": true,
+    "class": 10,
+    "folder": "mathematics-standard-041"
+  },
+  {
+    "code": "241",
+    "name": "Mathematics Basic",
+    "syllabus": "maths",
+    "books": [
+      "math"
+    ],
+    "board": "CBSE",
+    "enabled": true,
+    "class": 10,
+    "folder": "mathematics-basic-241"
+  },
+  {
+    "code": "086",
+    "name": "Science",
+    "syllabus": "science",
+    "books": [
+      "science"
+    ],
+    "board": "CBSE",
+    "enabled": true,
+    "class": 10,
+    "folder": "science-086"
+  },
+  {
+    "code": "087",
+    "name": "Social Science",
+    "syllabus": "social",
+    "books": [
+      "history",
+      "geography",
+      "civics",
+      "economics"
+    ],
+    "board": "CBSE",
+    "enabled": true,
+    "class": 10,
+    "folder": "social-science-087"
+  },
+  {
+    "code": "184",
+    "name": "English Language and Literature",
+    "syllabus": "english",
+    "books": [
+      "flight",
+      "poems",
+      "footprints",
+      "english-skills"
+    ],
+    "board": "CBSE",
+    "enabled": true,
+    "class": 10,
+    "folder": "english-184"
+  },
+  {
+    "code": "402",
+    "name": "Information Technology",
+    "syllabus": "it",
+    "books": [
+      "employability",
+      "it"
+    ],
+    "board": "CBSE",
+    "enabled": true,
+    "class": 10,
+    "folder": "information-technology-402"
+  },
+  {
+    "code": "085",
+    "name": "Hindi B",
+    "syllabus": "hindi",
+    "books": [
+      "sparsh",
+      "sanchayan",
+      "hindi-skills"
+    ],
+    "board": "CBSE",
+    "enabled": false,
+    "class": 10
+  }
+]

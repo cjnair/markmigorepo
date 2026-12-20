@@ -1,0 +1,16 @@
+{
+  "sha256": "8ed54646386dc544563938953945e084055a16091a093e437dd1bfcdfef01baf",
+  "note": "Checked linear systems, factors, root relations and graph intercepts. Two parameters yield non-real roots.",
+  "issues": {},
+  "previousSha256": "03e1e95505a22c09d8438a89657bc36c1493302e1eaee89eac4d2057f9de487d",
+  "resolved": {
+    "69": [
+      "Domain",
+      "Coefficient calculation is correct, but the discriminant is -82. No real zeroes exist. Use a real-root example or explicitly allow complex roots."
+    ],
+    "77": [
+      "Domain",
+      "Coefficient calculation is correct, but the discriminant is -36. No real zeroes exist. Use a real-root example or explicitly allow complex roots."
+    ]
+  }
+}

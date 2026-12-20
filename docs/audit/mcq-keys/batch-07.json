@@ -1,0 +1,12 @@
+{
+  "sha256": "5586db6b59e90b28d46e37e256aff464e11d60e99d0bf9a6d74ad296e3f4a8b1",
+  "note": "Checked factorisations, HCF and LCM, shadow lengths and frequency classes. Row 97 crosses N/2 within 20–30 and uses 30–40 for the mode.",
+  "issues": {},
+  "previousSha256": "41d7f90f6c130c9a8b16d5660acf0849445e0a0942f4de812d2b71835c2fc884",
+  "resolved": {
+    "4": [
+      "Explanation",
+      "B simplifies correctly. Keep the original restriction x ≥ 0 after cancelling radicals so students do not accept −1 as a solution."
+    ]
+  }
+}

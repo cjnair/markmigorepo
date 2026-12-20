@@ -1,0 +1,66 @@
+{
+  "responseTypes": {
+    "MCQ": "Choose one of four options",
+    "OBJECTIVE": "Other fixed answer, such as a word or number",
+    "VSA": "Very short answer",
+    "SA": "Short answer",
+    "LA": "Long answer",
+    "WRITING": "Extended writing task",
+    "MAP": "Locate or label on a map",
+    "DRAW": "Produce a diagram or graph"
+  },
+  "containers": {
+    "CASE_STUDY": "Shared case and linked parts",
+    "PASSAGE": "Reading comprehension",
+    "EXTRACT": "Literary extract",
+    "MULTIPART": "Other linked parts",
+    "CHOICE": "Internal alternatives, e.g. OR"
+  },
+  "formats": [
+    "direct",
+    "assertion-reason",
+    "statement-based",
+    "matching",
+    "sequence",
+    "gap-fill",
+    "editing",
+    "numerical",
+    "proof",
+    "diagram-based",
+    "data-based",
+    "map-based"
+  ],
+  "rules": [
+    "Set type to one response code on each answerable item. Use containerType on parents and keep subQuestions together.",
+    "Store marks per item. Sum required parts only. For CHOICE use the marks for the required selection, never sum alternatives.",
+    "Use formats as optional tags. Keep source.session separate from type. Store chapter as book/chapter-id and topic as a listed label.",
+    "An MCQ needs four options and one answer key. Written items may omit the model answer. Save student responses separately."
+  ],
+  "examples": [
+    {
+      "type": "MCQ",
+      "formats": [
+        "assertion-reason"
+      ],
+      "marks": 1
+    },
+    {
+      "containerType": "CASE_STUDY",
+      "marks": 4,
+      "subQuestions": [
+        {
+          "type": "MCQ",
+          "marks": 1
+        },
+        {
+          "type": "VSA",
+          "marks": 1
+        },
+        {
+          "type": "SA",
+          "marks": 2
+        }
+      ]
+    }
+  ]
+}

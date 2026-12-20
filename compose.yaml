@@ -1,0 +1,33 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: markmigo
+      POSTGRES_DB: markmigo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U markmigo -d markmigo"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  web:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8090:8090"
+    environment:
+      APP_ENV: ${APP_ENV:-local}
+      APP_URL: ${APP_URL:-http://127.0.0.1:8090}
+      ENABLE_DEMO_LOGIN: "false"
+      DATABASE_URL: postgresql://markmigo:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db/markmigo
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8090/health/ready', timeout=5)"]
+      interval: 15s
+      timeout: 7s
+      retries: 5
+volumes:
+  pgdata:
