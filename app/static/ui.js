@@ -27,13 +27,6 @@ function modal(html){
 }
 function auth(mode){
  const reg=mode==='register',ad=mode==='adminlogin',verify=mode==='verify'
- if(!S.demoLogin&&!ad&&!verify){
-  modal(`<div class="auth-brand">${logo}</div><h2>Welcome to MarkMigo</h2>
-  <p>Sign in securely with your Google account to continue.</p>
-  <button type="button" class="primary wide" data-go="google">Continue with Google</button>
-  <p id="info">Your student account and progress will be linked to your Google email.</p>`)
-  return
- }
  modal(`<div class="auth-brand">${logo}</div><h2>${reg?'Create your account':ad?'Admin sign in':verify?'Enter your code':'Welcome back'}</h2>
  ${!ad&&!verify?'<button type="button" class="primary wide" data-go="google">Continue with Google</button><p class="auth-divider">or</p>':''}<form id="auth" data-mode="${mode}">
  ${ad||verify?`<label>${ad?'Admin code from your server terminal':'Six-digit code'}<input name="pin" required autocomplete="one-time-code"></label>`:`${reg?'<label>First name<input name="name" required maxlength="60"></label><label>Phone (optional)<input name="phone" type="tel"></label>':''}<label>Email<input type="email" name="email" required></label>`}
@@ -503,13 +496,6 @@ async function render(){
   document.body.classList.remove('taking','menu-open');main.inert=false
   $('header').innerHTML=''
   main.innerHTML='<h2>Account suspended</h2><p>Contact your administrator for help.</p>'+btn('Sign out','logout')
-  return
- }
- if(!S.demoLogin&&S.user.role==='guest'){
-  document.body.classList.remove('taking','menu-open');main.inert=false
-  $('header').innerHTML=''
-  main.innerHTML='<section class="welcome"><h1>Welcome to MarkMigo</h1><p>CBSE Class 10 practice · Sign in with Google to access your student account.</p></section>'
-  auth('login')
   return
  }
  let [page,v,part]=location.hash.slice(1).split('/')
