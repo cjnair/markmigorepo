@@ -12,6 +12,7 @@ from settings import Settings
 from access import image_allowed, question_image
 from store import now
 from store import setup,expire,session,handle
+from google_auth import authorization_url,exchange_code,pkce_pair
 
 STATIC=Path(__file__).resolve().parent/'static'
 MAX_BODY=32_000_000
@@ -21,8 +22,8 @@ def dispatch(config,key,token,action,data):
     with transaction(config.database) as db:
         expire(db)
         token,user=session(db,token)
-        if not config.demo and user['role']!='guest':
-            raise ValueError('Account access is disabled during the infrastructure preview.')
+        if not config.demo and not config.google_client_id and user['role']!='guest':
+            raise ValueError('Account access is disabled until Google sign-in is configured.')
         result=handle(db,token,user,action,data,key)
         if action in ('admin','verify'):
             replacement=secrets.token_urlsafe(32)
@@ -56,6 +57,51 @@ def create_app(config=None):
         response.headers['Content-Security-Policy']="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
         return response
 
+    @app.get('/auth/google')
+    def google_start(request:Request):
+        if not config.google_client_id or not config.google_client_secret: return JSONResponse({'error':'Google sign-in is not configured yet.'},503)
+        state=secrets.token_urlsafe(32)
+        verifier,challenge=pkce_pair()
+        with transaction(config.database) as db:
+            expire(db)
+            token,user=session(db,request.cookies.get('mm_preview',''))
+            db.execute('UPDATE sessions SET challenge=?,expires=? WHERE token=?',(json.dumps({'google_state':state,'google_verifier':verifier,'until':now()+600}),now()+600,token))
+        response=JSONResponse({'url':authorization_url(config.google_client_id,config.origin+'/auth/google/callback',state,challenge)})
+        response.set_cookie('mm_preview',token,max_age=600,secure=secure,httponly=True,samesite='lax')
+        return response
+
+    @app.get('/auth/google/callback')
+    def google_callback(request:Request,code:str='',state:str='',error:str=''):
+        from fastapi.responses import RedirectResponse
+        failed=RedirectResponse('/?signin=failed',status_code=303)
+        if error or not code or not state or not config.google_client_id or not config.google_client_secret: return failed
+        token=request.cookies.get('mm_preview','')
+        with transaction(config.database) as db:
+            row=db.execute('SELECT * FROM sessions WHERE token=? AND expires>?',(token,now())).fetchone()
+            try: challenge=json.loads(row['challenge'] or '{}') if row else {}
+            except (TypeError,ValueError): challenge={}
+            if not row or challenge.get('until',0)<=now() or not secrets.compare_digest(str(challenge.get('google_state','')),state): return RedirectResponse('/?signin=expired',status_code=303)
+            verifier=challenge.get('google_verifier','')
+        try: profile=exchange_code(code,verifier,config.google_client_id,config.google_client_secret,config.origin+'/auth/google/callback')
+        except ValueError: return failed
+        with transaction(config.database) as db:
+            row=db.execute('SELECT * FROM sessions WHERE token=? AND expires>?',(token,now())).fetchone()
+            if not row: return RedirectResponse('/?signin=expired',status_code=303)
+            user=db.execute('SELECT * FROM users WHERE google_sub=?',(profile['sub'],)).fetchone()
+            if user is None: user=db.execute('SELECT * FROM users WHERE lower(email)=?',(profile['email'],)).fetchone()
+            if user is not None:
+                if user['role'] in ('admin','suspended') or (user['google_sub'] and user['google_sub']!=profile['sub']): return failed
+                if not user['google_sub']: db.execute('UPDATE users SET google_sub=? WHERE id=?',(profile['sub'],user['id']))
+                uid=user['id']
+            else:
+                uid=secrets.token_hex(16)
+                db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES(?,?,?,'','student',?)",(uid,profile['email'],profile['name'],profile['sub']))
+            if row['uid']!=uid: db.execute("UPDATE attempts SET uid=? WHERE uid=? AND EXISTS (SELECT 1 FROM users WHERE id=? AND role='guest')",(uid,row['uid'],row['uid']))
+            replacement=secrets.token_urlsafe(32)
+            db.execute('UPDATE sessions SET token=?,uid=?,challenge=NULL,expires=? WHERE token=?',(replacement,uid,now()+3600,token))
+        response=RedirectResponse('/#home',status_code=303)
+        response.set_cookie('mm_preview',replacement,max_age=3600,secure=secure,httponly=True,samesite='strict')
+        return response
     @app.get('/health/live')
     def live():
         return {'status':'ok'}
