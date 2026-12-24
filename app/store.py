@@ -29,7 +29,7 @@ def setup(path,demo=True):
         if isinstance(db,Postgres):
             db.execute("SELECT setval(pg_get_serial_sequence('papers','id'), (SELECT MAX(id) FROM papers))")
         if demo:
-            db.execute("INSERT INTO users VALUES('demo','student@example.test','Isha Nair','', 'student') ON CONFLICT DO NOTHING")
+            db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES('demo','student@example.test','Isha Nair','','student',NULL) ON CONFLICT DO NOTHING")
             db.execute("UPDATE users SET name='Isha Nair' WHERE id='demo' AND email='student@example.test' AND name IN ('Ananya','Ananya Rao')")
 
 
@@ -48,7 +48,7 @@ def session(db,token):
     if not r:
         token=secrets.token_urlsafe(32)
         uid=secrets.token_hex(16)
-        db.execute("INSERT INTO users VALUES(?,NULL,'Guest','','guest')",(uid,))
+        db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES(?,NULL,'Guest','','guest',NULL)",(uid,))
         db.execute("INSERT INTO sessions VALUES(?,?,?,NULL)",(token,uid,now()+86400))
     else:
         uid=r['uid']
@@ -178,6 +178,34 @@ def handle(db,token,user,path,data,admin_key):
     if path=='logout':
         db.execute('DELETE FROM sessions WHERE token=?',(token,))
         return {}
+    if path=='profile':
+        require(role=='student','Only registered students can view a profile.')
+        return dict(name=user['name'] or '',email=user['email'] or '',phone=user['phone'] or '',
+                    class_grade=user['class_grade'] or '',school_name=user['school_name'] or '',
+                    guardian_name=user['guardian_name'] or '',guardian_phone=user['guardian_phone'] or '')
+    if path=='update-profile':
+        require(role=='student','Only registered students can update a profile.')
+        name=data.get('name')
+        phone=data.get('phone','')
+        class_grade=data.get('class_grade','')
+        school_name=data.get('school_name','')
+        guardian_name=data.get('guardian_name','')
+        guardian_phone=data.get('guardian_phone','')
+        require(isinstance(name,str) and 1<=len(name.strip())<=60,'Enter a name between 1 and 60 characters.')
+        require(isinstance(phone,str) and len(phone.strip())<=24 and
+                all(ch.isdigit() or ch in '+- ()' for ch in phone.strip()),
+                'Enter a valid phone number or leave it blank.')
+        require(isinstance(class_grade,str) and len(class_grade.strip())<=30,'Class / Grade must be 30 characters or fewer.')
+        require(isinstance(school_name,str) and len(school_name.strip())<=120,'School name must be 120 characters or fewer.')
+        require(isinstance(guardian_name,str) and len(guardian_name.strip())<=60,'Parent / Guardian name must be 60 characters or fewer.')
+        require(isinstance(guardian_phone,str) and len(guardian_phone.strip())<=24 and
+                all(ch.isdigit() or ch in '+- ()' for ch in guardian_phone.strip()),
+                'Enter a valid parent / guardian contact number or leave it blank.')
+        db.execute('UPDATE users SET name=?,phone=?,class_grade=?,school_name=?,guardian_name=?,guardian_phone=? WHERE id=?',
+                   (name.strip(),phone.strip(),class_grade.strip(),school_name.strip(),guardian_name.strip(),guardian_phone.strip(),uid))
+        return dict(name=name.strip(),email=user['email'] or '',phone=phone.strip(),
+                    class_grade=class_grade.strip(),school_name=school_name.strip(),
+                    guardian_name=guardian_name.strip(),guardian_phone=guardian_phone.strip())
     if role=='suspended':
         require(path=='state','Account suspended.')
         return dict(user=dict(user),suspended=True)
@@ -269,12 +297,12 @@ def handle(db,token,user,path,data,admin_key):
         require(admin_key is not None)
         if path=='admin':
             require(secrets.compare_digest(data['pin'],admin_key),'Check the admin code in the server terminal.')
-            db.execute("INSERT INTO users VALUES('admin','admin@local','Admin','','admin') ON CONFLICT DO NOTHING")
+            db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES('admin','admin@local','Admin','','admin',NULL) ON CONFLICT DO NOTHING")
             new='admin'
         else:
             ch=json.loads(db.execute('SELECT challenge FROM sessions WHERE token=?',(token,)).fetchone()['challenge'] or '{}')
             require(ch.get('until',0)>now() and ch['otp']==data['pin'],'Invalid or expired code.')
-            db.execute("INSERT INTO users VALUES(?,?,?,?,'student') ON CONFLICT DO NOTHING",
+            db.execute("INSERT INTO users(id,email,name,phone,role) VALUES(?,?,?,?,'student') ON CONFLICT DO NOTHING",
                        (secrets.token_hex(16),ch['email'],ch['name'],ch['phone']))
             new=db.execute('SELECT id FROM users WHERE email=?',(ch['email'],)).fetchone()['id']
             if role=='guest':

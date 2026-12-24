@@ -10,6 +10,8 @@ class Settings:
     origin:str
     database:str=field(repr=False)
     demo:bool=False
+    google_client_id:str=''
+    google_client_secret:str=field(default='',repr=False)
 
     @classmethod
     def read(cls,env=None):
@@ -36,4 +38,8 @@ class Settings:
                 raise ValueError('Missing PostgreSQL host or database')
         elif not local or not Path(db).is_absolute():
             raise ValueError('Use PostgreSQL outside local mode or an absolute local SQLite path.')
-        return cls(mode,origin,db,demo=='true')
+        client_id=values.get('GOOGLE_CLIENT_ID','').strip()
+        client_secret=values.get('GOOGLE_CLIENT_SECRET','').strip()
+        if bool(client_id)!=bool(client_secret):
+            raise ValueError('Set both GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET to enable Google sign-in.')
+        return cls(mode,origin,db,demo=='true',client_id,client_secret)
