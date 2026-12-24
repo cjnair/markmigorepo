@@ -196,7 +196,7 @@ function shell(page){
  <span class="kicker">My learning</span>${item('progress','chart','Progress')}${item('results','history','Results')}${item('saved','bookmark','Saved questions',S.bookmarks.length)}
  ${admin?item('admin','grid','Administration',S.reports.filter(r=>!r.resolved).length):''}</nav>
  <div class="side-bottom">${student()?btn(icon('palette')+'Themes','themes','plain'):''}${btn(icon('help')+'Help','how','plain')}
- ${signIn?`${btn('Sign in','login','primary wide')}${btn('Register','register','soft wide')}${S.demoLogin?btn('Admin sign in','adminlogin','plain'):''}`:''}
+ ${signIn?`${btn('Create free account','register','primary wide')}${btn('Sign in','login','soft wide')}${S.demoLogin?btn('Admin sign in','adminlogin','plain'):''}`:''}
  <div class="profile">${avatar}<div><strong>${esc(S.user.name)}</strong><small>${admin?'Administrator':student()?planLabel(S.access):'CBSE · Class 10'}</small></div>
  ${guest?'':'<button title="Sign out" aria-label="Sign out" data-go="logout">'+icon('logout')+'</button>'}</div></div></div>`
  $('header').querySelectorAll('a').forEach(a=>a.onclick=()=>toggleSidebar(false))
@@ -259,9 +259,10 @@ function accessPrompt(){
  if(student())return `<section class="access-prompt"><div class="access-icon">${icon('unlock')}</div><div><h3>${S.access.status==='expired'?'Your Pro access has expired':'Go further with MarkMigo Pro'}</h3><p>Unlock full mocks, chapter practice and your complete results history.</p></div><div class="access-actions">${btn('Explore Pro','upgrade')}</div></section>`
  const guest=S.user.role==='guest'
  const title='Want more practice?'
- const message=S.demoLogin
-  ? 'Register to try more tests and save your results after verification.':'This preview includes free quick tests only. Registration is currently unavailable.'
- const actions=guest&&S.demoLogin?btn('Register','register')+btn('Sign in','login','plain')
+ const message=guest
+  ? 'Create a free account to save your results, track your progress and unlock more practice. You can keep trying sample tests as a guest.'
+  : 'Create an account to save your results and track your progress.'
+ const actions=guest?btn('Create free account','register','primary')+btn('Sign in','login','plain')
   : ''
  return `<section class="access-prompt"><div class="access-icon">${icon('unlock')}</div>
  <div><h3>${title}</h3><p>${message}</p></div>${actions?`<div class="access-actions">${actions}</div>`:''}</section>`
