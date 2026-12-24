@@ -188,7 +188,8 @@ function shell(page){
  const item=(path,key,label,count)=>`<a href="#${path}" ${active===path?'aria-current="page"':''}>${icon(key)}${label}${count?`<b>${count}</b>`:''}</a>`
  const signIn=guest
  const guestActions=signIn?`<span class="guest-actions">${btn('Register','register','primary')}${btn('Sign in','login','plain')}</span>`:avatar
- $('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}${guestActions}</div>
+ $('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}</div>
+  ${signIn?`<div class="top-actions">${guestActions}</div>`:''}
  <div class="scrim" data-go="hide-menu"></div>
  <div id="sidebar"><div class="sidebar-brand">${logo}<button id="menu-close" aria-label="Close navigation" data-go="hide-menu">${icon('close')}</button></div>
  <nav aria-label="Portal"><span class="kicker">Study</span>
@@ -297,7 +298,11 @@ function profilePage(){
  <label for="profile-name">Full name<input id="profile-name" name="name" type="text" maxlength="60" minlength="1" required value="${esc(u.name||'')}"></label>
  <label for="profile-email">Google email<input id="profile-email" type="email" value="${esc(u.email||'')}" readonly aria-describedby="email-note"></label>
  <small id="email-note">Your verified Google email is used to sign in and cannot be changed here.</small>
- <label for="profile-phone">Phone number <span class="muted">(optional)</span><input id="profile-phone" name="phone" type="tel" maxlength="24" value="${esc(u.phone||'')}" placeholder="Add a contact number"></label>
+ <label for="profile-phone">Student phone number <span class="muted">(optional)</span><input id="profile-phone" name="phone" type="tel" maxlength="24" value="${esc(u.phone||'')}" placeholder="Add a contact number"></label>
+ <label for="profile-grade">Class / Grade <span class="muted">(optional)</span><input id="profile-grade" name="class_grade" type="text" maxlength="30" value="${esc(u.class_grade||'')}" placeholder="e.g. Class 8"></label>
+ <label for="profile-school">School name <span class="muted">(optional)</span><input id="profile-school" name="school_name" type="text" maxlength="120" value="${esc(u.school_name||'')}" placeholder="Enter school name"></label>
+ <label for="profile-guardian">Parent / Guardian name <span class="muted">(optional)</span><input id="profile-guardian" name="guardian_name" type="text" maxlength="60" value="${esc(u.guardian_name||'')}" placeholder="Enter parent or guardian name"></label>
+ <label for="profile-guardian-phone">Parent / Guardian contact number <span class="muted">(optional)</span><input id="profile-guardian-phone" name="guardian_phone" type="tel" maxlength="24" value="${esc(u.guardian_phone||'')}" placeholder="Enter contact number"></label>
  <button class="primary" type="submit">Save changes</button>
  </form></section>
  <section class="surface"><h2>Account</h2><p><strong>Account type</strong><br>Student</p><p><strong>Access plan</strong><br>${esc(planLabel(S.access))}</p><p class="muted">Your test history and saved questions are linked to this account.</p></section></div>`
