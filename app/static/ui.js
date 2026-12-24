@@ -574,7 +574,7 @@ document.onsubmit=async e=>{
    {action:values.action,user:values.user,expires:values.until?Date.parse(values.until+'T23:59:59+05:30')/1000:null}
   await api('access',change);dialog.close();await render();notify('Access settings updated')
  }else if(form.id==='student-profile'){
-  await api('update-profile',{name:values.name,phone:values.phone||''})
+  await api('update-profile',{name:values.name,phone:values.phone||'',class_grade:values.class_grade||'',school_name:values.school_name||'',guardian_name:values.guardian_name||'',guardian_phone:values.guardian_phone||''})
   await render();notify('Profile updated successfully')
  }else if(form.id==='study-plan'){
   await api('plan',{goal:Number(values.goal),days:d.getAll('day')})
