@@ -131,6 +131,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  .sidebar-brand{margin:0 4px 18px}.sidebar-brand .logo{font-size:21px}
  .exam{grid-template-columns:minmax(0,1fr) 242px;gap:14px}.exam .panel{padding:17px}
 }
+.guest-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.guest-actions .primary,.guest-actions .plain{white-space:nowrap}
+@media(min-width:761px){.mobile-bar .guest-actions{display:none}}
+@media(max-width:760px){.mobile-bar .guest-actions{display:flex;gap:6px}.mobile-bar .guest-actions button{display:inline-flex;padding:8px 11px;font-size:12px;min-height:36px}.mobile-bar .guest-actions .plain{border:1px solid var(--line);background:transparent}}
 @media(max-width:760px){
  .dashboard,.plan-layout{grid-template-columns:1fr;gap:15px}.my-subjects,.weekly{grid-column:auto;grid-row:auto}
  .date-chip{display:none}.dl-heading{margin-bottom:18px;flex-wrap:wrap}.dl-heading h1{font-size:28px}.dl-heading p{font-size:13px}
