@@ -289,6 +289,19 @@ function planPage(){
  ${weekdays.map((day,i)=>`<label>${day}<select name="day"><option value="">Open day</option>${order.map(c=>`<option value="${c}" ${S.plan.days[i]===c?'selected':''}>${name(c)}</option>`).join('')}</select></label>`).join('')}
  <button class="primary">Save plan</button></form><div>${week()}<p>Finish a test with at least one answer to count a study day. Your plan repeats each week.${S.user.role==='guest'?' Guest plans last for this session.':''}</p></div></div>`
 }
+function profilePage(){
+ const u=S.user
+ main.innerHTML=topLine('My profile','View and update the information linked to your MarkMigo account.')+
+ `<div class="profile-layout"><section class="surface"><h2>Personal information</h2>
+ <form id="student-profile" class="profile-form">
+ <label for="profile-name">Full name<input id="profile-name" name="name" type="text" maxlength="60" minlength="1" required value="${esc(u.name||'')}"></label>
+ <label for="profile-email">Google email<input id="profile-email" type="email" value="${esc(u.email||'')}" readonly aria-describedby="email-note"></label>
+ <small id="email-note">Your verified Google email is used to sign in and cannot be changed here.</small>
+ <label for="profile-phone">Phone number <span class="muted">(optional)</span><input id="profile-phone" name="phone" type="tel" maxlength="24" value="${esc(u.phone||'')}" placeholder="Add a contact number"></label>
+ <button class="primary" type="submit">Save changes</button>
+ </form></section>
+ <section class="surface"><h2>Account</h2><p><strong>Account type</strong><br>Student</p><p><strong>Access plan</strong><br>${esc(planLabel(S.access))}</p><p class="muted">Your test history and saved questions are linked to this account.</p></section></div>`
+}
 function resultsPage(){
  const done=S.history.filter(r=>r.finished).sort((a,b)=>b.finished-a.finished)
  main.innerHTML=topLine('Results',pro()?'Review your answers, marks and teacher feedback.':`Your last ${S.limits.history} results · MCQ scores and practice answers.`)+`<section class="surface">${done.map(r=>summary(r)).join('')||'<p>Complete a test to see your results.</p>'}${btn('Choose a subject','subjects')}</section>${accessPrompt()}`
