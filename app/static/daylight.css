@@ -232,3 +232,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .profile-form button{justify-self:start;min-width:150px;margin-top:5px}
 .profile-layout .surface>p{line-height:1.6}
 @media(max-width:760px){.profile-layout{grid-template-columns:1fr}}
+
+/* Guest authentication stays in the top-right, outside the navigation menu. */
+.top-actions{position:fixed;top:14px;right:24px;z-index:12}
+.top-actions .guest-actions{display:flex;align-items:center;gap:8px}
+.top-actions .guest-actions button{white-space:nowrap}
+@media(max-width:760px){.top-actions{top:9px;right:12px}.top-actions .guest-actions{gap:6px}.top-actions .guest-actions button{padding:8px 11px;font-size:12px;min-height:36px}.top-actions .guest-actions .plain{border:1px solid var(--line);background:transparent}}
