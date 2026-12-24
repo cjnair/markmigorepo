@@ -178,6 +178,20 @@ def handle(db,token,user,path,data,admin_key):
     if path=='logout':
         db.execute('DELETE FROM sessions WHERE token=?',(token,))
         return {}
+    if path=='profile':
+        require(role=='student','Only registered students can view a profile.')
+        return dict(name=user['name'] or '',email=user['email'] or '',phone=user['phone'] or '')
+    if path=='update-profile':
+        require(role=='student','Only registered students can update a profile.')
+        name=data.get('name')
+        phone=data.get('phone','')
+        require(isinstance(name,str) and 1<=len(name.strip())<=60,'Enter a name between 1 and 60 characters.')
+        require(isinstance(phone,str) and len(phone.strip())<=24 and
+                all(ch.isdigit() or ch in '+- ()' for ch in phone.strip()),
+                'Enter a valid phone number or leave it blank.')
+        db.execute('UPDATE users SET name=?,phone=? WHERE id=?',
+                   (name.strip(),phone.strip(),uid))
+        return dict(name=name.strip(),email=user['email'] or '',phone=phone.strip())
     if role=='suspended':
         require(path=='state','Account suspended.')
         return dict(user=dict(user),suspended=True)
