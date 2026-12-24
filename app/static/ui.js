@@ -507,11 +507,12 @@ async function render(){
  }
  let [page,v,part]=location.hash.slice(1).split('/')
  shell(page||'home')
- if((page==='plan'&&!pro())||(!student()&&['progress','results','saved'].includes(page))){
+ if((page==='plan'&&!pro())||(!student()&&['profile','progress','results','saved'].includes(page))){
   main.innerHTML=topLine(({plan:'Study plan',progress:'Progress',results:'Results',saved:'Saved questions'})[page],page==='plan'?(student()?'Personal study plans are available with Pro.':'Register to explore study tools.'):'Register to save questions and track your results.')+accessPrompt()
   return
  }
- if(page==='subjects')main.innerHTML=cards()
+ if(page==='profile')profilePage()
+ else if(page==='subjects')main.innerHTML=cards()
  else if(page==='papers')papersPage(v,part)
  else if(page==='results')resultsPage()
  else if(page==='plan')planPage()
@@ -572,6 +573,9 @@ document.onsubmit=async e=>{
   const change=form.id==='limits'?{action:'limits',quick:Number(values.quick),mixed:Number(values.mixed)}:
    {action:values.action,user:values.user,expires:values.until?Date.parse(values.until+'T23:59:59+05:30')/1000:null}
   await api('access',change);dialog.close();await render();notify('Access settings updated')
+ }else if(form.id==='student-profile'){
+  await api('update-profile',{name:values.name,phone:values.phone||''})
+  await render();notify('Profile updated successfully')
  }else if(form.id==='study-plan'){
   await api('plan',{goal:Number(values.goal),days:d.getAll('day')})
   await render();notify('Study plan saved')
