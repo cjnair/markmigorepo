@@ -187,7 +187,8 @@ function shell(page){
  const avatar=`<span class="avatar">${initials}</span>`
  const item=(path,key,label,count)=>`<a href="#${path}" ${active===path?'aria-current="page"':''}>${icon(key)}${label}${count?`<b>${count}</b>`:''}</a>`
  const signIn=guest&&S.demoLogin
- $('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}${signIn?btn('Sign in','login','plain'):avatar}</div>
+ const guestActions=signIn?`<span class="guest-actions">${btn('Register','register','primary')}${btn('Sign in','login','plain')}</span>`:avatar
+ $('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}${guestActions}</div>
  <div class="scrim" data-go="hide-menu"></div>
  <div id="sidebar"><div class="sidebar-brand">${logo}<button id="menu-close" aria-label="Close navigation" data-go="hide-menu">${icon('close')}</button></div>
  <nav aria-label="Portal"><span class="kicker">Study</span>
