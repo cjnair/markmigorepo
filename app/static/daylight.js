@@ -193,7 +193,7 @@ function shell(page){
  <div id="sidebar"><div class="sidebar-brand">${logo}<button id="menu-close" aria-label="Close navigation" data-go="hide-menu">${icon('close')}</button></div>
  <nav aria-label="Portal"><span class="kicker">Study</span>
  ${item('home','home','Dashboard')}${item('subjects','book','Subjects')}${item('papers','file','Mock tests')}${item('plan','calendar','Study plan')}
- <span class="kicker">My learning</span>${item('progress','chart','Progress')}${item('results','history','Results')}${item('saved','bookmark','Saved questions',S.bookmarks.length)}
+ <span class="kicker">My learning</span>${student()?item('profile','grid','My profile'):''}${item('progress','chart','Progress')}${item('results','history','Results')}${item('saved','bookmark','Saved questions',S.bookmarks.length)}
  ${admin?item('admin','grid','Administration',S.reports.filter(r=>!r.resolved).length):''}</nav>
  <div class="side-bottom">${student()?btn(icon('palette')+'Themes','themes','plain'):''}${btn(icon('help')+'Help','how','plain')}
  ${signIn?`${btn('Create free account','register','primary wide')}${btn('Sign in','login','soft wide')}${S.demoLogin?btn('Admin sign in','adminlogin','plain'):''}`:''}
