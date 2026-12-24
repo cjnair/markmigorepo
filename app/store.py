@@ -180,18 +180,32 @@ def handle(db,token,user,path,data,admin_key):
         return {}
     if path=='profile':
         require(role=='student','Only registered students can view a profile.')
-        return dict(name=user['name'] or '',email=user['email'] or '',phone=user['phone'] or '')
+        return dict(name=user['name'] or '',email=user['email'] or '',phone=user['phone'] or '',
+                    class_grade=user['class_grade'] or '',school_name=user['school_name'] or '',
+                    guardian_name=user['guardian_name'] or '',guardian_phone=user['guardian_phone'] or '')
     if path=='update-profile':
         require(role=='student','Only registered students can update a profile.')
         name=data.get('name')
         phone=data.get('phone','')
+        class_grade=data.get('class_grade','')
+        school_name=data.get('school_name','')
+        guardian_name=data.get('guardian_name','')
+        guardian_phone=data.get('guardian_phone','')
         require(isinstance(name,str) and 1<=len(name.strip())<=60,'Enter a name between 1 and 60 characters.')
         require(isinstance(phone,str) and len(phone.strip())<=24 and
                 all(ch.isdigit() or ch in '+- ()' for ch in phone.strip()),
                 'Enter a valid phone number or leave it blank.')
-        db.execute('UPDATE users SET name=?,phone=? WHERE id=?',
-                   (name.strip(),phone.strip(),uid))
-        return dict(name=name.strip(),email=user['email'] or '',phone=phone.strip())
+        require(isinstance(class_grade,str) and len(class_grade.strip())<=30,'Class / Grade must be 30 characters or fewer.')
+        require(isinstance(school_name,str) and len(school_name.strip())<=120,'School name must be 120 characters or fewer.')
+        require(isinstance(guardian_name,str) and len(guardian_name.strip())<=60,'Parent / Guardian name must be 60 characters or fewer.')
+        require(isinstance(guardian_phone,str) and len(guardian_phone.strip())<=24 and
+                all(ch.isdigit() or ch in '+- ()' for ch in guardian_phone.strip()),
+                'Enter a valid parent / guardian contact number or leave it blank.')
+        db.execute('UPDATE users SET name=?,phone=?,class_grade=?,school_name=?,guardian_name=?,guardian_phone=? WHERE id=?',
+                   (name.strip(),phone.strip(),class_grade.strip(),school_name.strip(),guardian_name.strip(),guardian_phone.strip(),uid))
+        return dict(name=name.strip(),email=user['email'] or '',phone=phone.strip(),
+                    class_grade=class_grade.strip(),school_name=school_name.strip(),
+                    guardian_name=guardian_name.strip(),guardian_phone=guardian_phone.strip())
     if role=='suspended':
         require(path=='state','Account suspended.')
         return dict(user=dict(user),suspended=True)
