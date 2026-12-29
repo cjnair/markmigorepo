@@ -22,7 +22,7 @@ def dispatch(config,key,token,action,data):
     with transaction(config.database) as db:
         expire(db)
         token,user=session(db,token)
-        if not config.demo and not config.google_client_id and user['role']!='guest':
+        if not config.demo and not config.google_client_id and user['role'] not in ('guest','admin'):
             raise ValueError('Account access is disabled until Google sign-in is configured.')
         if action=='admin-login':
             if not config.admin_username or not config.admin_password:
