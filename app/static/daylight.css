@@ -239,40 +239,40 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .top-actions .guest-actions button{white-space:nowrap}
 @media(max-width:760px){.top-actions{top:9px;right:12px}.top-actions .guest-actions{gap:6px}.top-actions .guest-actions button{padding:8px 11px;font-size:12px;min-height:36px}.top-actions .guest-actions .plain{border:1px solid var(--line);background:transparent}}
 
-/* Mock tests: place the selected subject directly under the page heading. */
+/* Mock Test subject picker: clear and calm, without an oversized focus-like frame. */
 .dl-heading:has(.subject-picker){
  display:grid;
  grid-template-columns:minmax(0,1fr);
  justify-content:stretch;
  align-items:start;
- gap:12px;
+ gap:10px;
 }
 .subject-picker{
  display:block;
- width:min(100%,420px);
+ width:min(100%,360px);
  margin:0;
- color:#581c87;
+ color:var(--ink);
  font-size:14px;
- font-weight:750;
+ font-weight:650;
 }
-.subject-picker>span{display:block;margin:0 0 7px}
+.subject-picker>span{display:block;margin:0 0 6px;color:var(--muted);font-weight:650}
 .subject-picker select{
  display:block;
  width:100%;
- min-height:58px;
- padding:0 46px 0 18px;
- border:2px solid #7e22ce;
- border-radius:14px;
- background:#f3e8ff;
- color:#581c87;
- font-size:18px;
- font-weight:750;
- box-shadow:0 0 0 4px #a855f71f,0 5px 16px #6d28d91f;
+ min-height:52px;
+ padding:0 42px 0 15px;
+ border:1px solid #b9a6d0;
+ border-radius:12px;
+ background:#fff;
+ color:#34204a;
+ font-size:17px;
+ font-weight:650;
+ box-shadow:0 1px 3px #28203a0b;
  cursor:pointer;
 }
-.subject-picker select:hover{border-color:#6b21a8;background-color:#ead7ff}
-.subject-picker select:focus-visible{outline:3px solid #a855f7;outline-offset:4px}
+.subject-picker select:hover{border-color:#8b5bb4;background:#fcf9ff}
+.subject-picker select:focus-visible{outline:2px solid #8b5bb4;outline-offset:2px}
 @media(max-width:760px){
  .subject-picker{width:100%}
- .subject-picker select{min-height:54px;font-size:17px}
+ .subject-picker select{min-height:50px;font-size:16px}
 }
