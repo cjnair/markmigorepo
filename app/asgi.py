@@ -147,6 +147,8 @@ def create_app(config=None):
             return JSONResponse({'error':'Please wait before sending another message.'},429)
         try:
             data=await request.json()
+            if not isinstance(data,dict):
+                raise ValueError()
             name=data.get('name','').strip()
             contact=data.get('contact','').strip()
             message=data.get('message','').strip()
@@ -162,7 +164,7 @@ def create_app(config=None):
             try: port=int(os.getenv('SMTP_PORT','587'))
             except ValueError: port=587
             use_tls=os.getenv('SMTP_USE_TLS','true').lower()=='true'
-            if not recipients or not host or not sender or not re.fullmatch(r'[^@\\s]+@[^@\\s]+\\.[^@\\s]+',sender):
+            if not recipients or not host or not sender or not re.fullmatch(r'[^@\s]+@[^@\s]+\.[^@\s]+',sender):
                 return JSONResponse({'error':'Contact email is not configured yet. Please try again later.'},503)
             if any(parseaddr(x)[1]!=x or '@' not in x for x in recipients):
                 return JSONResponse({'error':'Contact recipient configuration is invalid.'},503)
@@ -171,9 +173,9 @@ def create_app(config=None):
             mail['From']=sender
             mail['To']=', '.join(recipients)
             reply=parseaddr(contact)[1]
-            if reply==contact and '@' in contact and re.fullmatch(r'[^@\\s]+@[^@\\s]+\\.[^@\\s]+',contact):
+            if reply==contact and '@' in contact and re.fullmatch(r'[^@\s]+@[^@\s]+\.[^@\s]+',contact):
                 mail['Reply-To']=contact
-            mail.set_content(f'MarkMigo contact form submission\\n\\nSender name: {name}\\nSender contact: {contact}\\n\\nMessage:\\n{message}\\n')
+            mail.set_content(f'MarkMigo contact form submission\n\nSender name: {name}\nSender contact: {contact}\n\nMessage:\n{message}\n')
             with smtplib.SMTP(host,port,timeout=15) as smtp:
                 if use_tls: smtp.starttls()
                 if username: smtp.login(username,password)
