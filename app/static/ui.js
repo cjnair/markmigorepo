@@ -216,24 +216,46 @@ function manage(id){
  select.onchange=()=>{$('#expiry').hidden=$('#expiry input').disabled=!['grant','extend','complimentary'].includes(select.value)}
  select.onchange()
 }
+function adminSummary(){
+ const attempts=S.adminAttempts||[]
+ main.innerHTML=topLine('Summary Report','All-student performance with student, subject and date filters.')+
+ `<section class="surface"><div class="filters">
+ <label>Student<select id="report-student"><option value="">All students</option>${S.users.map(u=>`<option value="${esc(u.id)}">${esc(u.name)} · ${esc(u.email)}</option>`).join('')}</select></label>
+ <label>Subject<select id="report-subject"><option value="">All subjects</option>${Object.keys(S.subjects).map(c=>`<option value="${c}">${esc(name(c))}</option>`).join('')}</select></label>
+ <label>Date range<select id="report-period"><option value="">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
+ </div><div id="admin-report-output"></div></section>`
+ const student=$('#report-student'),subject=$('#report-subject'),period=$('#report-period'),out=$('#admin-report-output')
+ function draw(){
+  const since=period.value?Date.now()/1000-Number(period.value)*86400:0
+  const rows=attempts.filter(a=>(!student.value||a.uid===student.value)&&(!subject.value||a.code===subject.value)&&Math.max(a.finished||0,a.started||0)>=since)
+  const completed=rows.filter(a=>a.finished),graded=completed.filter(a=>a.total>a.pending)
+  const earned=graded.reduce((n,a)=>n+a.score,0),possible=graded.reduce((n,a)=>n+a.total-a.pending,0)
+  const pct=possible?Math.round(100*earned/possible):0
+  const metric=(label,value)=>`<div><small>${label}</small><strong>${value}</strong></div>`
+  const subjectRows=Object.keys(S.subjects).filter(c=>!subject.value||c===subject.value).map(c=>{
+   const group=completed.filter(a=>a.code===c),scored=group.filter(a=>a.total>a.pending),e=scored.reduce((n,a)=>n+a.score,0),t=scored.reduce((n,a)=>n+a.total-a.pending,0)
+   return `<div class="line"><strong>${esc(name(c))}</strong><span>${group.length} completed · ${t?Math.round(100*e/t)+'% average':'No graded marks'}</span></div>`
+  }).join('')
+  out.innerHTML=`<div class="metric-strip">${metric('Users',student.value?'1':S.users.length)}${metric('Attempts',rows.length)}${metric('Completed',completed.length)}${metric('Average score',possible?pct+'%':'—')}</div>
+  <div class="metric-strip">${metric('Marks earned',possible?earned+' / '+possible:'—')}${metric('Pending evaluation',rows.filter(a=>a.pending>0).length)}${metric('In progress',rows.filter(a=>!a.finished).length)}</div>
+  <section><h3>Subject-wise summary</h3>${subjectRows}</section>
+  <section><h3>Test history (${rows.length})</h3>${rows.map(a=>`<div class="line"><div><strong>${esc(a.name||'Student')} · ${esc(name(a.code))} · ${esc(a.title)}</strong><small>${new Date((a.finished||a.started)*1000).toLocaleString('en-IN')} · ${a.finished?(a.total>a.pending?a.score+'/'+(a.total-a.pending)+' marks':'Awaiting review'):'In progress'}</small></div>${a.finished?btn('View answers','exam/'+a.id,'soft'):'<span>In progress</span>'}</div>`).join('')||'<p>No tests match these filters.</p>'}`
+ }
+ student.onchange=draw;subject.onchange=draw;period.onchange=draw;draw()
+}
 function adminPage(tab){
- const sections=[['requests','Students',S.users.length],['reports','Reports',S.reports.filter(r=>!r.resolved).length],['grading','Evaluation',S.queue.filter(r=>r.pending).length],['papers','Papers',S.papers.length]]
+ const sections=[['requests','All Users',S.users.length],['summary','Summary Report',S.adminAttempts?.length||0],['papers','Test Papers & Answers',S.papers.length],['reports','Question Reports',S.reports.filter(r=>!r.resolved).length],['grading','Written Evaluation',S.queue.filter(r=>r.pending).length]]
  const selected=sections.some(([key])=>key===tab)?tab:'requests'
- main.innerHTML=topLine('Administration','Manage student access, reports, grading and papers.')+
+ main.innerHTML=topLine('Administration','Users, performance reports, test papers and answer evaluation.')+
  `<div class="tabs">${sections.map(([key,label,count])=>`<a href="#admin/${key}" ${key===selected?'aria-current="page"':''}>${label} · ${count}</a>`).join('')}</div>
  <section class="surface" ${selected==='requests'?'':'hidden'}>${members()}</section>
- <section class="surface" ${selected==='reports'?'':'hidden'}>
- <h3>Question reports (${S.reports.filter(r=>!r.resolved).length} open)</h3>
- ${S.reports.filter(r=>!r.resolved).map(reportCard).join('')||'<p>No open reports.</p>'}
- <details><summary>Resolved reports</summary>${S.reports.filter(r=>r.resolved).map(reportCard).join('')}</details>
- </section><section class="surface" ${selected==='grading'?'':'hidden'}>
- <h3>Written evaluation</h3>${S.queue.filter(r=>r.pending).map(r=>summary(r,true)).join('')||'<p>All caught up.</p>'}
- <details><summary>All submissions (${S.queue.length})</summary>${S.queue.map(r=>summary(r,true)).join('')}</details>
- </section><section class="surface" ${selected==='papers'?'':'hidden' }><h3>Manage papers</h3><div class="row"><select id="codes">${Object.keys(S.subjects).map(c=>`<option value="${c}">${name(c)}</option>`).join('')}</select>${btn('Create paper','create')}</div>
- <div id="papers"></div></section>`
- $('#student-email').oninput=filterMembers
- filterMembers()
- $('#codes').value=currentCode||'041';adminList()
+ <section class="surface" ${selected==='summary'?'':'hidden'}><div id="summary-host"></div></section>
+ <section class="surface" ${selected==='papers'?'':'hidden'}><h3>Test papers and answers</h3><p>Preview a paper to inspect its questions and answer key, or publish/unpublish it.</p><div class="row"><select id="codes">${Object.keys(S.subjects).map(c=>`<option value="${c}">${name(c)}</option>`).join('')}</select>${btn('Create paper','create')}</div><div id="papers"></div></section>
+ <section class="surface" ${selected==='reports'?'':'hidden'}><h3>Question reports (${S.reports.filter(r=>!r.resolved).length} open)</h3>${S.reports.filter(r=>!r.resolved).map(reportCard).join('')||'<p>No open reports.</p>'}<details><summary>Resolved reports</summary>${S.reports.filter(r=>r.resolved).map(reportCard).join('')}</details></section>
+ <section class="surface" ${selected==='grading'?'':'hidden'}><h3>Written evaluation</h3>${S.queue.filter(r=>r.pending).map(r=>summary(r,true)).join('')||'<p>All caught up.</p>'}<details><summary>All submissions (${S.queue.length})</summary>${S.queue.map(r=>summary(r,true)).join('')}</details></section>`
+ if(selected==='requests'){$('#student-email').oninput=filterMembers;filterMembers()}
+ if(selected==='summary')adminSummary()
+ if(selected==='papers'){$('#codes').value=currentCode||'041';adminList()}
 }
 function adminList(){
  currentCode=$('#codes').value
