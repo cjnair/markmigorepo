@@ -195,7 +195,7 @@ function shell(page){
  <span class="kicker">My learning</span>${student()?item('profile','grid','My profile'):''}${item('progress','chart','Progress')}${item('results','history','Results')}${item('saved','bookmark','Saved questions',S.bookmarks.length)}
  ${admin?item('admin','grid','Administration',S.reports.filter(r=>!r.resolved).length):''}</nav>
  <div class="side-bottom">${student()?btn(icon('palette')+'Themes','themes','plain'):''}${btn(icon('help')+'Help','how','plain')}
- ${signIn?btn('Admin sign in','adminlogin','plain'):''}
+ ${btn('Contact us','contact','plain')}
  <div class="profile">${avatar}<div><strong>${esc(S.user.name)}</strong><small>${admin?'Administrator':student()?planLabel(S.access):'CBSE · Class 10'}</small></div>
  ${guest?'':'<button title="Sign out" aria-label="Sign out" data-go="logout">'+icon('logout')+'</button>'}</div></div></div>`
  $('header').querySelectorAll('a').forEach(a=>a.onclick=()=>toggleSidebar(false))
@@ -243,7 +243,8 @@ const availability=sets=>sets.some(p=>p.requires)?sets.filter(p=>!p.requires).le
 const dateIST=t=>new Date(t*1000).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',year:'numeric'})
 function planLabel(a){
  if(a.plan!=='pro')return a.status==='expired'?'Free · Pro expired':'Free'
- return (a.status==='trial'?'Pro trial':'Pro')+' · '+dateIST(a.expires)
+ const expiry=Number(a.expires)
+ return (a.status==='trial'?'Pro trial':'Pro')+(Number.isFinite(expiry)&&expiry>0?' · '+dateIST(expiry):' · Active')
 }
 function upgrade(){
  const l=S.freeLimits
