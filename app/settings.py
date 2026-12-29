@@ -12,6 +12,9 @@ class Settings:
     demo:bool=False
     google_client_id:str=''
     google_client_secret:str=field(default='',repr=False)
+    admin_username:str=field(default='',repr=False)
+    admin_password:str=field(default='',repr=False)
+    default_pro_access:bool=False
 
     @classmethod
     def read(cls,env=None):
@@ -42,4 +45,12 @@ class Settings:
         client_secret=values.get('GOOGLE_CLIENT_SECRET','').strip()
         if bool(client_id)!=bool(client_secret):
             raise ValueError('Set both GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET to enable Google sign-in.')
-        return cls(mode,origin,db,demo=='true',client_id,client_secret)
+        admin_username=values.get('ADMIN_USERNAME','').strip()
+        admin_password=values.get('ADMIN_PASSWORD','')
+        if bool(admin_username)!=bool(admin_password):
+            raise ValueError('Set both ADMIN_USERNAME and ADMIN_PASSWORD to enable admin sign-in.')
+        pro_access=values.get('DEFAULT_PRO_ACCESS','false').lower()
+        if pro_access not in ('true','false'):
+            raise ValueError('DEFAULT_PRO_ACCESS must be true or false.')
+        return cls(mode,origin,db,demo=='true',client_id,client_secret,
+                   admin_username,admin_password,pro_access=='true')

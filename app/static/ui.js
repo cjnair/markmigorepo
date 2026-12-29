@@ -36,8 +36,8 @@ function auth(mode){
  }
  modal(`<div class="auth-brand">${logo}</div><h2>${reg?'Create your account':ad?'Admin sign in':verify?'Enter your code':'Welcome back'}</h2>
  ${!ad&&!verify?'<button type="button" class="primary wide" data-go="google">Continue with Google</button><p class="auth-divider">or</p>':''}<form id="auth" data-mode="${mode}">
- ${ad||verify?`<label>${ad?'Admin code from your server terminal':'Six-digit code'}<input name="pin" required autocomplete="one-time-code"></label>`:`${reg?'<label>First name<input name="name" required maxlength="60"></label><label>Phone (optional)<input name="phone" type="tel"></label>':''}<label>Email<input type="email" name="email" required></label>`}
- <p id="info">${ad?'Local administrator access':verify?'':reg?'Enter the verification code to start practising immediately. Use test details only.':'Local demo · Sign in as student@example.test to try the student dashboard.'}</p>
+ ${ad?'<label>Username<input name="username" required autocomplete="username"></label><label>Password<input type="password" name="password" required autocomplete="current-password"></label>':verify?'<label>Six-digit code<input name="pin" required autocomplete="one-time-code"></label>':`${reg?'<label>First name<input name="name" required maxlength="60"></label><label>Phone (optional)<input name="phone" type="tel"></label>':''}<label>Email<input type="email" name="email" required></label>`}
+ <p id="info">${ad?'Sign in with your administrator credentials.':verify?'':reg?'Enter the verification code to start practising immediately. Use test details only.':'Local demo · Sign in as student@example.test to try the student dashboard.'}</p>
  <button class="primary wide">${ad||verify?'Sign in':reg?'Get verification code':'Get sign-in code'}</button></form>
  ${mode==='login'?btn('Use sample student','sample','plain wide'):''}`)
 }
@@ -587,7 +587,7 @@ document.onsubmit=async e=>{
   if(mode==='login'||mode==='register'){
    const res=await api('request',values);auth('verify');$('#info').textContent='Local demo code · '+res.localCode;return
   }
-  await api(mode==='verify'?'verify':'admin',values);await go(mode==='verify'?'home':'admin')
+  if(mode==='adminlogin'){await api('admin-login',values);await go('admin')}else{await api('verify',values);await go('home')}
  }else if(form.id==='custom'){
   const res=await api(mode,{...values,chapters:d.getAll('chapters'),code:currentCode})
   await go(mode==='create'?'admin/papers':'exam/'+res.id)

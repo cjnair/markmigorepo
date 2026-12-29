@@ -172,7 +172,7 @@ def paper_summary(p):
                 published=p['published'],trial=p['trial'])
 
 
-def handle(db,token,user,path,data,admin_key):
+def handle(db,token,user,path,data,admin_key,default_pro_access=False):
     uid,role=user['id'],user['role']
     admin=role=='admin'
     if path=='logout':
@@ -213,7 +213,7 @@ def handle(db,token,user,path,data,admin_key):
         require(admin)
         access.change(db,uid,data,now())
         return {}
-    profile=access.profile(db,user,now())
+    profile=access.profile(db,user,now(),default_pro_access)
     pro=profile['plan']=='pro'
     plans=access.plans(db)
     limits=plans[profile['plan']]
@@ -278,7 +278,7 @@ def handle(db,token,user,path,data,admin_key):
         out['bookmarks']=access.bookmarks(db,uid,limits)
         if admin:
             out['reports']=question_reports.queue(db)
-            out['users']=[dict(u,access=access.profile(db,u,now())) for u in db.execute("SELECT * FROM users WHERE role IN ('student','suspended') ORDER BY name")]
+            out['users']=[dict(u,access=access.profile(db,u,now(),default_pro_access)) for u in db.execute("SELECT * FROM users WHERE role IN ('student','suspended') ORDER BY name")]
             out['events']=[dict(e) for e in db.execute('SELECT e.*,u.name,u.email FROM access_events e LEFT JOIN users u ON u.id=e.uid ORDER BY e.id DESC')]
             out['queue']=[dict(report(r),name=r['name']) for r in db.execute(
                 'SELECT a.*,u.name FROM attempts a JOIN users u ON u.id=a.uid WHERE finished IS NOT NULL AND written_review=1 ORDER BY finished DESC')]

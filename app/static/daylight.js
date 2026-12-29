@@ -1,4 +1,4 @@
-const navigationIcons={
+ const navigationIcons={
   "lock":"M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3m-4 5v2",
   "unlock":"M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0m-4 8v2",
   "palette":"M12 3a9 9 0 1 0 0 18c3 0-1-5 3-5h2a5 5 0 0 0 4-5c0-4-4-8-9-8ZM7 12h.1M10 8h.1M15 8h.1M17 12h.1",
@@ -195,7 +195,7 @@ function shell(page){
  <span class="kicker">My learning</span>${student()?item('profile','grid','My profile'):''}${item('progress','chart','Progress')}${item('results','history','Results')}${item('saved','bookmark','Saved questions',S.bookmarks.length)}
  ${admin?item('admin','grid','Administration',S.reports.filter(r=>!r.resolved).length):''}</nav>
  <div class="side-bottom">${student()?btn(icon('palette')+'Themes','themes','plain'):''}${btn(icon('help')+'Help','how','plain')}
- ${signIn&&S.demoLogin?btn('Admin sign in','adminlogin','plain'):''}
+ ${signIn?btn('Admin sign in','adminlogin','plain'):''}
  <div class="profile">${avatar}<div><strong>${esc(S.user.name)}</strong><small>${admin?'Administrator':student()?planLabel(S.access):'CBSE · Class 10'}</small></div>
  ${guest?'':'<button title="Sign out" aria-label="Sign out" data-go="logout">'+icon('logout')+'</button>'}</div></div></div>`
  $('header').querySelectorAll('a').forEach(a=>a.onclick=()=>toggleSidebar(false))
