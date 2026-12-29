@@ -198,3 +198,21 @@ dialog:has(.pad)>.close{position:sticky;top:5px;float:right;z-index:4;height:42p
  .composer .eq-tools:not(.extra) button:nth-child(n+7){grid-column:span 2}
 }
 \n.contact-panel{max-width:720px;margin:22px auto}.contact-panel label{margin:18px 0}.contact-panel textarea{min-height:150px}.contact-panel #contact-status{min-height:24px;margin:12px 0 0;color:#087e67}\n
+
+/* Make the active subject selection easy for students to identify. */
+#paper-filter{
+ min-width:220px;
+ min-height:54px;
+ padding:0 46px 0 18px;
+ border:2px solid #8b3fd1;
+ border-radius:14px;
+ background-color:#f3e8ff;
+ color:#5b1594;
+ font-size:17px;
+ font-weight:750;
+ box-shadow:0 0 0 4px #8b3fd11a,0 5px 14px #6d28d91c;
+ cursor:pointer;
+}
+#paper-filter:hover{border-color:#6d28d9;background-color:#ead7ff}
+#paper-filter:focus-visible{outline:3px solid #a855f7;outline-offset:4px}
+@media(max-width:760px){#paper-filter{min-width:0;width:100%;max-width:100%;min-height:50px;font-size:16px}}
