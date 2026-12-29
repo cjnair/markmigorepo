@@ -238,3 +238,41 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .top-actions .guest-actions{display:flex;align-items:center;gap:8px}
 .top-actions .guest-actions button{white-space:nowrap}
 @media(max-width:760px){.top-actions{top:9px;right:12px}.top-actions .guest-actions{gap:6px}.top-actions .guest-actions button{padding:8px 11px;font-size:12px;min-height:36px}.top-actions .guest-actions .plain{border:1px solid var(--line);background:transparent}}
+
+/* Mock tests: place the selected subject directly under the page heading. */
+.dl-heading:has(.subject-picker){
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ justify-content:stretch;
+ align-items:start;
+ gap:12px;
+}
+.subject-picker{
+ display:block;
+ width:min(100%,420px);
+ margin:0;
+ color:#581c87;
+ font-size:14px;
+ font-weight:750;
+}
+.subject-picker>span{display:block;margin:0 0 7px}
+.subject-picker select{
+ display:block;
+ width:100%;
+ min-height:58px;
+ padding:0 46px 0 18px;
+ border:2px solid #7e22ce;
+ border-radius:14px;
+ background:#f3e8ff;
+ color:#581c87;
+ font-size:18px;
+ font-weight:750;
+ box-shadow:0 0 0 4px #a855f71f,0 5px 16px #6d28d91f;
+ cursor:pointer;
+}
+.subject-picker select:hover{border-color:#6b21a8;background-color:#ead7ff}
+.subject-picker select:focus-visible{outline:3px solid #a855f7;outline-offset:4px}
+@media(max-width:760px){
+ .subject-picker{width:100%}
+ .subject-picker select{min-height:54px;font-size:17px}
+}
