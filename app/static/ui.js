@@ -228,7 +228,8 @@ function adminSummary(){
  const student=$('#report-student'),studentSearch=$('#report-student-search'),subject=$('#report-subject'),period=$('#report-period'),out=$('#admin-report-output')
  function draw(){
   const since=period.value?Date.now()/1000-Number(period.value)*86400:0
-  const query=studentSearch.value.trim().toLocaleLowerCase()\n  const rows=attempts.filter(a=>(!student.value||a.uid===student.value)&&(!query||(a.name||'').toLocaleLowerCase().includes(query))&&(!subject.value||a.code===subject.value)&&Math.max(a.finished||0,a.started||0)>=since)
+  const query=studentSearch.value.trim().toLocaleLowerCase()
+  const rows=attempts.filter(a=>(!student.value||a.uid===student.value)&&(!query||(a.name||'').toLocaleLowerCase().includes(query))&&(!subject.value||a.code===subject.value)&&Math.max(a.finished||0,a.started||0)>=since)
   const completed=rows.filter(a=>a.finished),graded=completed.filter(a=>a.total>a.pending)
   const earned=graded.reduce((n,a)=>n+a.score,0),possible=graded.reduce((n,a)=>n+a.total-a.pending,0)
   const pct=possible?Math.round(100*earned/possible):0
