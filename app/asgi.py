@@ -24,8 +24,21 @@ def dispatch(config,key,token,action,data):
         token,user=session(db,token)
         if not config.demo and not config.google_client_id and user['role']!='guest':
             raise ValueError('Account access is disabled until Google sign-in is configured.')
-        result=handle(db,token,user,action,data,key)
-        if action in ('admin','verify'):
+        if action=='admin-login':
+            if not config.admin_username or not config.admin_password:
+                raise ValueError('Admin sign-in is not configured.')
+            username=data.get('username','')
+            password=data.get('password','')
+            if (not isinstance(username,str) or not isinstance(password,str) or
+                not secrets.compare_digest(username,config.admin_username) or
+                not secrets.compare_digest(password,config.admin_password)):
+                raise ValueError('Invalid admin username or password.')
+            db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES('admin','admin@local','Administrator','','admin',NULL) ON CONFLICT(id) DO UPDATE SET role='admin'")
+            db.execute('UPDATE sessions SET uid=?,challenge=NULL,expires=? WHERE token=?',('admin',now()+3600,token))
+            result={}
+        else:
+            result=handle(db,token,user,action,data,key,config.default_pro_access)
+        if action in ('admin','verify','admin-login'):
             replacement=secrets.token_urlsafe(32)
             db.execute('UPDATE sessions SET token=? WHERE token=?',(replacement,token))
             token=replacement
@@ -154,7 +167,8 @@ def create_app(config=None):
             image=question_image(folder,parts[2])
             if (image.is_relative_to(folder/'images') and image.suffix.lower() in ('.webp','.jpg','.jpeg')
                     and image.is_file() and image_allowed(config.database,request.cookies.get('mm_preview',''),
-                                                          parts[1],parts[2],now(),preview=not config.demo)):
+                                                          parts[1],parts[2],now(),preview=not config.demo,
+                                                          default_pro_access=config.default_pro_access)):
                 return FileResponse(image,media_type='image/webp' if image.suffix=='.webp' else None)
         return JSONResponse({'error':'Not found'},404)
 
