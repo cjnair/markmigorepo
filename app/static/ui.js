@@ -220,14 +220,15 @@ function adminSummary(){
  const attempts=S.adminAttempts||[]
  main.innerHTML=topLine('Summary Report','All-student performance with student, subject and date filters.')+
  `<section class="surface"><div class="filters">
+ <label>Search student by name<input id="report-student-search" type="search" placeholder="Type student name..." autocomplete="off"></label>
  <label>Student<select id="report-student"><option value="">All students</option>${S.users.map(u=>`<option value="${esc(u.id)}">${esc(u.name)} · ${esc(u.email)}</option>`).join('')}</select></label>
  <label>Subject<select id="report-subject"><option value="">All subjects</option>${Object.keys(S.subjects).map(c=>`<option value="${c}">${esc(name(c))}</option>`).join('')}</select></label>
  <label>Date range<select id="report-period"><option value="">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
  </div><div id="admin-report-output"></div></section>`
- const student=$('#report-student'),subject=$('#report-subject'),period=$('#report-period'),out=$('#admin-report-output')
+ const student=$('#report-student'),studentSearch=$('#report-student-search'),subject=$('#report-subject'),period=$('#report-period'),out=$('#admin-report-output')
  function draw(){
   const since=period.value?Date.now()/1000-Number(period.value)*86400:0
-  const rows=attempts.filter(a=>(!student.value||a.uid===student.value)&&(!subject.value||a.code===subject.value)&&Math.max(a.finished||0,a.started||0)>=since)
+  const query=studentSearch.value.trim().toLocaleLowerCase()\n  const rows=attempts.filter(a=>(!student.value||a.uid===student.value)&&(!query||(a.name||'').toLocaleLowerCase().includes(query))&&(!subject.value||a.code===subject.value)&&Math.max(a.finished||0,a.started||0)>=since)
   const completed=rows.filter(a=>a.finished),graded=completed.filter(a=>a.total>a.pending)
   const earned=graded.reduce((n,a)=>n+a.score,0),possible=graded.reduce((n,a)=>n+a.total-a.pending,0)
   const pct=possible?Math.round(100*earned/possible):0
@@ -241,7 +242,7 @@ function adminSummary(){
   <section><h3>Subject-wise summary</h3>${subjectRows}</section>
   <section><h3>Test history (${rows.length})</h3>${rows.map(a=>`<div class="line"><div><strong>${esc(a.name||'Student')} · ${esc(name(a.code))} · ${esc(a.title)}</strong><small>${new Date((a.finished||a.started)*1000).toLocaleString('en-IN')} · ${a.finished?(a.total>a.pending?a.score+'/'+(a.total-a.pending)+' marks':'Awaiting review'):'In progress'}</small></div>${a.finished?btn('View answers','exam/'+a.id,'soft'):'<span>In progress</span>'}</div>`).join('')||'<p>No tests match these filters.</p>'}`
  }
- student.onchange=draw;subject.onchange=draw;period.onchange=draw;draw()
+ student.onchange=draw;studentSearch.oninput=draw;subject.onchange=draw;period.onchange=draw;draw()
 }
 function adminPage(tab){
  const sections=[['requests','All Users',S.users.length],['summary','Summary Report',S.adminAttempts?.length||0],['papers','Test Papers & Answers',S.papers.length],['reports','Question Reports',S.reports.filter(r=>!r.resolved).length],['grading','Written Evaluation',S.queue.filter(r=>r.pending).length]]
