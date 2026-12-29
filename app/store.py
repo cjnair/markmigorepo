@@ -282,6 +282,8 @@ def handle(db,token,user,path,data,admin_key,default_pro_access=False):
             out['events']=[dict(e) for e in db.execute('SELECT e.*,u.name,u.email FROM access_events e LEFT JOIN users u ON u.id=e.uid ORDER BY e.id DESC')]
             out['queue']=[dict(report(r),name=r['name']) for r in db.execute(
                 'SELECT a.*,u.name FROM attempts a JOIN users u ON u.id=a.uid WHERE finished IS NOT NULL AND written_review=1 ORDER BY finished DESC')]
+            out['adminAttempts']=[dict(report(r),name=r['name'],email=r['email'],uid=r['uid'],role=r['role']) for r in db.execute(
+                "SELECT a.*,u.name,u.email,u.role FROM attempts a JOIN users u ON u.id=a.uid WHERE u.role IN ('student','suspended') ORDER BY COALESCE(a.finished,a.started) DESC")]
         return out
     if path=='request':
         require(admin_key is not None)
