@@ -1,0 +1,4 @@
+ALTER TABLE users ADD COLUMN class_grade TEXT DEFAULT '';
+ALTER TABLE users ADD COLUMN school_name TEXT DEFAULT '';
+ALTER TABLE users ADD COLUMN guardian_name TEXT DEFAULT '';
+ALTER TABLE users ADD COLUMN guardian_phone TEXT DEFAULT '';

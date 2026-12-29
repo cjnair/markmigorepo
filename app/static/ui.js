@@ -27,8 +27,15 @@ function modal(html){
 }
 function auth(mode){
  const reg=mode==='register',ad=mode==='adminlogin',verify=mode==='verify'
+ if(!S.demoLogin&&!ad&&!verify){
+  modal(`<div class="auth-brand">${logo}</div><h2>${reg?'Create your student account':'Sign in to MarkMigo'}</h2>
+  <p>Continue with Google to create or access your student account. Your account will start with the free registered-user access.</p>
+  <button type="button" class="primary wide" data-go="google">Continue with Google</button>
+  <p id="info">Your Google email will be used to create or link your student account.</p>`)
+  return
+ }
  modal(`<div class="auth-brand">${logo}</div><h2>${reg?'Create your account':ad?'Admin sign in':verify?'Enter your code':'Welcome back'}</h2>
- <form id="auth" data-mode="${mode}">
+ ${!ad&&!verify?'<button type="button" class="primary wide" data-go="google">Continue with Google</button><p class="auth-divider">or</p>':''}<form id="auth" data-mode="${mode}">
  ${ad||verify?`<label>${ad?'Admin code from your server terminal':'Six-digit code'}<input name="pin" required autocomplete="one-time-code"></label>`:`${reg?'<label>First name<input name="name" required maxlength="60"></label><label>Phone (optional)<input name="phone" type="tel"></label>':''}<label>Email<input type="email" name="email" required></label>`}
  <p id="info">${ad?'Local administrator access':verify?'':reg?'Enter the verification code to start practising immediately. Use test details only.':'Local demo · Sign in as student@example.test to try the student dashboard.'}</p>
  <button class="primary wide">${ad||verify?'Sign in':reg?'Get verification code':'Get sign-in code'}</button></form>
@@ -39,8 +46,8 @@ function paperCard(p){
  const info=`<span><strong>${esc(p.title)}</strong><small>${paperSize(p)} · ${p.total} marks · ${p.duration} min</small></span>`
  if(!p.requires)return btn(info+icon('arrow'),'instructions/'+p.id,'card')
  if(S.user.role==='guest'){
-  const action=S.demoLogin?'register':'unavailable'
-  const label=S.demoLogin?'Register for more practice':'Registration unavailable'
+  const action='register'
+  const label='Register with Google to unlock'
   return `<button type="button" class="card locked guest-preview" data-go="${action}" aria-label="${esc(p.title)} · Locked · ${label}" title="${label}">${info}<span class="guest-lock">${icon('lock')}</span></button>`
  }
  return btn(info+`<span class="tier">${icon('lock')}${p.requires==='pro'?'Pro':'Free account'}</span>`,'upgrade','card locked')
@@ -500,11 +507,12 @@ async function render(){
  }
  let [page,v,part]=location.hash.slice(1).split('/')
  shell(page||'home')
- if((page==='plan'&&!pro())||(!student()&&['progress','results','saved'].includes(page))){
+ if((page==='plan'&&!pro())||(!student()&&['profile','progress','results','saved'].includes(page))){
   main.innerHTML=topLine(({plan:'Study plan',progress:'Progress',results:'Results',saved:'Saved questions'})[page],page==='plan'?(student()?'Personal study plans are available with Pro.':'Register to explore study tools.'):'Register to save questions and track your results.')+accessPrompt()
   return
  }
- if(page==='subjects')main.innerHTML=cards()
+ if(page==='profile')profilePage()
+ else if(page==='subjects')main.innerHTML=cards()
  else if(page==='papers')papersPage(v,part)
  else if(page==='results')resultsPage()
  else if(page==='plan')planPage()
@@ -565,6 +573,9 @@ document.onsubmit=async e=>{
   const change=form.id==='limits'?{action:'limits',quick:Number(values.quick),mixed:Number(values.mixed)}:
    {action:values.action,user:values.user,expires:values.until?Date.parse(values.until+'T23:59:59+05:30')/1000:null}
   await api('access',change);dialog.close();await render();notify('Access settings updated')
+ }else if(form.id==='student-profile'){
+  await api('update-profile',{name:values.name,phone:values.phone||'',class_grade:values.class_grade||'',school_name:values.school_name||'',guardian_name:values.guardian_name||'',guardian_phone:values.guardian_phone||''})
+  await render();notify('Profile updated successfully')
  }else if(form.id==='study-plan'){
   await api('plan',{goal:Number(values.goal),days:d.getAll('day')})
   await render();notify('Study plan saved')
@@ -594,6 +605,7 @@ document.onclick=async e=>{
  b.disabled=true
  try{
  if(action==='menu'){toggleSidebar(true);return}
+ if(action==='google'){const r=await fetch('/auth/google',{cache:'no-store'});const data=await r.json();if(!r.ok)throw Error(data.error||'Google sign-in is unavailable.');location.assign(data.url);return}
  if(document.body.classList.contains('menu-open'))toggleSidebar(false)
  if(action==='hide-menu'){$('#menu-toggle').focus();return}
  if(action==='unavailable'){modal(accessPrompt());return}

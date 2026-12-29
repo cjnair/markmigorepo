@@ -131,6 +131,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  .sidebar-brand{margin:0 4px 18px}.sidebar-brand .logo{font-size:21px}
  .exam{grid-template-columns:minmax(0,1fr) 242px;gap:14px}.exam .panel{padding:17px}
 }
+.guest-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.guest-actions .primary,.guest-actions .plain{white-space:nowrap}
+@media(min-width:761px){.mobile-bar .guest-actions{display:none}}
+@media(max-width:760px){.mobile-bar .guest-actions{display:flex;gap:6px}.mobile-bar .guest-actions button{display:inline-flex;padding:8px 11px;font-size:12px;min-height:36px}.mobile-bar .guest-actions .plain{border:1px solid var(--line);background:transparent}}
 @media(max-width:760px){
  .dashboard,.plan-layout{grid-template-columns:1fr;gap:15px}.my-subjects,.weekly{grid-column:auto;grid-row:auto}
  .date-chip{display:none}.dl-heading{margin-bottom:18px;flex-wrap:wrap}.dl-heading h1{font-size:28px}.dl-heading p{font-size:13px}
@@ -216,3 +220,21 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .access-actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex:none}
 @media(max-width:1150px){.access-prompt{display:grid;grid-template-columns:auto 1fr;align-items:start;gap:14px}.access-actions{grid-column:2;margin:0;flex-wrap:wrap}}
 @media(max-width:560px){.access-prompt{padding:18px;grid-template-columns:1fr}.access-icon{display:none}.access-actions{grid-column:1}.access-actions button{width:100%}}
+
+
+.profile-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:20px;align-items:start}
+.profile-layout h2{font-size:21px;margin:0 0 18px}
+.profile-form{display:grid;gap:13px;max-width:620px}
+.profile-form label{display:grid;gap:6px;font-weight:600;font-size:14px}
+.profile-form input{width:100%;min-width:0}
+.profile-form input[readonly]{background:var(--canvas);color:var(--muted);cursor:not-allowed}
+.profile-form small,.profile-layout .muted{color:var(--muted);font-size:13px}
+.profile-form button{justify-self:start;min-width:150px;margin-top:5px}
+.profile-layout .surface>p{line-height:1.6}
+@media(max-width:760px){.profile-layout{grid-template-columns:1fr}}
+
+/* Guest authentication stays in the top-right, outside the navigation menu. */
+.top-actions{position:fixed;top:14px;right:24px;z-index:12}
+.top-actions .guest-actions{display:flex;align-items:center;gap:8px}
+.top-actions .guest-actions button{white-space:nowrap}
+@media(max-width:760px){.top-actions{top:9px;right:12px}.top-actions .guest-actions{gap:6px}.top-actions .guest-actions button{padding:8px 11px;font-size:12px;min-height:36px}.top-actions .guest-actions .plain{border:1px solid var(--line);background:transparent}}

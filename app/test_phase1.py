@@ -31,7 +31,7 @@ class Infrastructure(unittest.TestCase):
             handle(db,token,user,'report',dict(id=aid,position=0,category='Incorrect question'),None)
         setup(target,demo=False)
         with transaction(target) as db:
-            self.assertEqual(db.execute('SELECT count(*) AS n FROM schema_migrations').fetchone()['n'],5)
+            self.assertEqual(db.execute('SELECT count(*) AS n FROM schema_migrations').fetchone()['n'],7)
             self.assertTrue(db.execute('SELECT id FROM question_reports WHERE attempt_id=?',(aid,)).fetchone())
 
     def test_sqlite(self):

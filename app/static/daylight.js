@@ -186,16 +186,16 @@ function shell(page){
  const initials=esc(S.user.name.trim().split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCase())
  const avatar=`<span class="avatar">${initials}</span>`
  const item=(path,key,label,count)=>`<a href="#${path}" ${active===path?'aria-current="page"':''}>${icon(key)}${label}${count?`<b>${count}</b>`:''}</a>`
- const signIn=guest&&S.demoLogin
- $('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}${signIn?btn('Sign in','login','plain'):avatar}</div>
+ const signIn=guest
+ $('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}</div>
  <div class="scrim" data-go="hide-menu"></div>
  <div id="sidebar"><div class="sidebar-brand">${logo}<button id="menu-close" aria-label="Close navigation" data-go="hide-menu">${icon('close')}</button></div>
  <nav aria-label="Portal"><span class="kicker">Study</span>
  ${item('home','home','Dashboard')}${item('subjects','book','Subjects')}${item('papers','file','Mock tests')}${item('plan','calendar','Study plan')}
- <span class="kicker">My learning</span>${item('progress','chart','Progress')}${item('results','history','Results')}${item('saved','bookmark','Saved questions',S.bookmarks.length)}
+ <span class="kicker">My learning</span>${student()?item('profile','grid','My profile'):''}${item('progress','chart','Progress')}${item('results','history','Results')}${item('saved','bookmark','Saved questions',S.bookmarks.length)}
  ${admin?item('admin','grid','Administration',S.reports.filter(r=>!r.resolved).length):''}</nav>
  <div class="side-bottom">${student()?btn(icon('palette')+'Themes','themes','plain'):''}${btn(icon('help')+'Help','how','plain')}
- ${signIn?`${btn('Sign in','login','primary wide')}${btn('Register','register','soft wide')}${btn('Admin sign in','adminlogin','plain')}`:''}
+ ${signIn&&S.demoLogin?btn('Admin sign in','adminlogin','plain'):''}
  <div class="profile">${avatar}<div><strong>${esc(S.user.name)}</strong><small>${admin?'Administrator':student()?planLabel(S.access):'CBSE · Class 10'}</small></div>
  ${guest?'':'<button title="Sign out" aria-label="Sign out" data-go="logout">'+icon('logout')+'</button>'}</div></div></div>`
  $('header').querySelectorAll('a').forEach(a=>a.onclick=()=>toggleSidebar(false))
@@ -258,9 +258,10 @@ function accessPrompt(){
  if(student())return `<section class="access-prompt"><div class="access-icon">${icon('unlock')}</div><div><h3>${S.access.status==='expired'?'Your Pro access has expired':'Go further with MarkMigo Pro'}</h3><p>Unlock full mocks, chapter practice and your complete results history.</p></div><div class="access-actions">${btn('Explore Pro','upgrade')}</div></section>`
  const guest=S.user.role==='guest'
  const title='Want more practice?'
- const message=S.demoLogin
-  ? 'Register to try more tests and save your results after verification.':'This preview includes free quick tests only. Registration is currently unavailable.'
- const actions=guest&&S.demoLogin?btn('Register','register')+btn('Sign in','login','plain')
+ const message=guest
+  ? 'Create a free account to save your results, track your progress and unlock more practice. You can keep trying sample tests as a guest.'
+  : 'Create an account to save your results and track your progress.'
+ const actions=guest?btn('Create free account','register','primary')+btn('Sign in','login','plain')
   : ''
  return `<section class="access-prompt"><div class="access-icon">${icon('unlock')}</div>
  <div><h3>${title}</h3><p>${message}</p></div>${actions?`<div class="access-actions">${actions}</div>`:''}</section>`
@@ -286,6 +287,23 @@ function planPage(){
  `<div class="plan-layout"><form class="surface" id="study-plan"><label>Study days per week<select name="goal">${weekdays.map((_,i)=>`<option ${i+1===S.plan.goal?'selected':''}>${i+1}</option>`).join('')}</select></label>
  ${weekdays.map((day,i)=>`<label>${day}<select name="day"><option value="">Open day</option>${order.map(c=>`<option value="${c}" ${S.plan.days[i]===c?'selected':''}>${name(c)}</option>`).join('')}</select></label>`).join('')}
  <button class="primary">Save plan</button></form><div>${week()}<p>Finish a test with at least one answer to count a study day. Your plan repeats each week.${S.user.role==='guest'?' Guest plans last for this session.':''}</p></div></div>`
+}
+function profilePage(){
+ const u=S.user
+ main.innerHTML=topLine('My profile','View and update the information linked to your MarkMigo account.')+
+ `<div class="profile-layout"><section class="surface"><h2>Personal information</h2>
+ <form id="student-profile" class="profile-form">
+ <label for="profile-name">Full name<input id="profile-name" name="name" type="text" maxlength="60" minlength="1" required value="${esc(u.name||'')}"></label>
+ <label for="profile-email">Google email<input id="profile-email" type="email" value="${esc(u.email||'')}" readonly aria-describedby="email-note"></label>
+ <small id="email-note">Your verified Google email is used to sign in and cannot be changed here.</small>
+ <label for="profile-phone">Student phone number <span class="muted">(optional)</span><input id="profile-phone" name="phone" type="tel" maxlength="24" value="${esc(u.phone||'')}" placeholder="Add a contact number"></label>
+ <label for="profile-grade">Class / Grade <span class="muted">(optional)</span><input id="profile-grade" name="class_grade" type="text" maxlength="30" value="${esc(u.class_grade||'')}" placeholder="e.g. Class 8"></label>
+ <label for="profile-school">School name <span class="muted">(optional)</span><input id="profile-school" name="school_name" type="text" maxlength="120" value="${esc(u.school_name||'')}" placeholder="Enter school name"></label>
+ <label for="profile-guardian">Parent / Guardian name <span class="muted">(optional)</span><input id="profile-guardian" name="guardian_name" type="text" maxlength="60" value="${esc(u.guardian_name||'')}" placeholder="Enter parent or guardian name"></label>
+ <label for="profile-guardian-phone">Parent / Guardian contact number <span class="muted">(optional)</span><input id="profile-guardian-phone" name="guardian_phone" type="tel" maxlength="24" value="${esc(u.guardian_phone||'')}" placeholder="Enter contact number"></label>
+ <button class="primary" type="submit">Save changes</button>
+ </form></section>
+ <section class="surface"><h2>Account</h2><p><strong>Account type</strong><br>Student</p><p><strong>Access plan</strong><br>${esc(planLabel(S.access))}</p><p class="muted">Your test history and saved questions are linked to this account.</p></section></div>`
 }
 function resultsPage(){
  const done=S.history.filter(r=>r.finished).sort((a,b)=>b.finished-a.finished)
