@@ -15,12 +15,14 @@ def plans(db):
     return {**PLANS,'free':{**PLANS['free'],**json.loads(row['detail'])}}
 
 
-def profile(db,user,now):
+def profile(db,user,now,default_pro_access=False):
     if user['role']!='student':
         return dict(plan='pro' if user['role']=='admin' else 'guest')
     row=db.execute("""SELECT action,created,expires FROM access_events WHERE uid=?
         AND action IN ('grant','trial','extend','disable','complimentary') ORDER BY id DESC LIMIT 1""",
         (user['id'],)).fetchone()
+    if default_pro_access:
+        return dict(plan='pro',status='default-pro')
     if not row:
         return dict(plan='free',status='free')
     active=row['action']!='disable' and row['expires']>now
@@ -98,7 +100,7 @@ def question_image(folder,relative):
     return path.resolve()
 
 
-def image_allowed(target,token,code,path,now,preview=False):
+def image_allowed(target,token,code,path,now,preview=False,default_pro_access=False):
     """Check exact image references, including nested case questions and OR choices."""
     def references(q):
         return (any(im.get('path')==path for im in q.get('images',[])) or
@@ -112,7 +114,7 @@ def image_allowed(target,token,code,path,now,preview=False):
         if user['role']=='admin':
             return True
         uid=user['id']
-        level=profile(db,user,now)['plan']
+        level=profile(db,user,now,default_pro_access)['plan']
         limits=plans(db)[level]
         visible=recent(db,uid,limits)
         saved={(b['attempt_id'],b['position']) for b in bookmarks(db,uid,limits)} if level=='free' else set()
