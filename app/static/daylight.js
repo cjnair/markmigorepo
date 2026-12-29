@@ -272,7 +272,7 @@ function papersPage(code,mode){
  const choices=Object.keys(formats).filter(k=>available(c).some(p=>p.mode===k))
  const selected=choices.includes(mode)?mode:choices[0]
  const tabs=choices.map(k=>`<a href="#papers/${c}/${k}" ${selected===k?'aria-current="page"':''}>${formats[k]} · ${availability(available(c).filter(p=>p.mode===k))}</a>`).join('')
- main.innerHTML=topLine('Mock tests',student()?'Select your subject and test format.':'Choose a subject and try a sample quick test.',`<select id="paper-filter" aria-label="Subject">${order.map(k=>`<option value="${k}" ${k===c?'selected':''}>${name(k)}</option>`).join('')}</select>`)+
+ main.innerHTML=topLine('Mock tests',student()?'Select your subject and test format.':'Choose a subject and try a sample quick test.',`<label class="subject-picker" for="paper-filter"><span>Selected subject</span><select id="paper-filter" aria-label="Selected subject">${order.map(k=>`<option value="${k}" ${k===c?'selected':''}>${name(k)}</option>`).join('')}</select></label>`)+
  `<div class="tabs">${tabs}</div><div class="cards">${available(c).filter(p=>p.mode===selected).map(paperCard).join('')||'<p>No papers available for this subject yet.</p>'}</div>${accessPrompt()}`
 }
 function subject(c){
