@@ -640,6 +640,16 @@ document.onclick=async e=>{
  else if(action==='expand')expandAnswer()
  else if(['login','register','adminlogin'].includes(action))auth(action)
  else if(action==='sample'){$('input[name=email]').value='student@example.test';$('#auth').requestSubmit()}
+ else if(action==='contact'){
+  if(S.user.role==='guest')modal(`<h2>Contact us</h2><p>Please log in to contact us.</p><button type="button" class="primary wide" data-go="google">Continue with Google</button>`)
+  else {
+   const email=S.user.email||''
+   const to='jayaraj.chevery@gmail.com,satheesh.kcn@gmail.com'
+   const subject='MarkMigo – Contact Us'
+   const body=`Hello MarkMigo team,\n\nNeed more information. Please contact me.\n\nLogged-in account: ${email}\n`
+   location.href='mailto:'+to+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
+  }
+ }
  else if(action==='how')modal(`<h2>How it works</h2><h3>1. Pick a subject</h3><p>Start with three free sets per subject. No account needed.</p><h3>2. Take a timed test</h3><p>Change answers or flag questions before submitting.</p><h3>3. Learn from your score</h3><p>${student()?'Free accounts get full MCQ explanations. Pro adds chapter practice and manual written review.':'Review your score and sample explanations. Register to save results and practise more.'}</p>${btn('Choose a subject','subjects')}`)
  else if(action==='choose')modal(`<h2>Pick a subject</h2><p>10 MCQs · 15 minutes · Free</p>${Object.keys(S.subjects).map(c=>btn(sym(c)+name(c)+icon('arrow'),'subject/'+c,'card wide')).join('')}`)
  else if(action==='instructions'||['fresh','wrong'].includes(action)){
@@ -677,4 +687,4 @@ document.onclick=async e=>{
  }else await go(path)
  }catch(e){if(dialog.open&&dialog.querySelector('p'))dialog.querySelector('p').textContent=e.message;else fail(e)}finally{b.disabled=false}
 }
-render().catch(e=>{fail(e);if(location.hash.startsWith('#exam/'))go('home')})
+render().then(()=>{if(location.pathname==='/admin'||location.pathname==='/admin/'){if(S.user.role==='admin')go('admin');else auth('adminlogin')}}).catch(e=>{fail(e);if(location.hash.startsWith('#exam/'))go('home')})
