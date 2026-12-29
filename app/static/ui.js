@@ -495,6 +495,15 @@ function notebook(submitting=false){
   try{sessionStorage.removeItem(key)}catch{}
  }
 }
+function contactPage(){
+ main.innerHTML=topLine('Contact us','Send a message to the MarkMigo team. We’ll get back to you using the contact details you provide.')+
+ `<section class="panel contact-panel"><form id="contact-form">
+ <label>Sender name<input name="name" autocomplete="name" maxlength="100" required placeholder="Your name"></label>
+ <label>Sender contact (email or phone number)<input name="contact" autocomplete="email" maxlength="200" required placeholder="name@example.com or phone number"></label>
+ <label>Message<textarea name="message" rows="7" maxlength="5000" required placeholder="How can we help you?"></textarea></label>
+ <button class="primary wide" type="submit">Send message</button><p id="contact-status" role="status" aria-live="polite"></p>
+ </form></section>`
+}
 async function render(){
  if(test&&!test.finished){track();changed.add(idx);await flush()}
  clearInterval(timer);clearInterval(tick);test=null;$('.answer-drawer')?.close();dialog.close();window.scrollTo(0,0)
@@ -520,6 +529,7 @@ async function render(){
  else if(page==='subject'&&S.subjects[v])subject(v)
  else if(page==='progress')progress()
  else if(page==='admin'&&S.user.role==='admin')adminPage(v)
+ else if(page==='contact')contactPage()
  else if(page==='exam'){
   test=await api('open',{id:v})
   if(test.finished){
@@ -591,6 +601,11 @@ document.onsubmit=async e=>{
  }else if(form.id==='custom'){
   const res=await api(mode,{...values,chapters:d.getAll('chapters'),code:currentCode})
   await go(mode==='create'?'admin/papers':'exam/'+res.id)
+ }else if(form.id==='contact-form'){
+  const response=await api('contact',{name:values.name,contact:values.contact,message:values.message})
+  form.reset()
+  const status=$('#contact-status')
+  if(status)status.textContent='Thank you. Your message has been sent to the MarkMigo team.'
  }else if(form.id==='grading'){
   let grades={}
   for(let [k,v] of d)if(k.startsWith('m')&&v!=='')grades[k.slice(1)]={marks:+v,feedback:d.get('f'+k.slice(1))}
@@ -640,16 +655,7 @@ document.onclick=async e=>{
  else if(action==='expand')expandAnswer()
  else if(['login','register','adminlogin'].includes(action))auth(action)
  else if(action==='sample'){$('input[name=email]').value='student@example.test';$('#auth').requestSubmit()}
- else if(action==='contact'){
-  if(S.user.role==='guest')modal(`<h2>Contact us</h2><p>Please log in to contact us.</p><button type="button" class="primary wide" data-go="google">Continue with Google</button>`)
-  else {
-   const email=S.user.email||''
-   const to='jayaraj.chevery@gmail.com,satheesh.kcn@gmail.com'
-   const subject='MarkMigo – Contact Us'
-   const body=`Hello MarkMigo team,\n\nNeed more information. Please contact me.\n\nLogged-in account: ${email}\n`
-   location.href='mailto:'+to+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
-  }
- }
+ else if(action==='contact'){await go('contact')}
  else if(action==='how')modal(`<h2>How it works</h2><h3>1. Pick a subject</h3><p>Start with three free sets per subject. No account needed.</p><h3>2. Take a timed test</h3><p>Change answers or flag questions before submitting.</p><h3>3. Learn from your score</h3><p>${student()?'Free accounts get full MCQ explanations. Pro adds chapter practice and manual written review.':'Review your score and sample explanations. Register to save results and practise more.'}</p>${btn('Choose a subject','subjects')}`)
  else if(action==='choose')modal(`<h2>Pick a subject</h2><p>10 MCQs · 15 minutes · Free</p>${Object.keys(S.subjects).map(c=>btn(sym(c)+name(c)+icon('arrow'),'subject/'+c,'card wide')).join('')}`)
  else if(action==='instructions'||['fresh','wrong'].includes(action)){

@@ -197,3 +197,4 @@ dialog:has(.pad)>.close{position:sticky;top:5px;float:right;z-index:4;height:42p
  .composer .eq-tools button:nth-child(7),.composer .eq-tools button:nth-child(8){max-width:none}
  .composer .eq-tools:not(.extra) button:nth-child(n+7){grid-column:span 2}
 }
+\n.contact-panel{max-width:720px;margin:22px auto}.contact-panel label{margin:18px 0}.contact-panel textarea{min-height:150px}.contact-panel #contact-status{min-height:24px;margin:12px 0 0;color:#087e67}\n
