@@ -1,3 +1,4 @@
+const qDaylight=s=>document.querySelector(s)
  const navigationIcons={
   "lock":"M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3m-4 5v2",
   "unlock":"M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0m-4 8v2",
@@ -134,7 +135,7 @@ function themeImage(id){
 function showTheme(id){
  chosenTheme=Object.hasOwn(palettes,id)?id:'daylight'
  document.documentElement.dataset.theme=chosenTheme
- const picture=$('.dl-hero img')
+ const picture=qDaylight('.dl-hero img')
  if(picture)picture.src=themeImage(chosenTheme)
 }
 function restoreTheme(){
@@ -162,19 +163,19 @@ const weekdays=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','S
 const narrow=window.matchMedia('(max-width:990px)')
 const displayDate=(d,opts={day:'numeric',month:'short',weekday:'short'})=>d.toLocaleDateString('en-IN',opts)
 function toggleSidebar(open){
- const sidebar=$('#sidebar')
+ const sidebar=qDaylight('#sidebar')
  if(!sidebar)return
  document.body.classList.toggle('menu-open',open)
  sidebar.inert=narrow.matches&&!open
  main.inert=open
- $('.mobile-bar').inert=open
- $('#menu-toggle').setAttribute('aria-expanded',String(open))
- if(open)$('#menu-close').focus()
+ qDaylight('.mobile-bar').inert=open
+ qDaylight('#menu-toggle').setAttribute('aria-expanded',String(open))
+ if(open)qDaylight('#menu-close').focus()
 }
 narrow.addEventListener('change',()=>toggleSidebar(false))
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&document.body.classList.contains('menu-open')){
-  toggleSidebar(false);$('#menu-toggle').focus()
+  toggleSidebar(false);qDaylight('#menu-toggle').focus()
  }
 })
 function shell(page){
@@ -187,7 +188,7 @@ function shell(page){
  const avatar=`<span class="avatar">${initials}</span>`
  const item=(path,key,label,count)=>`<a href="#${path}" ${active===path?'aria-current="page"':''}>${icon(key)}${label}${count?`<b>${count}</b>`:''}</a>`
  const signIn=guest
- $('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}</div>
+ qDaylight('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}</div>
  <div class="scrim" data-go="hide-menu"></div>
  <div id="sidebar"><div class="sidebar-brand">${logo}<button id="menu-close" aria-label="Close navigation" data-go="hide-menu">${icon('close')}</button></div>
  <nav aria-label="Portal"><span class="kicker">Study</span>
@@ -198,9 +199,9 @@ function shell(page){
  ${btn('Contact us','contact','plain')}
  <div class="profile">${avatar}<div><strong>${esc(S.user.name)}</strong><small>${admin?'Administrator':student()?planLabel(S.access):'CBSE · Class 10'}</small></div>
  ${guest?'':'<button title="Sign out" aria-label="Sign out" data-go="logout">'+icon('logout')+'</button>'}</div></div></div>`
- $('header').querySelectorAll('a').forEach(a=>a.onclick=()=>toggleSidebar(false))
+ qDaylight('header').querySelectorAll('a').forEach(a=>a.onclick=()=>toggleSidebar(false))
  toggleSidebar(false)
- document.title='MarkMigo · '+($('nav [aria-current]')?.firstChild?.nextSibling?.textContent||'Class 10')
+ document.title='MarkMigo · '+(qDaylight('nav [aria-current]')?.firstChild?.nextSibling?.textContent||'Class 10')
 }
 const topLine=(title,description,action='')=>`<div class="dl-heading"><div><h1>${title}</h1><p>${description}</p></div>${action}</div>`
 const panelHead=(label,path,text)=>`<div class="dl-head"><h2>${label}</h2>${path?btn(text+' '+icon('next'),path,'plain'):''}</div>`
