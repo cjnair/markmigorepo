@@ -1,5 +1,10 @@
 """Run with uvicorn asgi:create_app --factory --app-dir app."""
 from contextlib import asynccontextmanager
+import os
+import re
+import smtplib
+from email.message import EmailMessage
+from email.utils import parseaddr
 from pathlib import Path
 import json
 import secrets
@@ -16,6 +21,7 @@ from google_auth import authorization_url,exchange_code,pkce_pair
 
 STATIC=Path(__file__).resolve().parent/'static'
 MAX_BODY=32_000_000
+CONTACT_LIMITS={}
 
 
 def dispatch(config,key,token,action,data):
@@ -129,6 +135,55 @@ def create_app(config=None):
         except Exception:
             pass
         return JSONResponse({'status':'unavailable'},503)
+
+    @app.post('/api/contact')
+    async def contact(request:Request):
+        if request.headers.get('origin')!=config.origin or request.headers.get('x-markmigo')!='1':
+            return JSONResponse({'error':'Open MarkMigo in its own tab.'},403)
+        client=request.client.host if request.client else 'unknown'
+        current=now()
+        recent=[stamp for stamp in CONTACT_LIMITS.get(client,[]) if current-stamp<3600]
+        if len(recent)>=5:
+            return JSONResponse({'error':'Please wait before sending another message.'},429)
+        try:
+            data=await request.json()
+            name=data.get('name','').strip()
+            contact=data.get('contact','').strip()
+            message=data.get('message','').strip()
+            if not all(isinstance(v,str) for v in (name,contact,message)):
+                raise ValueError()
+            if not name or len(name)>100 or not contact or len(contact)>200 or not message or len(message)>5000:
+                return JSONResponse({'error':'Complete all three fields. Keep the message under 5,000 characters.'},400)
+            recipients=[v.strip() for v in os.getenv('CONTACT_US_TO','').split(',') if v.strip()]
+            host=os.getenv('SMTP_HOST','').strip()
+            username=os.getenv('SMTP_USERNAME','').strip()
+            password=os.getenv('SMTP_PASSWORD','')
+            sender=os.getenv('SMTP_FROM_EMAIL','markmigo@markmigo.mindmathz.in').strip()
+            try: port=int(os.getenv('SMTP_PORT','587'))
+            except ValueError: port=587
+            use_tls=os.getenv('SMTP_USE_TLS','true').lower()=='true'
+            if not recipients or not host or not sender or not re.fullmatch(r'[^@\\s]+@[^@\\s]+\\.[^@\\s]+',sender):
+                return JSONResponse({'error':'Contact email is not configured yet. Please try again later.'},503)
+            if any(parseaddr(x)[1]!=x or '@' not in x for x in recipients):
+                return JSONResponse({'error':'Contact recipient configuration is invalid.'},503)
+            mail=EmailMessage()
+            mail['Subject']='MarkMigo – Contact Us'
+            mail['From']=sender
+            mail['To']=', '.join(recipients)
+            reply=parseaddr(contact)[1]
+            if reply==contact and '@' in contact and re.fullmatch(r'[^@\\s]+@[^@\\s]+\\.[^@\\s]+',contact):
+                mail['Reply-To']=contact
+            mail.set_content(f'MarkMigo contact form submission\\n\\nSender name: {name}\\nSender contact: {contact}\\n\\nMessage:\\n{message}\\n')
+            with smtplib.SMTP(host,port,timeout=15) as smtp:
+                if use_tls: smtp.starttls()
+                if username: smtp.login(username,password)
+                smtp.send_message(mail)
+        except (ValueError,TypeError):
+            return JSONResponse({'error':'Please check the form details and try again.'},400)
+        except Exception:
+            return JSONResponse({'error':'We could not send your message right now. Please try again later.'},503)
+        CONTACT_LIMITS[client]=recent+[current]
+        return JSONResponse({'sent':True})
 
     @app.post('/api/{action}')
     async def api(action:str,request:Request):
