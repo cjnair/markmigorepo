@@ -199,20 +199,59 @@ dialog:has(.pad)>.close{position:sticky;top:5px;float:right;z-index:4;height:42p
 }
 \n.contact-panel{max-width:720px;margin:22px auto}.contact-panel label{margin:18px 0}.contact-panel textarea{min-height:150px}.contact-panel #contact-status{min-height:24px;margin:12px 0 0;color:#087e67}\n
 
-/* Make the active subject selection easy for students to identify. */
-#paper-filter{
- min-width:220px;
- min-height:54px;
- padding:0 46px 0 18px;
- border:2px solid #8b3fd1;
+/* Keep the selected subject beside the Mock tests heading, not at the far edge. */
+.heading:has(#paper-filter){
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ justify-content:stretch;
+ align-items:start;
+ gap:12px;
+}
+.heading:has(#paper-filter) #paper-filter{
+ display:block;
+ width:min(100%,390px);
+ min-width:260px;
+ min-height:58px;
+ margin:0;
+ padding:0 48px 0 18px;
+ border:2px solid #7e22ce;
  border-radius:14px;
  background-color:#f3e8ff;
- color:#5b1594;
- font-size:17px;
+ color:#581c87;
+ font-size:18px;
  font-weight:750;
- box-shadow:0 0 0 4px #8b3fd11a,0 5px 14px #6d28d91c;
- cursor:pointer;
+ box-shadow:0 0 0 4px #a855f71f,0 5px 16px #6d28d91f;
 }
-#paper-filter:hover{border-color:#6d28d9;background-color:#ead7ff}
-#paper-filter:focus-visible{outline:3px solid #a855f7;outline-offset:4px}
-@media(max-width:760px){#paper-filter{min-width:0;width:100%;max-width:100%;min-height:50px;font-size:16px}}
+.heading:has(#paper-filter) label:has(#paper-filter){
+ display:block;
+ width:min(100%,390px);
+ margin:0;
+ color:#581c87;
+ font-size:14px;
+ font-weight:750;
+}
+.heading:has(#paper-filter) label:has(#paper-filter)::before{
+ content:"Selected subject";
+ display:block;
+ margin:0 0 7px;
+ color:#581c87;
+ font-size:14px;
+ font-weight:750;
+}
+.heading:has(#paper-filter) #paper-filter:hover{
+ border-color:#6b21a8;
+ background-color:#ead7ff;
+}
+.heading:has(#paper-filter) #paper-filter:focus-visible{
+ outline:3px solid #a855f7;
+ outline-offset:4px;
+}
+@media(max-width:760px){
+ .heading:has(#paper-filter){gap:10px}
+ .heading:has(#paper-filter) #paper-filter,
+ .heading:has(#paper-filter) label:has(#paper-filter){
+  width:100%;
+  min-width:0;
+ }
+ .heading:has(#paper-filter) #paper-filter{min-height:54px;font-size:17px}
+}
