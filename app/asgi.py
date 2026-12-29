@@ -216,8 +216,10 @@ def create_app(config=None):
 
     @app.get('/{path:path}')
     def files(path:str,request:Request):
-        if path in ('','admin','admin/','ui.js','equations.js','style.css','art.svg','brand.svg','daylight.css','daylight.js','books.svg'):
-            return FileResponse(STATIC/(path or 'index.html'))
+        if path in ('','admin','admin/'):
+            return FileResponse(STATIC/'index.html')
+        if path in ('ui.js','equations.js','style.css','art.svg','brand.svg','daylight.css','daylight.js','books.svg'):
+            return FileResponse(STATIC/path)
         parts=path.split('/',2)
         if len(parts)==3 and parts[0]=='image' and parts[1] in FOLDERS:
             folder=FOLDERS[parts[1]]
