@@ -2,9 +2,9 @@ name: Tests
 
 on:
   pull_request:
-    branches: [master]
+    branches: [master, release-v1.0.0]
   push:
-    branches: [feature/google-sso]
+    branches: [feature/google-sso, feature/production-admin-pro-access]
   workflow_dispatch:
 
 permissions:

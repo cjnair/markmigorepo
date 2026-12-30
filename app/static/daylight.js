@@ -1,4 +1,5 @@
-const navigationIcons={
+const qDaylight=s=>document.querySelector(s)
+ const navigationIcons={
   "lock":"M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3m-4 5v2",
   "unlock":"M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0m-4 8v2",
   "palette":"M12 3a9 9 0 1 0 0 18c3 0-1-5 3-5h2a5 5 0 0 0 4-5c0-4-4-8-9-8ZM7 12h.1M10 8h.1M15 8h.1M17 12h.1",
@@ -134,7 +135,7 @@ function themeImage(id){
 function showTheme(id){
  chosenTheme=Object.hasOwn(palettes,id)?id:'daylight'
  document.documentElement.dataset.theme=chosenTheme
- const picture=$('.dl-hero img')
+ const picture=qDaylight('.dl-hero img')
  if(picture)picture.src=themeImage(chosenTheme)
 }
 function restoreTheme(){
@@ -162,19 +163,19 @@ const weekdays=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','S
 const narrow=window.matchMedia('(max-width:990px)')
 const displayDate=(d,opts={day:'numeric',month:'short',weekday:'short'})=>d.toLocaleDateString('en-IN',opts)
 function toggleSidebar(open){
- const sidebar=$('#sidebar')
+ const sidebar=qDaylight('#sidebar')
  if(!sidebar)return
  document.body.classList.toggle('menu-open',open)
  sidebar.inert=narrow.matches&&!open
  main.inert=open
- $('.mobile-bar').inert=open
- $('#menu-toggle').setAttribute('aria-expanded',String(open))
- if(open)$('#menu-close').focus()
+ qDaylight('.mobile-bar').inert=open
+ qDaylight('#menu-toggle').setAttribute('aria-expanded',String(open))
+ if(open)qDaylight('#menu-close').focus()
 }
 narrow.addEventListener('change',()=>toggleSidebar(false))
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&document.body.classList.contains('menu-open')){
-  toggleSidebar(false);$('#menu-toggle').focus()
+  toggleSidebar(false);qDaylight('#menu-toggle').focus()
  }
 })
 function shell(page){
@@ -187,7 +188,7 @@ function shell(page){
  const avatar=`<span class="avatar">${initials}</span>`
  const item=(path,key,label,count)=>`<a href="#${path}" ${active===path?'aria-current="page"':''}>${icon(key)}${label}${count?`<b>${count}</b>`:''}</a>`
  const signIn=guest
- $('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}</div>
+ qDaylight('header').innerHTML=`<div class="mobile-bar"><button id="menu-toggle" aria-controls="sidebar" aria-label="Open navigation" data-go="menu">${icon('menu')}</button>${logo}</div>
  <div class="scrim" data-go="hide-menu"></div>
  <div id="sidebar"><div class="sidebar-brand">${logo}<button id="menu-close" aria-label="Close navigation" data-go="hide-menu">${icon('close')}</button></div>
  <nav aria-label="Portal"><span class="kicker">Study</span>
@@ -195,12 +196,12 @@ function shell(page){
  <span class="kicker">My learning</span>${student()?item('profile','grid','My profile'):''}${item('progress','chart','Progress')}${item('results','history','Results')}${item('saved','bookmark','Saved questions',S.bookmarks.length)}
  ${admin?item('admin','grid','Administration',S.reports.filter(r=>!r.resolved).length):''}</nav>
  <div class="side-bottom">${student()?btn(icon('palette')+'Themes','themes','plain'):''}${btn(icon('help')+'Help','how','plain')}
- ${signIn&&S.demoLogin?btn('Admin sign in','adminlogin','plain'):''}
+ ${btn('Contact us','contact','plain')}
  <div class="profile">${avatar}<div><strong>${esc(S.user.name)}</strong><small>${admin?'Administrator':student()?planLabel(S.access):'CBSE · Class 10'}</small></div>
  ${guest?'':'<button title="Sign out" aria-label="Sign out" data-go="logout">'+icon('logout')+'</button>'}</div></div></div>`
- $('header').querySelectorAll('a').forEach(a=>a.onclick=()=>toggleSidebar(false))
+ qDaylight('header').querySelectorAll('a').forEach(a=>a.onclick=()=>toggleSidebar(false))
  toggleSidebar(false)
- document.title='MarkMigo · '+($('nav [aria-current]')?.firstChild?.nextSibling?.textContent||'Class 10')
+ document.title='MarkMigo · '+(qDaylight('nav [aria-current]')?.firstChild?.nextSibling?.textContent||'Class 10')
 }
 const topLine=(title,description,action='')=>`<div class="dl-heading"><div><h1>${title}</h1><p>${description}</p></div>${action}</div>`
 const panelHead=(label,path,text)=>`<div class="dl-head"><h2>${label}</h2>${path?btn(text+' '+icon('next'),path,'plain'):''}</div>`
@@ -221,6 +222,20 @@ function week(){
  <div class="row"><div class="goal-ring" style="--percent:${Math.min(100,100*count/goal)}%"><strong>${count}/${goal}</strong></div><div><h3>${left<=0?'Goal reached!':left===1?'Almost there!':count?'Keep going!':'Start your week'}</h3><p>${left>0?`${left} more study ${left===1?'day':'days'} to hit your goal.`:'You reached your study goal this week.'}</p></div></div>
  <div class="daybar">${days.map((d,i)=>{const completed=done.has(d.toDateString());return `<span class="${completed?'achieved ':''}${d.toDateString()===today.toDateString()?'today':''}" aria-label="${weekdays[i]} ${completed?'completed':'incomplete'}">${weekdays[i][0]}<i>${completed?icon('check'):d.getDate()}</i></span>`}).join('')}</div></section>`
 }
+function startBoardCountdown(){
+ const target=new Date('2027-02-16T10:30:00+05:30').getTime()
+ const update=()=>{
+  const el=qDaylight('#board-exam-countdown')
+  if(!el){clearInterval(window.markmigoBoardTicker);window.markmigoBoardTicker=null;return}
+  const remaining=target-Date.now()
+  if(remaining<=0){el.innerHTML='<div class="board-countdown-done">CBSE Class 10 board examinations have started.</div>';clearInterval(window.markmigoBoardTicker);window.markmigoBoardTicker=null;return}
+  el.querySelector('[data-days]').textContent=Math.floor(remaining/86400000)
+  el.querySelector('[data-hours]').textContent=String(Math.floor(remaining%86400000/3600000)).padStart(2,'0')
+  el.querySelector('[data-minutes]').textContent=String(Math.floor(remaining%3600000/60000)).padStart(2,'0')
+  el.querySelector('[data-seconds]').textContent=String(Math.floor(remaining%60000/1000)).padStart(2,'0')
+ }
+ clearInterval(window.markmigoBoardTicker);update();window.markmigoBoardTicker=setInterval(update,1000)
+}
 function home(){
  const role=S.user.role,active=S.history.find(r=>!r.finished),guest=role==='guest',first=esc(S.user.name.trim().split(/\s+/)[0])
  const done=S.history.filter(r=>r.finished).sort((a,b)=>b.finished-a.finished)
@@ -232,18 +247,23 @@ function home(){
  <div class="resume-meter"><div>${active.done} of ${active.required} answered <b>${pct}%</b></div><progress value="${pct}" max="100"></progress></div>${btn('Resume test '+icon('arrow'),'exam/'+active.id)}`:
  `<span class="kicker">${scheduled?'Today’s plan':'Quick practice'}</span><div><h2>${scheduled?name(scheduled):done.length?'Ready for another test?':'Start a quick test'}</h2><p>${scheduled?'Choose a paper to get started.':'10 questions · 15 minutes'}</p></div>${btn((scheduled?'Explore tests':'Choose subject')+icon('arrow'),scheduled?'subject/'+scheduled:'choose')}`
  main.innerHTML=topLine(welcome,subtitle,`<span class="date-chip">${icon('calendar')}${displayDate(new Date())}</span>`)+
- `<div class="dashboard"><section class="dl-hero"><img src="${themeImage(chosenTheme)}" alt="">${feature}</section>
+ `<section class="board-countdown" id="board-exam-countdown" aria-label="Countdown to CBSE Class 10 board examinations">
+  <div class="board-countdown-copy"><span class="kicker">CBSE Board Exam 2027</span></div>
+  <div class="board-countdown-units" aria-live="off"><div><strong data-days>--</strong><span>Days</span></div><div><strong data-hours>--</strong><span>Hours</span></div><div><strong data-minutes>--</strong><span>Minutes</span></div><div><strong data-seconds>--</strong><span>Seconds</span></div></div>
+ </section><div class="dashboard"><section class="dl-hero"><img src="${themeImage(chosenTheme)}" alt="">${feature}</section>
  <section class="surface my-subjects">${panelHead('My subjects','papers','All tests')}${subjectTiles()}</section>
  ${pro()?week():accessPrompt()}<section class="surface recent">${panelHead('Recent results','results','View all')}
  ${done.slice(0,3).map(r=>btn(`${sym(r.code)}<span><strong>${name(r.code)}</strong><small>${displayDate(new Date(r.finished*1000),{day:'numeric',month:'short'})} · ${esc(r.title)}</small></span><b>${scoreText(r)}${r.pending&&r.total!==r.pending?'*':''}</b>${icon('next')}`,'exam/'+r.id,'dl-result')).join('')||`<div class="empty">${icon('chart')}<h3>No results yet</h3><p>Finish a test to see your score and review each answer.</p></div>`}
  ${done.slice(0,3).some(r=>r.pending)?'<small>* Written marks pending</small>':''}</section></div>`
+ startBoardCountdown()
 }
 const pro=()=>S.access.plan==='pro'
 const availability=sets=>sets.some(p=>p.requires)?sets.filter(p=>!p.requires).length+' of '+sets.length:sets.length
 const dateIST=t=>new Date(t*1000).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',year:'numeric'})
 function planLabel(a){
  if(a.plan!=='pro')return a.status==='expired'?'Free · Pro expired':'Free'
- return (a.status==='trial'?'Pro trial':'Pro')+' · '+dateIST(a.expires)
+ const expiry=Number(a.expires)
+ return (a.status==='trial'?'Pro trial':'Pro')+(Number.isFinite(expiry)&&expiry>0?' · '+dateIST(expiry):' · Active')
 }
 function upgrade(){
  const l=S.freeLimits
@@ -271,7 +291,7 @@ function papersPage(code,mode){
  const choices=Object.keys(formats).filter(k=>available(c).some(p=>p.mode===k))
  const selected=choices.includes(mode)?mode:choices[0]
  const tabs=choices.map(k=>`<a href="#papers/${c}/${k}" ${selected===k?'aria-current="page"':''}>${formats[k]} · ${availability(available(c).filter(p=>p.mode===k))}</a>`).join('')
- main.innerHTML=topLine('Mock tests',student()?'Select your subject and test format.':'Choose a subject and try a sample quick test.',`<select id="paper-filter" aria-label="Subject">${order.map(k=>`<option value="${k}" ${k===c?'selected':''}>${name(k)}</option>`).join('')}</select>`)+
+ main.innerHTML=topLine('Mock Test',student()?'Choose a subject to see its available tests.':'Choose a subject and try a sample quick test.',`<label class="subject-picker" for="paper-filter"><span>Choose subject</span><select id="paper-filter" aria-label="Choose subject">${order.map(k=>`<option value="${k}" ${k===c?'selected':''}>${name(k)}</option>`).join('')}</select></label>`)+
  `<div class="tabs">${tabs}</div><div class="cards">${available(c).filter(p=>p.mode===selected).map(paperCard).join('')||'<p>No papers available for this subject yet.</p>'}</div>${accessPrompt()}`
 }
 function subject(c){

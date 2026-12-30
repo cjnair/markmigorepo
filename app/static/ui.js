@@ -36,8 +36,8 @@ function auth(mode){
  }
  modal(`<div class="auth-brand">${logo}</div><h2>${reg?'Create your account':ad?'Admin sign in':verify?'Enter your code':'Welcome back'}</h2>
  ${!ad&&!verify?'<button type="button" class="primary wide" data-go="google">Continue with Google</button><p class="auth-divider">or</p>':''}<form id="auth" data-mode="${mode}">
- ${ad||verify?`<label>${ad?'Admin code from your server terminal':'Six-digit code'}<input name="pin" required autocomplete="one-time-code"></label>`:`${reg?'<label>First name<input name="name" required maxlength="60"></label><label>Phone (optional)<input name="phone" type="tel"></label>':''}<label>Email<input type="email" name="email" required></label>`}
- <p id="info">${ad?'Local administrator access':verify?'':reg?'Enter the verification code to start practising immediately. Use test details only.':'Local demo · Sign in as student@example.test to try the student dashboard.'}</p>
+ ${ad?'<label>Username<input name="username" required autocomplete="username"></label><label>Password<input type="password" name="password" required autocomplete="current-password"></label>':verify?'<label>Six-digit code<input name="pin" required autocomplete="one-time-code"></label>':`${reg?'<label>First name<input name="name" required maxlength="60"></label><label>Phone (optional)<input name="phone" type="tel"></label>':''}<label>Email<input type="email" name="email" required></label>`}
+ <p id="info">${ad?'Sign in with your administrator credentials.':verify?'':reg?'Enter the verification code to start practising immediately. Use test details only.':'Local demo · Sign in as student@example.test to try the student dashboard.'}</p>
  <button class="primary wide">${ad||verify?'Sign in':reg?'Get verification code':'Get sign-in code'}</button></form>
  ${mode==='login'?btn('Use sample student','sample','plain wide'):''}`)
 }
@@ -216,24 +216,48 @@ function manage(id){
  select.onchange=()=>{$('#expiry').hidden=$('#expiry input').disabled=!['grant','extend','complimentary'].includes(select.value)}
  select.onchange()
 }
+function adminSummary(){
+ const attempts=S.adminAttempts||[]
+ main.innerHTML=topLine('Summary Report','All-student performance with student, subject and date filters.')+
+ `<section class="surface"><div class="filters">
+ <label>Search student by name<input id="report-student-search" type="search" placeholder="Type student name..." autocomplete="off"></label>
+ <label>Student<select id="report-student"><option value="">All students</option>${S.users.map(u=>`<option value="${esc(u.id)}">${esc(u.name)} · ${esc(u.email)}</option>`).join('')}</select></label>
+ <label>Subject<select id="report-subject"><option value="">All subjects</option>${Object.keys(S.subjects).map(c=>`<option value="${c}">${esc(name(c))}</option>`).join('')}</select></label>
+ <label>Date range<select id="report-period"><option value="">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
+ </div><div id="admin-report-output"></div></section>`
+ const student=$('#report-student'),studentSearch=$('#report-student-search'),subject=$('#report-subject'),period=$('#report-period'),out=$('#admin-report-output')
+ function draw(){
+  const since=period.value?Date.now()/1000-Number(period.value)*86400:0
+  const query=studentSearch.value.trim().toLocaleLowerCase()
+  const rows=attempts.filter(a=>(!student.value||a.uid===student.value)&&(!query||(a.name||'').toLocaleLowerCase().includes(query))&&(!subject.value||a.code===subject.value)&&Math.max(a.finished||0,a.started||0)>=since)
+  const completed=rows.filter(a=>a.finished),graded=completed.filter(a=>a.total>a.pending)
+  const earned=graded.reduce((n,a)=>n+a.score,0),possible=graded.reduce((n,a)=>n+a.total-a.pending,0)
+  const pct=possible?Math.round(100*earned/possible):0
+  const metric=(label,value)=>`<div><small>${label}</small><strong>${value}</strong></div>`
+  const subjectRows=Object.keys(S.subjects).filter(c=>!subject.value||c===subject.value).map(c=>{
+   const group=completed.filter(a=>a.code===c),scored=group.filter(a=>a.total>a.pending),e=scored.reduce((n,a)=>n+a.score,0),t=scored.reduce((n,a)=>n+a.total-a.pending,0)
+   return `<div class="line"><strong>${esc(name(c))}</strong><span>${group.length} completed · ${t?Math.round(100*e/t)+'% average':'No graded marks'}</span></div>`
+  }).join('')
+  out.innerHTML=`<div class="metric-strip">${metric('Users',student.value?'1':S.users.length)}${metric('Attempts',rows.length)}${metric('Completed',completed.length)}${metric('Average score',possible?pct+'%':'—')}</div>
+  <div class="metric-strip">${metric('Marks earned',possible?earned+' / '+possible:'—')}${metric('Pending evaluation',rows.filter(a=>a.pending>0).length)}${metric('In progress',rows.filter(a=>!a.finished).length)}</div>
+  <section><h3>Subject-wise summary</h3>${subjectRows}</section>
+  <section><h3>Test history (${rows.length})</h3>${rows.map(a=>`<div class="line"><div><strong>${esc(a.name||'Student')} · ${esc(name(a.code))} · ${esc(a.title)}</strong><small>${new Date((a.finished||a.started)*1000).toLocaleString('en-IN')} · ${a.finished?(a.total>a.pending?a.score+'/'+(a.total-a.pending)+' marks':'Awaiting review'):'In progress'}</small></div>${a.finished?btn('View answers','exam/'+a.id,'soft'):'<span>In progress</span>'}</div>`).join('')||'<p>No tests match these filters.</p>'}`
+ }
+ student.onchange=draw;studentSearch.oninput=draw;subject.onchange=draw;period.onchange=draw;draw()
+}
 function adminPage(tab){
- const sections=[['requests','Students',S.users.length],['reports','Reports',S.reports.filter(r=>!r.resolved).length],['grading','Evaluation',S.queue.filter(r=>r.pending).length],['papers','Papers',S.papers.length]]
+ const sections=[['requests','All Users',S.users.length],['summary','Summary Report',S.adminAttempts?.length||0],['papers','Test Papers & Answers',S.papers.length],['reports','Question Reports',S.reports.filter(r=>!r.resolved).length],['grading','Written Evaluation',S.queue.filter(r=>r.pending).length]]
  const selected=sections.some(([key])=>key===tab)?tab:'requests'
- main.innerHTML=topLine('Administration','Manage student access, reports, grading and papers.')+
+ main.innerHTML=topLine('Administration','Users, performance reports, test papers and answer evaluation.')+
  `<div class="tabs">${sections.map(([key,label,count])=>`<a href="#admin/${key}" ${key===selected?'aria-current="page"':''}>${label} · ${count}</a>`).join('')}</div>
  <section class="surface" ${selected==='requests'?'':'hidden'}>${members()}</section>
- <section class="surface" ${selected==='reports'?'':'hidden'}>
- <h3>Question reports (${S.reports.filter(r=>!r.resolved).length} open)</h3>
- ${S.reports.filter(r=>!r.resolved).map(reportCard).join('')||'<p>No open reports.</p>'}
- <details><summary>Resolved reports</summary>${S.reports.filter(r=>r.resolved).map(reportCard).join('')}</details>
- </section><section class="surface" ${selected==='grading'?'':'hidden'}>
- <h3>Written evaluation</h3>${S.queue.filter(r=>r.pending).map(r=>summary(r,true)).join('')||'<p>All caught up.</p>'}
- <details><summary>All submissions (${S.queue.length})</summary>${S.queue.map(r=>summary(r,true)).join('')}</details>
- </section><section class="surface" ${selected==='papers'?'':'hidden' }><h3>Manage papers</h3><div class="row"><select id="codes">${Object.keys(S.subjects).map(c=>`<option value="${c}">${name(c)}</option>`).join('')}</select>${btn('Create paper','create')}</div>
- <div id="papers"></div></section>`
- $('#student-email').oninput=filterMembers
- filterMembers()
- $('#codes').value=currentCode||'041';adminList()
+ <section class="surface" ${selected==='summary'?'':'hidden'}><div id="summary-host"></div></section>
+ <section class="surface" ${selected==='papers'?'':'hidden'}><h3>Test papers and answers</h3><p>Preview a paper to inspect its questions and answer key, or publish/unpublish it.</p><div class="row"><select id="codes">${Object.keys(S.subjects).map(c=>`<option value="${c}">${name(c)}</option>`).join('')}</select>${btn('Create paper','create')}</div><div id="papers"></div></section>
+ <section class="surface" ${selected==='reports'?'':'hidden'}><h3>Question reports (${S.reports.filter(r=>!r.resolved).length} open)</h3>${S.reports.filter(r=>!r.resolved).map(reportCard).join('')||'<p>No open reports.</p>'}<details><summary>Resolved reports</summary>${S.reports.filter(r=>r.resolved).map(reportCard).join('')}</details></section>
+ <section class="surface" ${selected==='grading'?'':'hidden'}><h3>Written evaluation</h3>${S.queue.filter(r=>r.pending).map(r=>summary(r,true)).join('')||'<p>All caught up.</p>'}<details><summary>All submissions (${S.queue.length})</summary>${S.queue.map(r=>summary(r,true)).join('')}</details></section>`
+ if(selected==='requests'){$('#student-email').oninput=filterMembers;filterMembers()}
+ if(selected==='summary')adminSummary()
+ if(selected==='papers'){$('#codes').value=currentCode||'041';adminList()}
 }
 function adminList(){
  currentCode=$('#codes').value
@@ -495,6 +519,15 @@ function notebook(submitting=false){
   try{sessionStorage.removeItem(key)}catch{}
  }
 }
+function contactPage(){
+ main.innerHTML=topLine('Contact us','Send a message to the MarkMigo team. We’ll get back to you using the contact details you provide.')+
+ `<section class="panel contact-panel"><form id="contact-form">
+ <label>Sender name<input name="name" autocomplete="name" maxlength="100" required placeholder="Your name"></label>
+ <label>Sender contact (email or phone number)<input name="contact" autocomplete="email" maxlength="200" required placeholder="name@example.com or phone number"></label>
+ <label>Message<textarea name="message" rows="7" maxlength="5000" required placeholder="How can we help you?"></textarea></label>
+ <button class="primary wide" type="submit">Send message</button><p id="contact-status" role="status" aria-live="polite"></p>
+ </form></section>`
+}
 async function render(){
  if(test&&!test.finished){track();changed.add(idx);await flush()}
  clearInterval(timer);clearInterval(tick);test=null;$('.answer-drawer')?.close();dialog.close();window.scrollTo(0,0)
@@ -520,6 +553,7 @@ async function render(){
  else if(page==='subject'&&S.subjects[v])subject(v)
  else if(page==='progress')progress()
  else if(page==='admin'&&S.user.role==='admin')adminPage(v)
+ else if(page==='contact')contactPage()
  else if(page==='exam'){
   test=await api('open',{id:v})
   if(test.finished){
@@ -587,10 +621,15 @@ document.onsubmit=async e=>{
   if(mode==='login'||mode==='register'){
    const res=await api('request',values);auth('verify');$('#info').textContent='Local demo code · '+res.localCode;return
   }
-  await api(mode==='verify'?'verify':'admin',values);await go(mode==='verify'?'home':'admin')
+  if(mode==='adminlogin'){await api('admin-login',values);await go('admin')}else{await api('verify',values);await go('home')}
  }else if(form.id==='custom'){
   const res=await api(mode,{...values,chapters:d.getAll('chapters'),code:currentCode})
   await go(mode==='create'?'admin/papers':'exam/'+res.id)
+ }else if(form.id==='contact-form'){
+  const response=await api('contact',{name:values.name,contact:values.contact,message:values.message})
+  form.reset()
+  const status=$('#contact-status')
+  if(status)status.textContent='Thank you. Your message has been sent to the MarkMigo team.'
  }else if(form.id==='grading'){
   let grades={}
   for(let [k,v] of d)if(k.startsWith('m')&&v!=='')grades[k.slice(1)]={marks:+v,feedback:d.get('f'+k.slice(1))}
@@ -640,6 +679,7 @@ document.onclick=async e=>{
  else if(action==='expand')expandAnswer()
  else if(['login','register','adminlogin'].includes(action))auth(action)
  else if(action==='sample'){$('input[name=email]').value='student@example.test';$('#auth').requestSubmit()}
+ else if(action==='contact'){await go('contact')}
  else if(action==='how')modal(`<h2>How it works</h2><h3>1. Pick a subject</h3><p>Start with three free sets per subject. No account needed.</p><h3>2. Take a timed test</h3><p>Change answers or flag questions before submitting.</p><h3>3. Learn from your score</h3><p>${student()?'Free accounts get full MCQ explanations. Pro adds chapter practice and manual written review.':'Review your score and sample explanations. Register to save results and practise more.'}</p>${btn('Choose a subject','subjects')}`)
  else if(action==='choose')modal(`<h2>Pick a subject</h2><p>10 MCQs · 15 minutes · Free</p>${Object.keys(S.subjects).map(c=>btn(sym(c)+name(c)+icon('arrow'),'subject/'+c,'card wide')).join('')}`)
  else if(action==='instructions'||['fresh','wrong'].includes(action)){
@@ -677,4 +717,4 @@ document.onclick=async e=>{
  }else await go(path)
  }catch(e){if(dialog.open&&dialog.querySelector('p'))dialog.querySelector('p').textContent=e.message;else fail(e)}finally{b.disabled=false}
 }
-render().catch(e=>{fail(e);if(location.hash.startsWith('#exam/'))go('home')})
+render().then(()=>{if(location.pathname==='/admin'||location.pathname==='/admin/'){if(S.user.role==='admin')go('admin');else auth('adminlogin')}}).catch(e=>{fail(e);if(location.hash.startsWith('#exam/'))go('home')})

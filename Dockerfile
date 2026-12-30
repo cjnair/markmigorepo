@@ -5,6 +5,7 @@ RUN pip install --no-cache-dir -r requirements.txt && useradd --create-home port
 COPY app/ app/
 COPY data/ data/
 COPY migrations/ migrations/
+RUN mkdir -p /srv/markmigo/student-data && chown -R portal:portal /srv/markmigo/student-data
 USER portal
 ENV PYTHONDONTWRITEBYTECODE=1
 EXPOSE 8090

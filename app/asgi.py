@@ -1,5 +1,10 @@
 """Run with uvicorn asgi:create_app --factory --app-dir app."""
 from contextlib import asynccontextmanager
+import os
+import re
+import smtplib
+from email.message import EmailMessage
+from email.utils import parseaddr
 from pathlib import Path
 import json
 import secrets
@@ -16,16 +21,30 @@ from google_auth import authorization_url,exchange_code,pkce_pair
 
 STATIC=Path(__file__).resolve().parent/'static'
 MAX_BODY=32_000_000
+CONTACT_LIMITS={}
 
 
 def dispatch(config,key,token,action,data):
     with transaction(config.database) as db:
         expire(db)
         token,user=session(db,token)
-        if not config.demo and not config.google_client_id and user['role']!='guest':
+        if not config.demo and not config.google_client_id and user['role'] not in ('guest','admin'):
             raise ValueError('Account access is disabled until Google sign-in is configured.')
-        result=handle(db,token,user,action,data,key)
-        if action in ('admin','verify'):
+        if action=='admin-login':
+            if not config.admin_username or not config.admin_password:
+                raise ValueError('Admin sign-in is not configured.')
+            username=data.get('username','')
+            password=data.get('password','')
+            if (not isinstance(username,str) or not isinstance(password,str) or
+                not secrets.compare_digest(username,config.admin_username) or
+                not secrets.compare_digest(password,config.admin_password)):
+                raise ValueError('Invalid admin username or password.')
+            db.execute("INSERT INTO users(id,email,name,phone,role,google_sub) VALUES('admin','admin@local','Administrator','','admin',NULL) ON CONFLICT(id) DO UPDATE SET role='admin'")
+            db.execute('UPDATE sessions SET uid=?,challenge=NULL,expires=? WHERE token=?',('admin',now()+3600,token))
+            result={}
+        else:
+            result=handle(db,token,user,action,data,key,config.default_pro_access)
+        if action in ('admin','verify','admin-login'):
             replacement=secrets.token_urlsafe(32)
             db.execute('UPDATE sessions SET token=? WHERE token=?',(replacement,token))
             token=replacement
@@ -117,6 +136,57 @@ def create_app(config=None):
             pass
         return JSONResponse({'status':'unavailable'},503)
 
+    @app.post('/api/contact')
+    async def contact(request:Request):
+        if request.headers.get('origin')!=config.origin or request.headers.get('x-markmigo')!='1':
+            return JSONResponse({'error':'Open MarkMigo in its own tab.'},403)
+        client=request.client.host if request.client else 'unknown'
+        current=now()
+        recent=[stamp for stamp in CONTACT_LIMITS.get(client,[]) if current-stamp<3600]
+        if len(recent)>=5:
+            return JSONResponse({'error':'Please wait before sending another message.'},429)
+        try:
+            data=await request.json()
+            if not isinstance(data,dict):
+                raise ValueError()
+            name=data.get('name','').strip()
+            contact=data.get('contact','').strip()
+            message=data.get('message','').strip()
+            if not all(isinstance(v,str) for v in (name,contact,message)):
+                raise ValueError()
+            if not name or len(name)>100 or not contact or len(contact)>200 or not message or len(message)>5000:
+                return JSONResponse({'error':'Complete all three fields. Keep the message under 5,000 characters.'},400)
+            recipients=[v.strip() for v in os.getenv('CONTACT_US_TO','').split(',') if v.strip()]
+            host=os.getenv('SMTP_HOST','').strip()
+            username=os.getenv('SMTP_USERNAME','').strip()
+            password=os.getenv('SMTP_PASSWORD','')
+            sender=os.getenv('SMTP_FROM_EMAIL','markmigo@markmigo.mindmathz.in').strip()
+            try: port=int(os.getenv('SMTP_PORT','587'))
+            except ValueError: port=587
+            use_tls=os.getenv('SMTP_USE_TLS','true').lower()=='true'
+            if not recipients or not host or not sender or not re.fullmatch(r'[^@\s]+@[^@\s]+\.[^@\s]+',sender):
+                return JSONResponse({'error':'Contact email is not configured yet. Please try again later.'},503)
+            if any(parseaddr(x)[1]!=x or '@' not in x for x in recipients):
+                return JSONResponse({'error':'Contact recipient configuration is invalid.'},503)
+            mail=EmailMessage()
+            mail['Subject']='MarkMigo – Contact Us'
+            mail['From']=sender
+            mail['To']=', '.join(recipients)
+            reply=parseaddr(contact)[1]
+            if reply==contact and '@' in contact and re.fullmatch(r'[^@\s]+@[^@\s]+\.[^@\s]+',contact):
+                mail['Reply-To']=contact
+            mail.set_content(f'MarkMigo contact form submission\n\nSender name: {name}\nSender contact: {contact}\n\nMessage:\n{message}\n')
+            with smtplib.SMTP(host,port,timeout=15) as smtp:
+                if use_tls: smtp.starttls()
+                if username: smtp.login(username,password)
+                smtp.send_message(mail)
+        except (ValueError,TypeError):
+            return JSONResponse({'error':'Please check the form details and try again.'},400)
+        except Exception:
+            return JSONResponse({'error':'We could not send your message right now. Please try again later.'},503)
+        CONTACT_LIMITS[client]=recent+[current]
+        return JSONResponse({'sent':True})
+
     @app.post('/api/{action}')
     async def api(action:str,request:Request):
         if request.headers.get('origin')!=config.origin or request.headers.get('x-markmigo')!='1':
@@ -146,15 +216,18 @@ def create_app(config=None):
 
     @app.get('/{path:path}')
     def files(path:str,request:Request):
-        if path in ('','ui.js','equations.js','style.css','art.svg','brand.svg','daylight.css','daylight.js','books.svg'):
-            return FileResponse(STATIC/(path or 'index.html'))
+        if path in ('','admin','admin/'):
+            return FileResponse(STATIC/'index.html')
+        if path in ('ui.js','equations.js','style.css','art.svg','brand.svg','daylight.css','daylight.js','books.svg'):
+            return FileResponse(STATIC/path)
         parts=path.split('/',2)
         if len(parts)==3 and parts[0]=='image' and parts[1] in FOLDERS:
             folder=FOLDERS[parts[1]]
             image=question_image(folder,parts[2])
             if (image.is_relative_to(folder/'images') and image.suffix.lower() in ('.webp','.jpg','.jpeg')
                     and image.is_file() and image_allowed(config.database,request.cookies.get('mm_preview',''),
-                                                          parts[1],parts[2],now(),preview=not config.demo)):
+                                                          parts[1],parts[2],now(),preview=not config.demo,
+                                                          default_pro_access=config.default_pro_access)):
                 return FileResponse(image,media_type='image/webp' if image.suffix=='.webp' else None)
         return JSONResponse({'error':'Not found'},404)
 
