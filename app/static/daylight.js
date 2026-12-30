@@ -222,6 +222,20 @@ function week(){
  <div class="row"><div class="goal-ring" style="--percent:${Math.min(100,100*count/goal)}%"><strong>${count}/${goal}</strong></div><div><h3>${left<=0?'Goal reached!':left===1?'Almost there!':count?'Keep going!':'Start your week'}</h3><p>${left>0?`${left} more study ${left===1?'day':'days'} to hit your goal.`:'You reached your study goal this week.'}</p></div></div>
  <div class="daybar">${days.map((d,i)=>{const completed=done.has(d.toDateString());return `<span class="${completed?'achieved ':''}${d.toDateString()===today.toDateString()?'today':''}" aria-label="${weekdays[i]} ${completed?'completed':'incomplete'}">${weekdays[i][0]}<i>${completed?icon('check'):d.getDate()}</i></span>`}).join('')}</div></section>`
 }
+function startBoardCountdown(){
+ const target=new Date('2027-02-16T10:30:00+05:30').getTime()
+ const update=()=>{
+  const el=qDaylight('#board-exam-countdown')
+  if(!el){clearInterval(window.markmigoBoardTicker);window.markmigoBoardTicker=null;return}
+  const remaining=target-Date.now()
+  if(remaining<=0){el.innerHTML='<div class="board-countdown-done">CBSE Class 10 board examinations have started.</div>';clearInterval(window.markmigoBoardTicker);window.markmigoBoardTicker=null;return}
+  el.querySelector('[data-days]').textContent=Math.floor(remaining/86400000)
+  el.querySelector('[data-hours]').textContent=String(Math.floor(remaining%86400000/3600000)).padStart(2,'0')
+  el.querySelector('[data-minutes]').textContent=String(Math.floor(remaining%3600000/60000)).padStart(2,'0')
+  el.querySelector('[data-seconds]').textContent=String(Math.floor(remaining%60000/1000)).padStart(2,'0')
+ }
+ clearInterval(window.markmigoBoardTicker);update();window.markmigoBoardTicker=setInterval(update,1000)
+}
 function home(){
  const role=S.user.role,active=S.history.find(r=>!r.finished),guest=role==='guest',first=esc(S.user.name.trim().split(/\s+/)[0])
  const done=S.history.filter(r=>r.finished).sort((a,b)=>b.finished-a.finished)
@@ -233,11 +247,15 @@ function home(){
  <div class="resume-meter"><div>${active.done} of ${active.required} answered <b>${pct}%</b></div><progress value="${pct}" max="100"></progress></div>${btn('Resume test '+icon('arrow'),'exam/'+active.id)}`:
  `<span class="kicker">${scheduled?'Today’s plan':'Quick practice'}</span><div><h2>${scheduled?name(scheduled):done.length?'Ready for another test?':'Start a quick test'}</h2><p>${scheduled?'Choose a paper to get started.':'10 questions · 15 minutes'}</p></div>${btn((scheduled?'Explore tests':'Choose subject')+icon('arrow'),scheduled?'subject/'+scheduled:'choose')}`
  main.innerHTML=topLine(welcome,subtitle,`<span class="date-chip">${icon('calendar')}${displayDate(new Date())}</span>`)+
- `<div class="dashboard"><section class="dl-hero"><img src="${themeImage(chosenTheme)}" alt="">${feature}</section>
+ `<section class="board-countdown" id="board-exam-countdown" aria-label="Countdown to CBSE Class 10 board examinations">
+  <div class="board-countdown-copy"><span class="kicker">CBSE BOARD EXAM 2027</span><h2>Your board exam journey is almost here</h2><p>First examination: 16 February 2027 · 10:30 AM (IST)</p></div>
+  <div class="board-countdown-units" aria-live="off"><div><strong data-days>--</strong><span>Days</span></div><div><strong data-hours>--</strong><span>Hours</span></div><div><strong data-minutes>--</strong><span>Minutes</span></div><div><strong data-seconds>--</strong><span>Seconds</span></div></div>
+ </section><div class="dashboard"><section class="dl-hero"><img src="${themeImage(chosenTheme)}" alt="">${feature}</section>
  <section class="surface my-subjects">${panelHead('My subjects','papers','All tests')}${subjectTiles()}</section>
  ${pro()?week():accessPrompt()}<section class="surface recent">${panelHead('Recent results','results','View all')}
  ${done.slice(0,3).map(r=>btn(`${sym(r.code)}<span><strong>${name(r.code)}</strong><small>${displayDate(new Date(r.finished*1000),{day:'numeric',month:'short'})} · ${esc(r.title)}</small></span><b>${scoreText(r)}${r.pending&&r.total!==r.pending?'*':''}</b>${icon('next')}`,'exam/'+r.id,'dl-result')).join('')||`<div class="empty">${icon('chart')}<h3>No results yet</h3><p>Finish a test to see your score and review each answer.</p></div>`}
  ${done.slice(0,3).some(r=>r.pending)?'<small>* Written marks pending</small>':''}</section></div>`
+ startBoardCountdown()
 }
 const pro=()=>S.access.plan==='pro'
 const availability=sets=>sets.some(p=>p.requires)?sets.filter(p=>!p.requires).length+' of '+sets.length:sets.length

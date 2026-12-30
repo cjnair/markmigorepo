@@ -276,3 +276,17 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  .subject-picker{width:100%}
  .subject-picker select{min-height:50px;font-size:16px}
 }
+
+/* CBSE Class 10 board examination countdown on the home page */
+.board-countdown{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:0 0 22px;padding:22px 26px;border:1px solid #ded5f7;border-radius:20px;background:linear-gradient(110deg,#f2edff 0%,#fff 76%);box-shadow:0 4px 14px #30204a0a}
+.board-countdown-copy{min-width:0}
+.board-countdown .kicker{display:block;margin-bottom:5px;color:#7041b8;font-size:11px;font-weight:800;letter-spacing:1.1px}
+.board-countdown h2{margin:0 0 4px;color:#282044;font-size:clamp(19px,2vw,25px);letter-spacing:-.5px}
+.board-countdown p{margin:0;color:#66627b;font-size:13px}
+.board-countdown-units{display:grid;grid-template-columns:repeat(4,minmax(58px,1fr));gap:9px;flex:none}
+.board-countdown-units>div{min-width:60px;padding:9px 10px;text-align:center;border:1px solid #e5def3;border-radius:12px;background:#fff}
+.board-countdown-units strong{display:block;color:#6425b5;font-size:clamp(21px,2.4vw,29px);font-variant-numeric:tabular-nums;line-height:1.1}
+.board-countdown-units span{display:block;margin-top:4px;color:#777187;font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.5px}
+.board-countdown-done{font-weight:750;color:#6425b5}
+@media(max-width:760px){.board-countdown{align-items:stretch;flex-direction:column;gap:15px;padding:18px}.board-countdown-units{width:100%;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.board-countdown-units>div{min-width:0;padding:9px 4px}.board-countdown-units strong{font-size:23px}}
+@media(max-width:380px){.board-countdown-units{grid-template-columns:repeat(2,minmax(0,1fr))}}
