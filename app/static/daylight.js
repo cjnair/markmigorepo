@@ -248,7 +248,7 @@ function home(){
  `<span class="kicker">${scheduled?'Today’s plan':'Quick practice'}</span><div><h2>${scheduled?name(scheduled):done.length?'Ready for another test?':'Start a quick test'}</h2><p>${scheduled?'Choose a paper to get started.':'10 questions · 15 minutes'}</p></div>${btn((scheduled?'Explore tests':'Choose subject')+icon('arrow'),scheduled?'subject/'+scheduled:'choose')}`
  main.innerHTML=topLine(welcome,subtitle,`<span class="date-chip">${icon('calendar')}${displayDate(new Date())}</span>`)+
  `<section class="board-countdown" id="board-exam-countdown" aria-label="Countdown to CBSE Class 10 board examinations">
-  <div class="board-countdown-copy"><span class="kicker">CBSE Board Exam 2027</span><h2>Countdown</h2><p>First examination: 16 February 2027 · 10:30 AM (IST)</p></div>
+  <div class="board-countdown-copy"><span class="kicker">CBSE Board Exam 2027</span></div>
   <div class="board-countdown-units" aria-live="off"><div><strong data-days>--</strong><span>Days</span></div><div><strong data-hours>--</strong><span>Hours</span></div><div><strong data-minutes>--</strong><span>Minutes</span></div><div><strong data-seconds>--</strong><span>Seconds</span></div></div>
  </section><div class="dashboard"><section class="dl-hero"><img src="${themeImage(chosenTheme)}" alt="">${feature}</section>
  <section class="surface my-subjects">${panelHead('My subjects','papers','All tests')}${subjectTiles()}</section>
